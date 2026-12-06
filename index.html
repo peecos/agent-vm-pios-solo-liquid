@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Agent VM + PIOS Solo Liquid — Master Document</title>
+<meta name="description" content="A complete agent computer and PIOS Solo Liquid, together in one optional VM with independent settings, authority and recovery. Master blueprint 0.1.">
+<link rel="canonical" href="https://peecos.github.io/agent-vm-pios-solo-liquid/">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#faf9f6;color:#25303b;font:17px/1.65 system-ui,-apple-system,sans-serif}
+a{color:#165b8c;text-underline-offset:.18em}
+a:hover{color:#093b5f}
+a:focus-visible{outline:3px solid #b16d22;outline-offset:4px}
+header,main,footer{max-width:1160px;margin:auto;padding:36px 28px}
+header{padding-top:60px;padding-bottom:22px}
+.eyebrow{text-transform:uppercase;letter-spacing:.12em;font-size:12px;font-weight:700;color:#536b73}
+h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin:16px 0;letter-spacing:-.035em}
+.lead{font-size:1.2rem;max-width:850px}
+.status{background:#eef4f4;border-left:4px solid #497a83;padding:16px 20px;border-radius:0 8px 8px 0;font-size:.95rem}
+.layout{display:grid;grid-template-columns:255px minmax(0,1fr);gap:38px}
+nav{font-size:.84rem;position:sticky;top:20px;align-self:start;max-height:92vh;overflow:auto}
+nav ol{list-style:none;padding:0}
+nav li{margin:0 0 10px}
+nav a{text-decoration:none}
+nav a:hover{text-decoration:underline}
+summary{cursor:pointer;font-weight:700}
+section{padding:0 0 32px;scroll-margin-top:24px}
+h2{font-size:1.4rem;line-height:1.3;margin:0 0 16px}
+h3{font-size:1.06rem;line-height:1.3;margin:0 0 12px}
+p{margin:0 0 16px}
+.table-wrap{overflow-x:auto;margin:18px 0}
+table{border-collapse:collapse;width:100%;font-size:.9rem}
+th,td{text-align:left;vertical-align:top;padding:12px;border:1px solid #d6dfe1}
+th{background:#edf2f2}
+td{background:white}
+code{overflow-wrap:anywhere}
+.packages{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:18px 0}
+.packages article{border:1px solid #cfdbdc;background:#fff;padding:20px;border-radius:10px}
+.packages p{font-size:.92rem}
+.connection{text-align:center;background:#edf3f0;border-radius:8px;padding:12px;font-size:.9rem}
+footer{border-top:1px solid #d6dfe1;font-size:.85rem;color:#53616b;padding-top:22px;padding-bottom:38px}
+.skip{position:absolute;left:16px;top:-70px;background:#fff;padding:10px}
+.skip:focus{top:10px}
+.mobile-toc{display:none}
+
+@media(max-width:850px){.layout{display:block}
+nav{display:none}
+.mobile-toc{display:block;margin:22px 0 28px;padding:14px 18px;background:#edf2f2;border-radius:8px}
+.mobile-toc ol{padding-left:20px;font-size:.9rem}
+.mobile-toc li{margin:8px 0}
+header,main,footer{padding-left:20px;padding-right:20px}
+header{padding-top:36px}
+main{padding-top:15px}
+.packages{grid-template-columns:1fr}
+th,td{padding:9px;min-width:110px}
+}
+
+@media print{body{background:white;font-size:11pt}
+nav,.mobile-toc,.skip{display:none}
+.layout{display:block}
+header,main,footer{padding:14px 0}
+a{color:inherit}
+section{break-inside:avoid}
+.packages{grid-template-columns:1fr 1fr}
+}
+
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to master</a>
+<header>
+<div class="eyebrow">peecos · combined version · master 0.1</div>
+<h1>Agent VM + PIOS Solo Liquid</h1>
+<p class="lead">A full agent computer and a personal intelligence operating environment. One optional VM, independently configured packages, and a path to separate deployment.</p>
+<div class="status">
+<strong>Blueprint release · December 6, 2026.</strong> The combined version is defined. Runtime bootstrap, golden image and operating acceptance remain to be demonstrated.</div>
+<details class="mobile-toc">
+<summary>Contents</summary>
+<ol>
+<li>
+<a href="#purpose">1. One complete optional environment</a>
+</li>
+<li>
+<a href="#foundations">2. Foundations and source authority</a>
+</li>
+<li>
+<a href="#profiles">3. Selectable deployment profiles</a>
+</li>
+<li>
+<a href="#boundaries">4. Two operating scopes on one host</a>
+</li>
+<li>
+<a href="#workspace">5. Full Agent VM workspace</a>
+</li>
+<li>
+<a href="#interfaces">6. First owner interfaces</a>
+</li>
+<li>
+<a href="#agents">7. Agents, roles and Liquid realization</a>
+</li>
+<li>
+<a href="#information">8. Information authority and continuity</a>
+</li>
+<li>
+<a href="#settings">9. Independent settings and limits</a>
+</li>
+<li>
+<a href="#handoff">10. Bootstrap and native handoff</a>
+</li>
+<li>
+<a href="#image">11. Combined golden image</a>
+</li>
+<li>
+<a href="#operations">12. Upkeep, administration and optional work</a>
+</li>
+<li>
+<a href="#evolution">13. Grow through use; separate when useful</a>
+</li>
+<li>
+<a href="#acceptance">14. Evidence and readiness</a>
+</li>
+<li>
+<a href="#roadmap">15. Status and next milestone</a>
+</li>
+<li>
+<a href="#openness">16. Open sources and attribution</a>
+</li>
+</ol>
+</details>
+</header>
+<main id="main" class="layout">
+<nav aria-label="Master contents">
+<strong>Contents</strong>
+<ol>
+<li>
+<a href="#purpose">1. One complete optional environment</a>
+</li>
+<li>
+<a href="#foundations">2. Foundations and source authority</a>
+</li>
+<li>
+<a href="#profiles">3. Selectable deployment profiles</a>
+</li>
+<li>
+<a href="#boundaries">4. Two operating scopes on one host</a>
+</li>
+<li>
+<a href="#workspace">5. Full Agent VM workspace</a>
+</li>
+<li>
+<a href="#interfaces">6. First owner interfaces</a>
+</li>
+<li>
+<a href="#agents">7. Agents, roles and Liquid realization</a>
+</li>
+<li>
+<a href="#information">8. Information authority and continuity</a>
+</li>
+<li>
+<a href="#settings">9. Independent settings and limits</a>
+</li>
+<li>
+<a href="#handoff">10. Bootstrap and native handoff</a>
+</li>
+<li>
+<a href="#image">11. Combined golden image</a>
+</li>
+<li>
+<a href="#operations">12. Upkeep, administration and optional work</a>
+</li>
+<li>
+<a href="#evolution">13. Grow through use; separate when useful</a>
+</li>
+<li>
+<a href="#acceptance">14. Evidence and readiness</a>
+</li>
+<li>
+<a href="#roadmap">15. Status and next milestone</a>
+</li>
+<li>
+<a href="#openness">16. Open sources and attribution</a>
+</li>
+</ol>
+</nav>
+<div>
+<section id="purpose">
+<h2>1. One complete optional environment</h2>
+<p>
+<strong>One owner-controlled VM can contain a full agent computer and PIOS Solo Liquid, with independent settings and responsibilities.</strong> The agent workspace is useful for development, research, documents and selected workflows. PIOS supplies the owner’s information operating environment and native intelligence. Both can also run separately.</p>
+<p>The first useful result combines a tangible workspace task with a PIOS item accepted, retrieved exactly and recoverable after setup ends. Software installation, a live process or a published blueprint is not that result.</p>
+</section>
+<section id="foundations">
+<h2>2. Foundations and source authority</h2>
+<p>This is a separate combined version under peecos. It composes the complete Agent VM Starter requirements and a pinned PIOS Solo Liquid foundation. The shared PIOS framework governs architecture, meaning and compatibility; Liquid Software guides realization through use.</p>
+<p>The <a href="foundations/agent-vm-starter.md">public Starter foundation</a> adapts the owner-provided v0.9 without private instance records. The <a href="foundations/pios-solo-liquid/README.md">Liquid snapshot</a> retains exact source documents and Skills. <a href="SOURCES.md">Source provenance and deliberate adaptations</a> identify what this composition changes.</p>
+<p>The upstream dedicated Solo Liquid profile remains distinct. This combined profile changes physical placement: its PIOS package occupies a declared runtime environment within the shared host. Native responsibility, owner authority, canonical information, governed interfaces and recovery retain their meaning.</p>
+</section>
+<section id="profiles">
+<h2>3. Selectable deployment profiles</h2>
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Profile</th>
+<th>Arrangement</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Combined</td>
+<td>One host OS, full workspace and PIOS environment</td>
+<td>Convenient complete starting option; independent package settings</td>
+</tr>
+<tr>
+<td>Agent only</td>
+<td>Workspace with PIOS absent or remote</td>
+<td>Useful independently; optional personal PIOS connection</td>
+</tr>
+<tr>
+<td>PIOS only</td>
+<td>Selected Solo Liquid environment</td>
+<td>Minimal native PIOS; general assistants elsewhere</td>
+</tr>
+<tr>
+<td>Split</td>
+<td>Workspace and PIOS on separate hosts</td>
+<td>Different capacity, administration or uptime needs</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>These are compositions of the same requirements and recipes, not four software forks. The combined reference uses one host OS with managed services and/or rootless containers. Nested virtualization is an advanced option for a demonstrated guest-OS need, with separate platform and recovery qualification.</p>
+<p>These profiles are specified, not yet accepted operating releases. See <a href="docs/deployment-profiles.md">deployment profiles and transition rules</a>.</p>
+</section>
+<section id="boundaries">
+<h2>4. Two operating scopes on one host</h2>
+<div class="packages">
+<article>
+<h3>Agent workspace</h3>
+<p>General assistants, development, projects, tasks, wiki, owner surfaces and independent applications.</p>
+<p>Own actor, agent/model route, budget, permissions, state and update policy.</p>
+</article>
+<article>
+<h3>PIOS Liquid</h3>
+<p>Core, native Builder and selected ingestion, processing, retrieval, knowledge, History, governance and operational capabilities.</p>
+<p>Own native actors, agent/model route, budget, accepted information and recovery.</p>
+</article>
+</div>
+<p class="connection">Workspace ↔ governed PIOS interface ↔ native PIOS capabilities</p>
+<p>PIOS is a complete operating package, not merely a workspace database. The workspace remains a consumer even when colocated. It receives no routine direct canonical writes, unrestricted PIOS volume mount or shared privileged credential. Device-native PIOS stays on owner devices.</p>
+<p>Separate non-root identities, homes/configuration, state and service lifecycles support the boundary. Pane names or two prompts under an unrestricted shared identity do not enforce it. Host root and the human administrator can reach both; host failures and OS reboots affect both. Declare that trust and failure domain honestly.</p>
+</section>
+<section id="workspace">
+<h2>5. Full Agent VM workspace</h2>
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Capability</th>
+<th>Complete default requirement</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Owner access</td>
+<td>Private administration and independent recovery; ordinary terminal</td>
+</tr>
+<tr>
+<td>Agent/session</td>
+<td>Capable selected agent, persistent Herdr workspace and Ovis browser/mobile access to the intended native session</td>
+</tr>
+<tr>
+<td>Desktop</td>
+<td>Lightweight desktop, Chrome and Chrome Remote Desktop, with owner enrollment and actual visible interaction qualified</td>
+</tr>
+<tr>
+<td>Development</td>
+<td>Git, Python, Node, common build tools, isolated dependency workflows and constrained containers where useful</td>
+</tr>
+<tr>
+<td>Browser work</td>
+<td>Tested agent automation with an isolated profile, distinct from human authenticated browsing</td>
+</tr>
+<tr>
+<td>Working information</td>
+<td>Persistent projects/tasks/results, source-preserving Markdown wiki and concrete first-use/role guides</td>
+</tr>
+<tr>
+<td>File movement</td>
+<td>Tested owner upload/download and selected-folder sync capability; deliberate pairing and folder choice</td>
+</tr>
+<tr>
+<td>Publication</td>
+<td>Caddy/approved publication capability installed, with public exposure disabled until selected</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>The <a href="foundations/agent-vm-starter.md">complete public foundation</a> specifies startup, environment loading, private access, provider routes/budgets, workspace authority, optional integrations, continuous jobs, image hygiene, ownership transfer and upkeep. None of these default surfaces may be silently omitted to fit an undersized host.</p>
+<p>Ubuntu 24.04 LTS/x86-64 is an inherited reference family; actual patched releases and package compatibility must be selected and recorded. The inherited 4-vCPU/16-GiB/100-GiB reference is a measurement starting point, not a tested combined minimum. Specialist toolchains and GPU workloads remain optional.</p>
+</section>
+<section id="interfaces">
+<h2>6. First owner interfaces</h2>
+<p>The default workspace entry is one identified agent under Herdr through its accepted Ovis integration. Terminal and remote desktop remain available. Every surface must identify the intended owner, machine, native agent/session, working directory and task; a new surface must not silently start a duplicate writer.</p>
+<p>Native PIOS must have its own usable owner entry. The selected native agent’s interface is sufficient initially; a protected terminal fits the recommended CLI options. A workspace chat may consume PIOS under a grant, but does not replace native acceptance or become the sole operating path. Both packages retain recovery without fresh model inference.</p>
+<p>Herdr TUI is the inherited workspace reference; a compatible Herdr Core arrangement is a separately qualified candidate. Runtime selection, client binding, native resume and host reboot recovery must be tested for exact versions. Browser/mobile access does not imply every phone client is validated.</p>
+<p>Use the <a href="docs/first-use.md">first-use guide</a> to fill in actual entries, result locations and accepted scope after implementation. No live endpoint or login command is supplied by this blueprint.</p>
+</section>
+<section id="agents">
+<h2>7. Agents, roles and Liquid realization</h2>
+<p>
+<strong>Any capable agent/runtime can qualify. Claude Code CLI and Codex CLI are recommended reference options.</strong> Either package can choose its own agent, model, provider and execution policy. Recommendation is separate from “tested with,” which requires exact versions, scenarios, dates, outcomes and evidence. No combined agent/runtime is certified here.</p>
+<p>PIOS Main, Coordinator, Builder, Interface, Backup and Security are responsibilities, not mandatory separate models or always-running processes. Roles use shared instructions, Skills and durable context. The Builder develops the capabilities actual use calls for, choosing agent fulfillment, a Skill, existing tools, dedicated software or a combination.</p>
+<p>The general workspace develops independently useful projects and workflows. Its agent does not become PIOS administrator through colocation. Routine delegated choices can proceed; new grants, data disclosure, spending or consequential host changes need their applicable authority. Preserve native runtime safeguards.</p>
+</section>
+<section id="information">
+<h2>8. Information authority and continuity</h2>
+<p>Keep workspace source records, projects, wiki, pending edits and native session references distinguishable from PIOS Originals, Events, Knowledge, Derived and System information. A local copy, shared folder, index or successful upload is not canonical acceptance. Pending work may be the only copy and is not disposable cache.</p>
+<p>Use stable identity, provenance, adopted revisions, explicit acceptance and retained recovery. A generated view, agent replacement or physical move cannot silently change those meanings. Repository-owned source can retain Git authority while PIOS stores references or explicitly adopted records.</p>
+<p>Independent recovery copies and required recovery material live outside the combined host failure domain. Preserve the useful selected behavior as well as bytes. A running restored process, sync job or snapshot description alone does not prove recovery.</p>
+</section>
+<section id="settings">
+<h2>9. Independent settings and limits</h2>
+<p>One composition manifest has four scopes: shared host, agent workspace, PIOS and their connection. The human owner can be common while actors, grants, provider routes, budgets, credential references, state locations, jobs, updates and recovery remain independently specified.</p>
+<p>Shared provider accounts or allowances are explicit choices. Credentials are protected references, not copied into images or public configuration. Show the active model and billing/usage context. Do not silently fall back to another account, route or paid service. Alerts, quotas, estimated money stops and provider monetary caps are distinct claims.</p>
+<p>Reserve PIOS headroom and bound workspace CPU, memory, storage growth and heavy jobs. Qualify contention and actual resource enforcement. Keep owner help and capability discovery consistent with measured installed, configured, authorized, reachable and accepted status.</p>
+<p>The <a href="docs/configuration.md">configuration contract</a> and <a href="examples/instance.example.json">descriptive instance example</a> explain the fields. The example is unconfigured and non-executable; no installer or runtime consumes it yet.</p>
+</section>
+<section id="handoff">
+<h2>10. Bootstrap and native handoff</h2>
+<p>The external setup helper follows the <a href="skills/agent-vm-pios-bootstrap/SKILL.md">combined bootstrap Skill</a>, prepares both scopes and qualifies a real workspace task plus PIOS intake/readback. Native PIOS loads its durable context, identifies its actual tools and delegation, serves a fresh request and records acceptance.</p>
+<p>Complete a durable one-writer transition. Retire temporary installer credentials/jobs while preserving native package access and independent human recovery. Disconnect setup, issue a fresh native request and verify state after restart/re-entry. Report manual versus automated startup honestly.</p>
+<p>The workspace continues ordinary owner tasks and scoped PIOS consumption. The original installer stops routine PIOS operation, self-scheduled checks and maintenance, and returns only when the owner requests bounded support. Host upkeep follows its declared policy. The helper is distinct from PIOS’s selected Backup role.</p>
+<p>Interrupted or uncertain handoff retains its checkpoint and reconciles responsibility before mutation. Do not create another Core, drop pending work or replay uncertain effects. See the <a href="docs/bootstrap-and-handoff.md">complete handoff contract</a>.</p>
+</section>
+<section id="image">
+<h2>11. Combined golden image</h2>
+<p>A golden image composes independently versioned base, workspace and PIOS recipes. It prepares the full useful environment without requiring repetitive per-owner software installation. The reconstruction recipe remains available if the image is unavailable or another host is selected.</p>
+<p>Keep the data-empty release, non-secret instance manifest, owner state and protected secrets/grants separate. Prepare a clean golden source, not a cleaned-up owner machine. Exclude authentication, prior sessions, owner data, paired devices and producer access; regenerate unique clone identity.</p>
+<p>First boot supplies owner binding, authorized package connections and resource limits, protected access, storage and independent recovery. Verify two fresh boots and the same first-use/handoff/recovery outcomes as a fresh VM. Record inventory, licenses, artifact checksum, source/build provenance, actual support scope and limitations.</p>
+<p>
+<strong>No golden image or installer is released yet.</strong> See <a href="docs/golden-image-and-recovery.md">image, update and recovery requirements</a>.</p>
+</section>
+<section id="operations">
+<h2>12. Upkeep, administration and optional work</h2>
+<p>Owner-instance upkeep is separate from periodic golden-template refresh. The owner chooses updates, OS/reboot policy, budgets, backups and optional support; this blueprint offers no central maintenance SLA. Package updates preserve the other scope, native sessions and accepted state. A new seed cannot replace a working data disk as an upgrade.</p>
+<p>A selected provisioner may administer during setup; accepted transfer verifies full human cloud/guest/billing/recovery control and reconciles inherited or third-party authority. A cloned disk or project role alone is not that receipt. Private source/state remains until accepted disposition.</p>
+<p>Optional continuous jobs need explicit purpose, actor, input/output scope, provider/budget, schedule, limits, retry/reconciliation, cancellation and notification behavior. Public routes, email onboarding, voice, connectors and broad information adoption do not activate merely because capabilities are installed. Voice reuses an existing selected voice agent through a bounded connector.</p>
+</section>
+<section id="evolution">
+<h2>13. Grow through use; separate when useful</h2>
+<p>Keep stable capability meanings, information and authority while changing realization. A request may be fulfilled directly; repeated work may justify a Skill, deterministic tool or materialized service. Measure outcome, reliability, latency, lifecycle cost and reversibility. Avoid building a framework or every provider variant before useful first use.</p>
+<p>Combined-to-split movement preserves identity, contracts and accepted state through an explicit transition: checkpoint, quiesce the affected writer, reconstruct, rebind trust/grants, verify destination behavior, switch responsibility and retire the old writer. Pending work and independently useful workspace records travel according to their declared authority. Never leave two active Cores.</p>
+</section>
+<section id="acceptance">
+<h2>14. Evidence and readiness</h2>
+<p>A usable combined profile must demonstrate the complete workspace surface contract, a tangible task/result, the actual provider/tool route, PIOS acceptance and exact readback, scoped local access, native handoff, restart continuity, bounded shared load and independent restoration. A golden release also proves two fresh identities and no inherited access.</p>
+<p>Record what passed and failed with exact source/runtime/client/platform versions and evidence. The <a href="docs/acceptance.md">acceptance plan</a> separates document checks, runtime proof, image proof and later independent evolution. No compatibility, deployment, image or ongoing-operation claim follows from this publication.</p>
+</section>
+<section id="roadmap">
+<h2>15. Status and next milestone</h2>
+<p>
+<strong>Master 0.1 · December 6, 2026 · Complete combined blueprint.</strong> This release establishes a separate master, public full-workspace foundation, pinned Liquid documents/Skills, configuration convention, combined bootstrap Skill and acceptance requirements. It contains no deployed instance, executable installer or tested image.</p>
+<p>The <a href="ROADMAP.md">roadmap</a> tracks concept selection, publication, one working combined runtime, golden image, independent evolution and growth/economics. The next implementation milestone proves one authorized clean combined instance. Existing standalone PIOS and owner production roadmaps retain their own status.</p>
+</section>
+<section id="openness">
+<h2>16. Open sources and attribution</h2>
+<p>Conceptual direction: Valto Loikkanen / peecos. Documentation is AI-assisted. Share generic architecture, recipes, Skills and attributable evidence; keep personal records and credentials private.</p>
+<p>Documentation, instructional Skills and descriptive examples use <a href="LICENSE.md">CC BY 4.0</a>; retained sources keep their notices. Third-party binaries and images are not distributed here. See <a href="OPENNESS.md">openness</a>, <a href="TRADEMARKS.md">names and marks</a> and <a href="SOURCES.md">source authority</a>.</p>
+<p>
+<a href="https://github.com/peecos/agent-vm-pios-solo-liquid">Combined repository</a> · <a href="https://github.com/peecos/pios-solo-liquid">PIOS Solo Liquid</a> · <a href="https://github.com/peecos/pios">PIOS framework</a> · <a href="https://valto.github.io/liquid/">Liquid Software</a> · <a href="https://www.peecos.org/">peecos.org</a>
+</p>
+</section>
+</div>
+</main>
+<footer>Agent VM + PIOS Solo Liquid · Valto Loikkanen / peecos · CC BY 4.0 · Master 0.1</footer>
+</body>
+</html>

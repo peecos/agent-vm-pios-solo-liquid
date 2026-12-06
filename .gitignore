@@ -1,0 +1,16 @@
+# Instance state and build artifacts never belong in this public blueprint.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.qcow2
+*.vmdk
+*.vhd
+*.vhdx
+*.img
+*.iso
+instance.local.*
+private/
+node_modules/
+.DS_Store

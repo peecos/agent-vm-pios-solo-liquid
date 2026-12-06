@@ -1,0 +1,72 @@
+# Combined bootstrap and native handoff
+
+Status: requirements v0.1. The [bootstrap Skill](../skills/agent-vm-pios-bootstrap/SKILL.md)
+is an instruction draft, not an installer or completed operating instance.
+
+## Prepare and personalize
+
+1. Select combined, agent-only, pios-only or split placement and its authorized
+   target. Inspect existing state before setup; do not recreate an existing Core.
+2. Select a released, verified image or an authorized development recipe. No image
+   is released here. Record source versions, platform, actual accounts/billing,
+   owner/admin identities, required surfaces, resource limits and recovery route.
+3. Establish unique host/package identities and protected first-run claiming.
+   Configure private owner access and a recovery route independent of fresh
+   inference. Configure the selected service startup/environment deliberately.
+4. Prepare the complete workspace and its native context/session. Prepare the
+   PIOS runtime, adopted foundation documents, Builder Skill, data boundary and
+   owner context. Separate their actor/config/state/credential scopes.
+5. Connect workspace to PIOS only through the selected governed contract and
+   grant. Record actual endpoints; this specification invents none. Keep
+   installed, authorized, reachable and accepted status distinct.
+
+Fresh setup and a golden clone must reach the same accepted result. Defaults
+prepare useful capabilities; accounts, devices, secrets and activation are
+instance-specific. Public app routes, continuous jobs, source imports, email and
+voice integrations remain optional owner choices.
+
+## Prove useful work and acceptance
+
+Complete one tangible workspace task through the actual owner entry. Demonstrate
+that Ovis/Herdr/terminal refer to the intended native work, qualify desktop access
+and browser tooling, and verify the required file movement/wiki/sync/publication
+capabilities in their declared private state. Do not use private personal inputs
+for generic image acceptance.
+
+Through native PIOS, accept a harmless note/file, return its durable receipt,
+retrieve exact original bytes, explain actual availability and verify independent
+recovery. Workspace submission must use its own bounded actor; its acceptance
+receipt is not permission for direct Core writes or broader disclosure.
+
+## Transfer routine responsibility
+
+The durable handoff record names the human owner, current setup writer, native
+PIOS actor, workspace operator, actual delegation, package/config versions,
+information locations and authority, interfaces, account-custody references,
+limits, pending work, retained checkpoint, tests/gaps and recovery procedure.
+
+Have the native Builder read that context and perform a fresh request under its
+own accepted context and identity. It must acknowledge what it actually verified.
+Quiesce setup writes, record the responsibility transition, retire agreed
+bootstrap credentials/jobs and verify the resulting state. Preserve native
+package authentication and independent human recovery access.
+
+The general workspace remains available for ordinary owner tasks and its scoped
+PIOS consumption. It does not inherit continuing PIOS administration. The setup
+helper stops self-scheduled checks, maintenance and routine PIOS operation; it
+returns only for owner-requested bounded support. This is distinct from PIOS's
+own selected Backup responsibility. Host maintenance follows its declared owner
+policy rather than an implicit permanent installer controller.
+
+Disconnect the installer, issue a fresh native request, restart the host and
+start/re-enter each package through the documented owner-authorized procedure.
+Verify accepted state, exact retrieval and native task/checkpoint continuity.
+State whether restart/re-entry was manual or automated; a restored pane is not
+proof of resumed work or unattended operation.
+
+If a transfer is interrupted or responsibility is uncertain, preserve the
+checkpoint and reconcile one writer before mutation. No second Core, silent
+reinitialization, dropped pending work or uncertain-effect replay. Keep setup
+incomplete until native acceptance passes; failure alone does not authorize
+external takeover. An owner-requested check permits that check, while repairs
+need applicable repair scope. Return support to standby after reconciliation.

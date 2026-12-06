@@ -1,0 +1,51 @@
+# Acceptance: a complete combined instance
+
+Status: required outcomes v0.1; runtime/image results all pending. Record exact
+source, runtime, package, platform and client versions, date, inputs, outcomes,
+evidence, limits and invalidation conditions. Recommendations are separate from
+measured “tested with” coverage. Documents, configuration parsing and Skill
+validation do not pass these tests.
+
+| Scope | Observable acceptance |
+| --- | --- |
+| Fresh identity | Intended owner claims the instance through protected access; no inherited authentication, enrolled device or producer entry |
+| Workspace task | An authorized native agent completes a real bounded task and produces an owner-retrievable artifact with declared source authority |
+| Complete surfaces | Terminal, Herdr and selected Ovis browser/mobile client reach the intended session; approvals/questions/fallback behave correctly; actual remote desktop, isolated browser automation, file movement, wiki, selected-folder sync and private publication readiness are demonstrated |
+| Provider and budget | Selected account/route is explicit; required streaming/tool/session behaviors work; expiry/limits/stop behavior are bounded and verified without silent fallback or fabricated monetary guarantees |
+| PIOS first use | Native PIOS accepts a synthetic item with durable identity/receipt, returns exact original bytes, and reports actual available/partial/unsupported behavior |
+| Local connection | Workspace uses its declared actor/contract; permitted operations work and out-of-scope operations fail; no routine direct canonical write or secret sharing |
+| Native handoff | Native Builder uses its own durable context and identity, serves a fresh request, records acceptance and continues after installer access/session ends |
+| Restart | Host restart and documented manual/automated re-entry preserve PIOS accepted state and the intended workspace checkpoint; no duplicate agent/writer or replay of uncertain external effects |
+| Shared load | A bounded representative workspace/browser/build workload does not break the selected PIOS responsiveness/recovery target; effective CPU/memory/storage limits and headroom are measured |
+| Independent recovery | An isolated restore from outside the failed host reproduces selected Originals, identities/receipts, workspace pending work and usable operations with independently available recovery material |
+| Owner authority | Human owner controls the agreed administration, billing and recovery; provisioner access is retired at accepted transfer or explicitly retained and disclosed |
+| Optional features | Each activated voice/email/publication/job/connector has its own scoped success, refusal, outage, revocation and recovery evidence |
+
+## Golden release addition
+
+Boot two fresh instances from the artifact, compare identity and enrolled access,
+verify no inherited owner state, and run the required combined contract. Record
+actual artifact digest, provenance, build inventory, supported platform and owner
+setup effort. A snapshot description is not an image release.
+
+## Later independent-evolution milestone
+
+Update and roll back one package while preserving the other's accepted state;
+then perform a controlled combined-to-split transition. Preserve owner and Core
+identity, grants/trust as applicable, pending work and one active writer. Confirm
+actual consumer operations at the destination before retiring the source.
+
+## Current evidence register
+
+| Area | Status |
+| --- | --- |
+| Blueprint, links, examples, pinned-source integrity and Skill structure | Publication checks to be recorded in ROADMAP.md |
+| Claude Code CLI combined runtime | Recommended reference; not tested here |
+| Codex CLI combined runtime | Recommended reference; not tested here |
+| Other agents / clients / providers | Eligible for qualification; no compatibility claim |
+| VM bootstrap, handoff, restart, load and restore | Not demonstrated |
+| Golden image, two-boot hygiene and owner transfer | Not demonstrated |
+
+Do not label a whole profile accepted while a required surface or behavioral
+outcome remains unknown. Publish only attributable synthetic/generic evidence;
+private owner records and credentials remain outside the public repository.

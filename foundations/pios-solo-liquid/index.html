@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>PIOS Solo Liquid — Master Document</title>
+<meta name="description" content="The PIOS Solo Liquid master blueprint: a minimal owner-controlled VM that realizes PIOS through use, with native agents, Skills and evolving software.">
+<link rel="canonical" href="https://www.peecos.org/pios/solo-liquid/master">
+<style>
+.pios-liquid-document { color-scheme: light; background: #fafbf9; color: #202b29; font: 17px/1.7 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; margin: 0; min-height: 100vh; }
+.pios-liquid-document * { box-sizing: border-box; }
+.pios-liquid-document a { color: #14665a; text-underline-offset: .2em; }
+.pios-liquid-document a:hover { color: #094a40; }
+.pios-liquid-document a:focus-visible { outline: 3px solid #14665a; outline-offset: 4px; }
+.pios-liquid-document .topbar { padding: 1rem max(1.25rem, calc((100vw - 1160px)/2)); border-bottom: 1px solid #d9e3dd; display: flex; flex-wrap: wrap; gap: 1.4rem; font-size: .9rem; }
+.pios-liquid-document .layout { display: grid; grid-template-columns: 245px minmax(0,1fr); gap: 3rem; max-width: 1160px; margin: auto; padding: 3rem 1.5rem 5rem; }
+.pios-liquid-document aside { font-size: .86rem; align-self: start; position: sticky; top: 1rem; max-height: calc(100vh - 2rem); overflow: auto; }
+.pios-liquid-document aside ol { padding-left: 0; list-style: none; margin: .75rem 0; }
+.pios-liquid-document aside li { margin: .4rem 0; }
+.pios-liquid-document .mobile-contents { display: none; }
+.pios-liquid-document summary { cursor: pointer; font-weight: 650; }
+.pios-liquid-document aside a { text-decoration: none; }
+.pios-liquid-document main { min-width: 0; }
+.pios-liquid-document h1 { font-size: clamp(2.8rem, 6vw, 4.6rem); line-height: 1.05; letter-spacing: -.045em; margin: .75rem 0 1.4rem; }
+.pios-liquid-document h2 { font-size: 1.65rem; letter-spacing: -.025em; line-height: 1.25; margin: 0 0 1.4rem; }
+.pios-liquid-document p { margin: 1rem 0; }
+.pios-liquid-document .eyebrow { color: #38675b; text-transform: uppercase; font-size: .78rem; letter-spacing: .13em; font-weight: 650; }
+.pios-liquid-document .lead { font-size: 1.3rem; color: #34564d; }
+.pios-liquid-document .status { padding: 1rem 1.2rem; background: #edf4ed; border-left: 3px solid #377563; font-size: .92rem; }
+.pios-liquid-document section { border-top: 1px solid #d9e3dd; padding-top: 2.2rem; margin-top: 2.8rem; scroll-margin-top: 1.5rem; }
+.pios-liquid-document li { margin: .5rem 0; }
+.pios-liquid-document .table-scroll { overflow-x: auto; }
+.pios-liquid-document table { border-collapse: collapse; width: 100%; font-size: .94rem; }
+.pios-liquid-document th, .pios-liquid-document td { border-bottom: 1px solid #d9e3dd; text-align: left; vertical-align: top; padding: .8rem .7rem; }
+.pios-liquid-document th { background: #edf4ed; }
+.pios-liquid-document td:first-child { min-width: 135px; font-weight: 600; }
+.pios-liquid-document code { overflow-wrap: anywhere; font-size: .82em; }
+.pios-liquid-document footer { border-top: 1px solid #d9e3dd; padding: 2rem 0 0; margin-top: 3rem; font-size: .85rem; color: #4c655d; }
+@media (max-width: 800px) { .pios-liquid-document .desktop-contents { display: none; } .pios-liquid-document .mobile-contents { display: block; } .pios-liquid-document .layout { grid-template-columns: 1fr; gap: 2rem; padding-top: 2rem; } .pios-liquid-document aside { position: static; max-height: none; } .pios-liquid-document aside ol { columns: 2; column-gap: 1.5rem; } .pios-liquid-document aside li { break-inside: avoid; } }
+@media (max-width: 460px) { .pios-liquid-document aside ol { columns: 1; } }
+@media print { .pios-liquid-document aside, .pios-liquid-document .topbar { display: none; } .pios-liquid-document .layout { display: block; padding: 0; } .pios-liquid-document { background: white; font-size: 11pt; } .pios-liquid-document section { break-inside: auto; } }
+</style>
+</head>
+<body class="pios-liquid-document">
+<div class="pios-liquid-document">
+<nav class="topbar" aria-label="Related resources"><a href="https://www.peecos.org/">peecos</a><a href="https://www.peecos.org/pios/master">PIOS framework</a><a href="https://github.com/peecos/pios-solo-liquid">GitHub repository</a><a href="https://valto.github.io/liquid/">Liquid Software</a><a href="#main">Skip to document</a></nav>
+<div class="layout">
+<aside aria-label="Table of contents"><div class="desktop-contents"><strong>In this master</strong><ol><li><a href="#purpose">1. Purpose and identity</a></li>
+<li><a href="#place-in-pios">2. Relationship to Solo, hosted and the framework</a></li>
+<li><a href="#recipe">3. Recipes, Skills and optional software</a></li>
+<li><a href="#economics">4. Economies of scope</a></li>
+<li><a href="#bootstrap">5. The minimum starting environment</a></li>
+<li><a href="#boundaries">6. A dedicated PIOS VM</a></li>
+<li><a href="#information">7. What endures as implementations change</a></li>
+<li><a href="#agents">8. Native agent responsibilities</a></li>
+<li><a href="#builder">9. The Builder's operating loop</a></li>
+<li><a href="#contracts">10. Shared requests, different individual coverage</a></li>
+<li><a href="#entry-points">11. Several legitimate starting points</a></li>
+<li><a href="#interfaces">12. Interfaces around the need</a></li>
+<li><a href="#backup">13. Preserve now; reconstruct when needed</a></li>
+<li><a href="#continuity">14. Continuous intelligence, stable experience</a></li>
+<li><a href="#governance">15. Owner authority and instance autonomy</a></li>
+<li><a href="#evidence">16. Compatibility and evidence</a></li>
+<li><a href="#status">17. Status and development</a></li>
+<li><a href="#sources">18. Sources, attribution and open development</a></li></ol></div><details class="mobile-contents"><summary>Contents</summary><ol><li><a href="#purpose">1. Purpose and identity</a></li>
+<li><a href="#place-in-pios">2. Relationship to Solo, hosted and the framework</a></li>
+<li><a href="#recipe">3. Recipes, Skills and optional software</a></li>
+<li><a href="#economics">4. Economies of scope</a></li>
+<li><a href="#bootstrap">5. The minimum starting environment</a></li>
+<li><a href="#boundaries">6. A dedicated PIOS VM</a></li>
+<li><a href="#information">7. What endures as implementations change</a></li>
+<li><a href="#agents">8. Native agent responsibilities</a></li>
+<li><a href="#builder">9. The Builder's operating loop</a></li>
+<li><a href="#contracts">10. Shared requests, different individual coverage</a></li>
+<li><a href="#entry-points">11. Several legitimate starting points</a></li>
+<li><a href="#interfaces">12. Interfaces around the need</a></li>
+<li><a href="#backup">13. Preserve now; reconstruct when needed</a></li>
+<li><a href="#continuity">14. Continuous intelligence, stable experience</a></li>
+<li><a href="#governance">15. Owner authority and instance autonomy</a></li>
+<li><a href="#evidence">16. Compatibility and evidence</a></li>
+<li><a href="#status">17. Status and development</a></li>
+<li><a href="#sources">18. Sources, attribution and open development</a></li></ol></details></aside>
+<main id="main">
+<header><div class="eyebrow">PIOS · Solo Liquid · Master 0.4</div><h1>PIOS Solo Liquid</h1>
+<p class="lead">An individual's PIOS, realized from its blueprint through use.</p>
+<p>The recipe endures. Capabilities take the form that serves the need.</p>
+<div class="status"><strong>Master 0.4 · December 6, 2026.</strong> Any capable agent meeting the PIOS operating contract may perform setup and native roles. Claude Code CLI and Codex CLI are recommended reference options and initial test targets. Initial interfaces, handoff and a minimal golden-image profile are specified; runtime and image validation remain ahead.</div></header>
+<section id="purpose"><h2>1. Purpose and identity</h2>
+<p><strong>PIOS is the blueprint. Liquid Software is how that blueprint becomes an individual's living system.</strong> PIOS Solo Liquid begins with a minimal owner-controlled VM and the intelligence needed to realize PIOS. Actual use determines which capabilities take shape, how they operate and when they deserve dedicated software.</p>
+<p>The master is the enduring recipe. A running instance is one realization of that recipe, adapted to its owner and environment. PIOS Solo Liquid expresses the original blueprint-driven intention of PIOS through Liquid Software principles: information continuity, human decision freedom, adaptive interfaces and reversible implementation choices.</p>
+<p>This repository owns the Solo Liquid implementation master. The shared <a href="https://www.peecos.org/pios/master">PIOS framework master</a> remains authoritative for PIOS-wide architecture and contracts. The <a href="https://valto.github.io/liquid/">Liquid Software body of work</a> supplies the realization and economic principles. A conflict with a shared PIOS requirement must be resolved explicitly upstream rather than silently redefined here.</p></section>
+
+<section id="place-in-pios"><h2>2. Relationship to Solo, hosted and the framework</h2>
+<div class="table-scroll"><table><thead><tr><th>Source or realization</th><th>Responsibility</th></tr></thead><tbody>
+<tr><td>PIOS framework</td><td>Shared information model, Cotton context blueprint, capability contracts, owner authority and compatibility.</td></tr>
+<tr><td>PIOS Solo</td><td>A single-owner deployment approach, normally packaging Core and selected native server capabilities together.</td></tr>
+<tr><td>PIOS Solo Liquid</td><td>The single-owner approach in which a minimal environment realizes and evolves PIOS through use.</td></tr>
+<tr><td>Hosted and multi-tenant implementations</td><td>Their own operating, isolation and service designs under the shared framework; each retains its own master and evidence.</td></tr>
+</tbody></table></div>
+<p>A prebuilt Solo image can be a useful prepared realization. Liquid starts earlier, with the blueprint and a capable Builder. It may reuse compatible implementations and components without requiring the full image as its starting point. This master does not migrate existing installations or change their production status.</p></section>
+
+<section id="recipe"><h2>3. Recipes, Skills and optional software</h2>
+<p>Software can be understood through the food analogy: the recipe is the reusable source, an agent is the chef, the environment is the kitchen and executable software is a prepared realization. Ingredients, equipment and individual preferences can vary while the result still meets the same recognizable purpose.</p>
+<div class="table-scroll"><table><thead><tr><th>Shared knowledge</th><th>What it contributes</th></tr></thead><tbody>
+<tr><td>Blueprint</td><td>What the system is, how its parts relate and which principles hold.</td></tr>
+<tr><td>Capability Requirements Document (CRD)</td><td>What a capability must accomplish, its interaction contract and how its outcome is assessed.</td></tr>
+<tr><td>Documented Skill</td><td>How intelligence can accomplish the task using available tools and information.</td></tr>
+<tr><td>Implementation code</td><td>A particular executable realization, reusable when suitable.</td></tr>
+</tbody></table></div>
+<p>A recipe can be followed directly. A documented Skill may be the complete practical realization of a capability; it need not become a dedicated program. The Builder chooses among direct agentic execution, Skills, existing tools, hybrid execution and deterministic software. Code remains valuable and attributable, but creating code is optional when another realization fulfills the contract.</p></section>
+
+<section id="economics"><h2>4. Economies of scope</h2>
+<p><strong>Entities benefit from economies of scale. Individuals benefit from economies of scope.</strong> This is the central economic emphasis of Solo Liquid, rather than a claim that either group can benefit from only one model.</p>
+<p>Traditional software investment often depends on many people sharing a sufficiently similar need. One individual's intelligence environment can instead share information, context, tools and operating knowledge across thousands of different needs. A need can matter even when it occurs once, lasts briefly or could never justify a standalone software market.</p>
+<p>Evaluate cumulative usefulness, time to value, reasoning and infrastructure costs, maintenance, reliability, privacy, recovery effort and the cost of change. Repetition can justify a faster index or deterministic function. An occasional need can remain a Skill. Record assumptions and observations; these are design principles, not measured savings or a promise that agentic execution is always cheaper.</p></section>
+
+<section id="bootstrap"><h2>5. The minimum starting environment</h2>
+<p>The starting point is an ordinary VM dedicated to the owner's PIOS. Its initial contents can be small:</p>
+<ul><li>A basic operating system with a selected capable agent/runtime, using the owner’s authorized account and service connection. Claude Code CLI and Codex CLI are recommended reference options.</li>
+<li>Versioned access to the PIOS blueprint, Cotton, relevant CRDs and Liquid principles.</li>
+<li>A foundational Builder definition and enough tools to realize the first selected capability.</li>
+<li>An explicit owner identity, delegated authority and resource limits.</li>
+<li>A trustworthy way to preserve accepted information and recover the starting environment.</li></ul>
+<p>Do not prebuild every information service or agent. Before accepting an irreplaceable item, however, the selected path must preserve it, identify acceptance, return it accurately and retain a viable recovery path. A minimal initial realization may use straightforward files and documented procedures; minimality concerns implementation size, not weakened ownership or unverified acceptance.</p>
+<p>The shared PIOS framework remains deployment-neutral. Solo Liquid allows any capable agent/runtime that meets its operating contract. Database, capability tools and programming-language choices remain open within the adopted contracts. An instance records its selected agent/runtime version, authorized connection, dependencies and evidence so another authorized Builder can continue.</p>
+<h3 id="cli-agents">Open agent choice; Claude Code CLI and Codex CLI recommended</h3>
+<p><strong>Any capable agent/runtime may serve as the external setup agent, native Builder or another PIOS agent. Claude Code CLI and Codex CLI are recommended reference options and initial test targets.</strong> PIOS roles are documented responsibilities expressed through shared instructions, Skills and durable operating context. Roles may share an agent/session; no particular framework or one process per role is required.</p>
+<p>Other agent implementations, including SDK-based, API-based or custom runtimes, are eligible under the same authority, continuity, native handoff and recovery requirements. Choose the smallest realization useful for the owner. Ordinary tools, deterministic scripts, storage, indexes and capability software remain available when useful. A browser, API or MCP surface is optional and follows the same governed capability contracts. Agent choice alone grants no new access, deployment, disclosure or spending authority.</p>
+<p>Preserve adopted PIOS instructions and working state so a fresh or replacement agent session can continue after disconnection or restart. A session is not automatically a persistent service. Document and verify its real start/re-entry procedure and permission scope, retaining the selected runtime’s safeguards. Recommendation is separate from testing: “tested with” requires recorded versions, platform, scenarios, dates, results and evidence. No Solo Liquid VM profile has yet passed that acceptance exercise. See the <a href="https://github.com/peecos/pios-solo-liquid/blob/main/docs/agent-profile.md">agent choice and validation profile</a>.</p>
+<h3 id="starting-routes">Two starting routes</h3>
+<p>An owner can start from a fresh VM with an external setup agent and a bootstrap Skill, or from a minimal <strong>golden image</strong> that already contains the repeatable foundation. Both routes follow the same recipe and reach the same acceptance conditions. A prepared image is selective materialization of a useful repeated capability and is consistent with Liquid Software.</p>
+<p>The golden-image profile includes a maintained OS, one selected agent/runtime and its tools, versioned foundation documents and Skills, a usable native agent entry, minimal preservation/retrieval mechanisms, documented restart/re-entry behavior and an independent owner recovery route. A protected terminal is sufficient for the recommended CLI options; a browser console is optional. First boot establishes unique owner and instance identity, authorized agent account access, resource limits and the storage/recovery policy. It contains no owner data, inherited secrets, shared credentials or standing access for its producer. Packaging and validation evidence apply to the selected profile.</p>
+<p>Publish a verifiable build recipe, source/dependency manifest, artifact checksum, supported platform and boot/recovery evidence before advertising an image as ready. A new image must preserve existing owner information during any supported upgrade; replacing an owner's data disk is not an upgrade. The <a href="https://github.com/peecos/pios-solo-liquid/blob/main/docs/golden-image.md">golden-image profile</a> defines the release conditions. No image artifact is released by this master version.</p>
+<h3 id="builder-handoff">The setup agent hands over and stands down</h3>
+<p>The external setup agent creates or prepares the environment, then hands routine operating responsibility to the native PIOS Builder executing inside the VM. Setup and native agents may differ while meeting the same operating contract. The handoff includes adopted foundation/Skill versions, owner delegation and limits, information authority and locations, actual interfaces, dependencies, pending work, recovery instructions, evidence and known gaps. References identify protected credential custody; secrets do not belong in the handoff document.</p>
+<p>The native Builder must read that durable context, verify its actual tools and identity, execute a fresh request from its native agent session and record acceptance. Complete a durable transition with one routine writer, retire agreed setup grants and jobs, and prove native operation after the installer disconnects and the VM restarts. Record the actual restart/re-entry procedure and distinguish manual startup from unattended operation. Preserve the native agent’s authorized account configuration and the owner’s independent recovery access. Copying instructions or acknowledging delivery alone does not prove that the Builder can operate.</p>
+<p>After transfer, the external setup agent is a standby helper. It performs no routine maintenance, scheduled checks or autonomous takeover. It can check or assist when the owner asks, under the requested scope; a check alone is not general repair authority. Bounded authorized recovery establishes one recovery writer, preserves accepted information and returns responsibility to native PIOS. An interrupted or ambiguous handoff must be reconciled before mutations resume.</p>
+<p>See the <a href="https://github.com/peecos/pios-solo-liquid/blob/main/docs/bootstrap-and-handoff.md">handoff contract</a>, <a href="https://github.com/peecos/pios-solo-liquid/blob/main/skills/pios-liquid-bootstrap/SKILL.md">bootstrap Skill</a> and <a href="https://github.com/peecos/pios-solo-liquid/blob/main/skills/pios-liquid-builder/SKILL.md">native Builder Skill</a>. The owner remains the principal throughout; transferring responsibility does not broaden delegated authority.</p>
+</section>
+
+<section id="boundaries"><h2>6. A dedicated PIOS VM</h2>
+<p><strong>The Builder builds PIOS itself.</strong> The server VM is dedicated to Core and the PIOS-native capabilities that operate it: capture, processing, indexing, retrieval, knowledge maintenance, governance, orchestration, interfaces and operational tools as selected through use.</p>
+<p>Independent personal assistants, applications, business workflows and unrelated development environments normally run outside this VM. They use PIOS through governed interfaces. The native Builder does not turn the PIOS server into a general-purpose hosting account for everything its owner wants built.</p>
+<p>Keep four distinctions explicit: membership in the Core contract, membership in the PIOS system, physical location and state treatment. A native service can be outside the narrower Core contract and inside the Solo VM. Rebuildable indexes and replaceable executors can still be PIOS-native.</p>
+<p>Native device interfaces and device-bound capture remain device-side PIOS. External source systems, approved model services and independent backup storage have explicit roles outside the VM. Their location does not grant access or change information authority. These distinctions follow the <a href="https://github.com/peecos/pios/blob/main/docs/hosting-core-boundaries-and-portability-principles-v0.1.md">PIOS hosting and boundary principles</a>.</p></section>
+
+<section id="information"><h2>7. What endures as implementations change</h2>
+<p>Preserve identity, original evidence, accepted records, history, relationships, owner decisions, permissions and provenance independently of a particular application or model. Cotton supplies shared context and meaning. The PIOS information zones remain logically distinct even when a small implementation stores them using simple mechanisms.</p>
+<div class="table-scroll"><table><thead><tr><th>Zone</th><th>Role in the realization</th></tr></thead><tbody>
+<tr><td>Originals</td><td>Retained source material with attributable identity and integrity.</td></tr>
+<tr><td>Events</td><td>Records of what happened; acceptance, revision and operational evidence.</td></tr>
+<tr><td>Knowledge</td><td>Structured understanding with source lineage, revisions and appropriate owner confirmation.</td></tr>
+<tr><td>System</td><td>Accepted configuration, definitions, policies and operating knowledge.</td></tr>
+<tr><td>Derived</td><td>Rebuildable representations such as indexes, projections and caches.</td></tr>
+</tbody></table></div>
+<p>The authoritative treatment of a particular record follows the framework and its declared lifecycle. A file becomes neither canonical nor disposable merely through its location. Pending unaccepted work may be the only copy. Device-source records and deliberately retained offline content are distinct from ordinary caches.</p>
+<p>The instance records the upstream revisions it uses. A copied master, generated summary or model memory does not supersede its declared source. Changes to knowledge, definitions and permissions retain their applicable history and authority.</p></section>
+
+<section id="agents"><h2>8. Native agent responsibilities</h2>
+<p>Agent names describe responsibilities, not a requirement for separate models or permanently running processes. Responsibilities are shared instructions and Skills executed through a selected capable agent/runtime. Claude Code CLI and Codex CLI are recommended reference options; other agents are eligible under the same contract. Several responsibilities may share a session, or use separate agents when useful under the same owner and coordination boundaries.</p>
+<div class="table-scroll"><table><thead><tr><th>Responsibility</th><th>Purpose</th></tr></thead><tbody>
+<tr><td>Main</td><td>Owner interaction, intentions and representation within the PIOS operating boundary.</td></tr>
+<tr><td>Coordinator</td><td>Coordinate native work, dependencies, queues and available resources.</td></tr>
+<tr><td>Inbox / Organizer</td><td>Capture, preserve, classify and route authorized incoming information.</td></tr>
+<tr><td>Retrieval</td><td>Find and assemble relevant authorized information with attributable evidence.</td></tr>
+<tr><td>Reflector</td><td>Develop reviewable understanding, patterns and learning from retained evidence.</td></tr>
+<tr><td>Builder</td><td>Realize, maintain, improve and retire PIOS capabilities according to the blueprint and actual demand.</td></tr>
+<tr><td>Interface</td><td>Choose and compose appropriate human and machine interactions.</td></tr>
+<tr><td>Backup</td><td>Maintain and verify an independently recoverable copy when configured; support reconstruction when needed.</td></tr>
+<tr><td>Security</td><td>Assess and enforce access, integrity and operational boundaries, including review of changes.</td></tr>
+</tbody></table></div>
+<p>The additional roles here define the Liquid approach; they do not automatically add mandatory agent types or compatibility levels to the shared PIOS framework. The Builder cannot grant itself broader authority. Changes affecting authority or security require validation independent of the change proposer, using the owner's applicable governance.</p></section>
+
+<section id="builder"><h2>9. The Builder's operating loop</h2>
+<ol><li><strong>Understand the need.</strong> Interpret the request, relevant blueprint contracts, available information and owner authority.</li>
+<li><strong>Inspect what already works.</strong> Reuse existing capabilities, Skills and tools before creating another realization.</li>
+<li><strong>Choose the smallest useful realization.</strong> Consider usefulness, correctness, latency, cost, maintenance and reversibility.</li>
+<li><strong>Fulfill and verify.</strong> Assess the actual result against the selected contract; record acceptance, partial completion or failure honestly.</li>
+<li><strong>Learn from use.</strong> Retain relevant demand, cost and outcome evidence without turning every request into a new feature.</li>
+<li><strong>Stabilize or change when justified.</strong> Crystallize repeated reasoning, add an index, improve a Skill, replace a component or retire an unused implementation.</li></ol>
+<p>The loop can result in no software change at all. A maintained Skill or a directly fulfilled request may be sufficient. Building, testing and proposing a change remain distinct from deploying it under the owner's delegated authority.</p></section>
+
+<section id="contracts"><h2>10. Shared requests, different individual coverage</h2>
+<p>The shared PIOS blueprint defines common concepts, supported contracts and what standard-aligned requests mean. Every individual instance has different information and materialized capabilities. Understandable requests do not imply universal data coverage or universal implementation.</p>
+<p>An instance should distinguish these conditions within the applicable contract:</p>
+<ul><li>The information is available and can be returned.</li>
+<li>The information exists but needs interpretation or additional processing.</li>
+<li>A partial result is available with its coverage and limitations.</li>
+<li>No relevant information is known to exist: an appropriate N/A response.</li>
+<li>A source or required capability is temporarily unavailable.</li>
+<li>The operation is unsupported or not yet realized.</li>
+<li>The requester lacks permission to obtain the result.</li></ul>
+<p>These are semantic distinctions, not newly standardized wire status codes. Use the selected, versioned PIOS contract and do not disclose whether protected information exists to an unauthorized requester. An instance that cannot meet a mandatory requirement cannot claim that compatibility level merely by responding N/A.</p>
+<p>A request is also a demand signal. Existing but expensive-to-retrieve information may warrant better organization, a Derived index or a maintained Knowledge representation. Missing information does not automatically justify collection, and a request does not automatically authorize new services or spending.</p></section>
+
+<section id="entry-points"><h2>11. Several legitimate starting points</h2>
+<p>An owner may begin by sending files, connecting an authorized email or document source, importing historical takeouts, talking to an agent, using an MCP connection or making API requests. There is no compulsory universal onboarding sequence.</p>
+<p>The initial need determines the first realization. A file needs preservation and retrieval. A takeout may need resumable intake and explicit processing coverage. A source connection needs a defined permission and freshness boundary. An MCP or API consumer needs a declared capability surface and scoped identity. Existing PIOS contracts remain the integration foundation; an adapter does not become a second authority model.</p>
+<p>Keep accepted, queued, processed, interpreted and owner-confirmed states distinct. Preserve original evidence even when later extraction or understanding remains incomplete. Build further processing when use justifies it.</p></section>
+
+<section id="interfaces"><h2>12. Interfaces around the need</h2>
+<p>The Interface responsibility applies Liquid Software's interface logic to both people and machines. It can compose a temporary view for a question, maintain a stable daily interface, present a review queue or expose a governed API or MCP adapter.</p>
+<p>An interaction should fit the owner's context, device and preferred degree of control. Persistent familiar surfaces can remain stable while the machinery behind them changes. Learning continuously is compatible with changing the visible experience selectively.</p>
+<p>The Interface responsibility identifies the interaction; the Builder realizes supporting capabilities when necessary. Presentation does not redefine canonical records or authority. Owners need a usable way to understand state, correct information, control access and recover independently of any single generated interface.</p>
+<h3 id="first-interfaces">The first useful interfaces</h3>
+<div class="table-scroll"><table><thead><tr><th>Surface</th><th>Initial purpose</th><th>Starting expectation</th></tr></thead><tbody>
+<tr><td>Native conversation</td><td>Tell PIOS what is needed; give it a note or file; retrieve it; ask what currently works.</td><td>Required owner entry through the selected native agent. Main/Interface and Builder can share an agent session while retaining their responsibilities. Claude Code CLI and Codex CLI are recommended options.</td></tr>
+<tr><td>Small browser console</td><td>First-run setup, conversation, deliberate intake, item/receipt visibility, exact download and access/recovery status.</td><td>Optional convenience interface to the same capabilities. The selected agent’s usable native interface is sufficient for both starting routes.</td></tr>
+<tr><td>Governed machine access</td><td>Let an existing owner assistant or application discover, submit or retrieve within a scoped identity.</td><td>An API, MCP or agent-message adapter when selected and implemented; the same underlying meaning and authority.</td></tr>
+<tr><td>Recovery / administration</td><td>Inspect the recorded state and recover when the model or normal interface is unavailable.</td><td>Required protected owner route, such as a VM console or SSH with independently available instructions. It may also provide normal access to a native CLI when selected.</td></tr>
+</tbody></table></div>
+<p>Start with a useful native agent conversation and one verifiable information loop. A protected terminal is sufficient for the recommended CLI options; other agents may supply their own usable interface. Preserve a familiar way to find items, status and controls. Tables, temporary views, voice and richer applications can follow actual needs; a generated view does not change accepted records or permissions. Existing PIOS applications require demonstrated contract compatibility before being advertised as available on Liquid.</p>
+<h3 id="interface-documentation">Document meaning, recipes and actual state separately</h3>
+<p>Follow Liquid's <a href="https://valto.github.io/liquid/concepts/documentation-as-foundations/">Documentation as Executable Foundations</a>: capability requirements describe purpose, authority, accepted outcomes and failures; Skills describe how an agent may fulfill them; the private instance record describes the installed realization and its evidence. Owner help and authorized machine discovery reflect that actual record. Reuse versioned PIOS CRDs/contracts; local profile requirements are not automatically new shared standards.</p>
+<p>A capability record retains adopted requirement and Skill versions, source lineage, real entry points and permissions, dependencies, measured outcomes, limitations and recovery/change instructions. The Builder can change from direct fulfillment to a Skill or dedicated code while preserving the capability's accepted meaning. Review assumptions and evidence when relevant dependencies change; a generated implementation or documentation file is not proof of a working capability.</p>
+<p>The <a href="https://github.com/peecos/pios-solo-liquid/blob/main/docs/initial-interfaces.md">first-interface contract</a> and <a href="https://github.com/peecos/pios-solo-liquid/blob/main/docs/capability-record.md">instance capability-record example</a> specify this starting profile. They include synthetic intake, durable acceptance, exact Original retrieval, truthful availability, restart and independent recovery checks.</p>
+</section>
+
+<section id="backup"><h2>13. Preserve now; reconstruct when needed</h2>
+<p>Maintain an independent copy of the information required to recover PIOS, according to the owner's selected backup policy. A backup may preserve the existing information in its existing formats together with identities, provenance, version relationships, applicable policies and sufficient operating context. Routine backup need not repeatedly transform everything into a hypothetical future environment.</p>
+<p>Perform environment-specific interpretation and reconstruction when restoration or portability is actually needed. An authorized Builder can use the shared blueprint and retained evidence to realize equivalent required capabilities in the destination. Agent assistance does not remove the need to verify exact Originals, record identities and important operating behavior.</p>
+<p>The intended snapshot is logically complete for its declared scope and point in time. It can reference previously preserved immutable objects plus newly copied content instead of duplicating every byte. Copy completion and completeness must be verifiable; an interrupted copy is not a complete snapshot. Encryption and independently available recovery material follow the owner's requirements.</p>
+<p>Append-oriented records and non-overwriting backup objects preserve previous states. Mutable configuration and knowledge require retained versions, and deletion or erasure policies still apply. These properties reduce overwrite risks; they do not make backups immune to omission, corruption, lost keys or common storage failure.</p>
+<p>A periodically maintained external copy can be an optional configured service. Portability remains a framework requirement. Where a declared compatibility level requires a specific export contract, the implementation must still meet it; this approach shifts unnecessary destination-specific work to demand rather than waiving that contract.</p></section>
+
+<section id="continuity"><h2>14. Continuous intelligence, stable experience</h2>
+<p>Observe actual fulfillment, recurring reasoning, retrieval difficulty, maintenance burden and owner feedback. Review at frequencies appropriate to the value and cost of each activity. Improve the review process itself when evidence supports doing so.</p>
+<p>New implementations may be evaluated alongside retained ones before adoption. Preserve the information and accepted operating meaning needed to reverse a change. A faster implementation is useful only if it still fulfills the contract and respects the owner's preferences.</p>
+<p>Retire obsolete machinery when its value no longer justifies its cost. Retain the recipe, attributable learning and required history. Neither continuous intelligence nor a native Builder authorizes uncontrolled self-modification, silent source promotion or constant interface churn.</p></section>
+
+<section id="governance"><h2>15. Owner authority and instance autonomy</h2>
+<p>The human owner defines purpose, constraints and delegated freedom. Record which actions may proceed routinely and which require a new decision. Tie access to identities and capabilities; keep model and provider access within the relevant data and disclosure boundary.</p>
+<p>A shared blueprint update is upstream guidance, not automatic permission to rewrite an owner's instance. Review changes against the version currently adopted, the instance's contracts and retained work. Record accepted updates and preserve a reconstructible path.</p>
+<p>Share generic recipes and lessons only through an authorized contribution path. Personal evidence, private operating records, credentials and provider secrets do not belong in the public blueprint repository. Local learning does not silently amend the shared master.</p></section>
+
+<section id="evidence"><h2>16. Compatibility and evidence</h2>
+<p>Use the shared <a href="https://github.com/peecos/pios/blob/main/docs/core-distribution-and-compatibility-spec-v0.1.md">PIOS compatibility specification</a> and relevant capability contracts. Describe an implementation's supported version, operations, information coverage and recovery evidence separately from its ambition.</p>
+<p>A first useful proof should start from the minimal environment and show one authorized synthetic item preserved, retrieved exactly and recovered independently. Later evidence should demonstrate different entry needs, a capability fulfilled as a Skill, a justified move to dedicated software, a reversible change and reconstruction in another environment.</p>
+<p>Measure lifecycle costs and actual owner outcomes before making economic claims. Documentation publication, a generated component or a successful build alone does not prove production readiness, full compatibility or autonomous operation.</p>
+<p>Bootstrap evidence must also show a fresh request handled by native PIOS after the external setup agent stands down. Golden-image acceptance adds protected first-run owner binding, two isolated boots with unique identities, absence of inherited credentials or producer access, and the same retrieval/restart/recovery exercise. A documented handoff is not proof of operational independence; an image checksum is not proof of safe or useful operation.</p>
+</section>
+
+<section id="status"><h2>17. Status and development</h2>
+<p><strong>Version 0.4 · December 6, 2026 · Open agent choice.</strong> Any capable agent/runtime meeting the operating contract may perform setup and native PIOS roles. Claude Code CLI and Codex CLI are recommended reference options and initial test targets; “tested with” is reserved for recorded versions, scenarios and results. This publication retains the initial-interface contracts, bootstrap/Builder Skills, external standby and golden-image requirements. No tested runtime bootstrap, installer, image artifact or independently validated running realization is released by this version.</p>
+<p>The project sequence is: establish the concept; publish the master and peecos.org connection; prove a minimal bootstrap; demonstrate growth through use; demonstrate continuity and economics. The <a href="https://github.com/peecos/pios-solo-liquid/blob/main/ROADMAP.md">project roadmap</a> tracks evidence and publication status. Individual instances choose their own usage priorities within the blueprint.</p>
+<p>The next implementation task is one selected fresh-VM agent/runtime profile, preferably a recommended reference option, with usable native interaction, synthetic intake/retrieval, independent recovery and demonstrated handoff. The same accepted baseline then supplies the golden image. This public roadmap does not replace any existing owner’s operational roadmap or activate their services.</p></section>
+
+<section id="sources"><h2>18. Sources, attribution and open development</h2>
+<ul>
+<li><a href="https://github.com/peecos/pios-solo-liquid">PIOS Solo Liquid repository</a> — canonical authoring source for this master.</li>
+<li><a href="https://www.peecos.org/pios/master">PIOS framework master</a> and <a href="https://github.com/peecos/pios">source repository</a> — shared architecture and semantics.</li>
+<li><a href="https://www.peecos.org/pios/capabilities/">PIOS Capability Library</a> — reusable capability requirements and their status.</li>
+<li><a href="https://valto.github.io/liquid/">Liquid Software</a> and <a href="https://github.com/valto/liquid">source repository</a> — principles, economics and continuous intelligence.</li>
+<li><a href="https://github.com/peecos/pios-core-self-hosted">Self-hosted PIOS implementation</a> and <a href="https://www.peecos.org/hosted">hosted PIOS</a> — related implementation paths.</li></ul>
+<p>Conceptual direction: <strong>Valto Loikkanen</strong>. Documentation prepared with AI assistance. This version was checked against PIOS framework revision <code>b3eb8b8b3ddc395bb8c4796b22609df0e7903a8f</code> and Liquid Software revision <code>c6f6f8f3f13c1a4e743e8ebfe226587d5e72cd5d</code>; those references do not freeze future upstream development.</p>
+<p>Documentation is available under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Independent implementations, translations and forks are welcome with attribution. Names and endorsement follow the repository's trademark guidance. Share the knowledge needed to realize a capability, whether its realization is a Skill, code or a combination.</p></section>
+<footer>PIOS Solo Liquid · Valto Loikkanen / peecos · CC BY 4.0 · Master version 0.4</footer>
+</main></div></div>
+</body>
+</html>
