@@ -16,8 +16,9 @@ Existing owner production roadmaps and deployments are unchanged.
 
 ## Current scope
 
-Milestone 1 creates the complete public composition specification and instruction
-Skill. The initial mode is a shared host OS with separated workspace and PIOS
+Milestone 1 published the complete public composition specification and instruction
+Skill. Current work prepares milestone 2 through a bounded implementation entry
+package and the independent readiness findings below. The initial mode is a shared host OS with separated workspace and PIOS
 runtime identities/state, without nested virtualization. The existing dedicated
 Solo Liquid version remains a separate upstream implementation profile.
 
@@ -27,10 +28,12 @@ certification is supplied by this first documentation release.
 
 ## Next action
 
-After publication, select an authorized runtime/platform and implement the first
-milestone-2 combined instance. Capture exact package versions and real owner
-surfaces before treating the profile as usable. Choose the smallest complete
-first-use loop; do not build every provider/image variant first.
+Start the [implementation entry package](docs/implementation-readiness.md): pin
+one reusable Core realization and its adopted contract, qualify a complete first
+platform/dependency set, and define the owner/workspace/native session boundaries.
+Implement the recipe and synthetic acceptance before the corresponding authorized
+instance proof. Capture exact versions and real owner surfaces before treating
+the profile as usable; retain all default workspace surfaces.
 
 ## Publication validation — December 6, 2026
 
@@ -50,3 +53,24 @@ The public [repository](https://github.com/peecos/agent-vm-pios-solo-liquid) and
 GitHub Pages returned HTTP 200 with bytes identical to the committed master.
 Milestone 1 is complete. This is a blueprint/Skill release; no runtime or image
 acceptance is inferred. Milestone 2 is the next implementation work.
+
+## Independent implementation-readiness audit — December 6, 2026
+
+A fresh separate agent, Turing, reviewed published baseline
+`5ed2d43a1a428b74060ae63efa254d660fc8ddec` independently of the author and
+publication reviewer. Verdict: ready to begin engineering; no executable combined
+provisioning recipe or transferable runtime exists yet. The
+[findings and entry plan](docs/implementation-readiness.md) distinguish engineering
+choices, consequential owner decisions and later release evidence.
+
+Before implementing the handoff, its existing one-writer requirement is clarified:
+quiesce setup mutations and record exclusive native responsibility before the
+first native mutating proof. Record acceptance before retiring setup access;
+interruption requires reconciliation before either actor writes again. The
+combined master and Skill apply this ordering when consulting pinned instructions.
+This corrects an ambiguous sequence; it adds no runtime or new approval gate.
+
+Core source/contract selection, actor/session access and dependency qualification
+are explicit milestone-2 prerequisites. Milestone exits and ownership are unchanged.
+Milestones 0–1 remain complete; milestone 2 remains planned; milestones 3–5 remain
+ahead. No roadmap progress: no runtime exit condition has passed in this audit.

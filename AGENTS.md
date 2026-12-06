@@ -22,6 +22,9 @@ Read README.md, index.html, ROADMAP.md and SOURCES.md before changes.
 - foundations/agent-vm-starter.md is the complete public adaptation of the
   owner-provided v0.9 blueprint for this composition. Keep private observations,
   accounts, hostnames, credentials and raw source transcripts outside this repo.
+- Apply the combined handoff ordering even when delegating to pinned Skills:
+  quiesce setup mutations and establish exclusive native proof responsibility
+  before native mutation; reconcile interrupted phases before either actor writes.
 - Preserve original and pending state, native session identity, one-writer
   handoff and owner recovery. Host sharing grants no additional permissions.
 - Keep blueprint, installed, configured, authorized, reachable and accepted

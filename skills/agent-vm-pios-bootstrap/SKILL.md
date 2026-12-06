@@ -68,11 +68,18 @@ missing consequential authority must be resolved before dependent action.
 
 ## Complete native handoff and stand down
 
-For native PIOS setup, prepare the durable handoff record from the contract. Have the native Builder
-load it and perform a fresh request with its own accepted tools, context and
-identity. Record its verified acceptance. Quiesce the setup writer, commit one
-responsibility transition, retire temporary setup grants/jobs and preserve native
-package account configuration and the owner's independent recovery access.
+For native PIOS setup, prepare the durable handoff record from the contract.
+Before any native mutating proof, including preliminary qualification, quiesce
+setup mutations and retain the checkpoint. Record and enforce the native Builder
+as the exclusive writer for that phase; setup may observe but must not write.
+Then have the Builder load its durable context and perform a fresh request with
+its own accepted tools and identity. Record verified acceptance, commit the
+responsibility transition, and retire temporary setup grants/jobs while preserving
+native package configuration and independent human recovery.
+
+Apply this ordering when delegating to the pinned Liquid bootstrap Skill as well.
+If interrupted around the proof or transition, reconcile the durable phase,
+exclusive writer and uncertain effects before either actor resumes mutation.
 
 Disconnect setup, issue a fresh owner request, restart/re-enter through the actual
 recorded procedure, and verify native PIOS and workspace continuity. State manual
