@@ -37,6 +37,13 @@ public, prove runtime behavior or transfer source authority.
    connector; no replacement speech stack, model service or mandatory email
    integration is introduced.
 
+6. The independent readiness audit clarified the existing one-writer handoff:
+   setup mutations stop and exclusive native responsibility is recorded/enforced
+   before a native mutating proof. Verified acceptance precedes the committed
+   transfer and setup-access retirement. This ordering governs this composition
+   when it delegates to pinned Skills; no pinned foundation file is edited.
+   Interruption requires writer/effect reconciliation before mutation.
+
 ## Refresh and conformance
 
 Pinned foundation files are references, not competing editable masters. Refresh

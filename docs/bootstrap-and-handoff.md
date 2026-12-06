@@ -58,11 +58,22 @@ PIOS actor, workspace operator, actual delegation, package/config versions,
 information locations and authority, interfaces, account-custody references,
 limits, pending work, retained checkpoint, tests/gaps and recovery procedure.
 
-Have the native Builder read that context and perform a fresh request under its
-own accepted context and identity. It must acknowledge what it actually verified.
-Quiesce setup writes, record the responsibility transition, retire agreed
-bootstrap credentials/jobs and verify the resulting state. Preserve native
-package authentication and independent human recovery access.
+Before any native mutating proof, including preliminary qualification, quiesce
+setup mutations and retain the checkpoint. Record the native Builder as the
+exclusive writer for that proof phase, enforced by the selected local exclusion
+mechanism. The setup helper may observe; it must not continue setup writes.
+
+Have the native Builder read the durable context and perform a fresh request
+under its own accepted context and identity. Record its verified acceptance and
+commit the responsibility transition before retiring agreed bootstrap
+credentials/jobs. Verify the resulting state while preserving native package
+authentication and independent human recovery access.
+
+If execution stops before, during or after the proof but before the transition is
+committed, neither actor resumes mutation from an assumption. Reconcile the
+durable phase, current writer and uncertain effects before continuing. This
+ordering applies when this composition delegates to pinned bootstrap instructions;
+the pinned files remain unchanged references, as recorded in SOURCES.md.
 
 The general workspace remains available for ordinary owner tasks and its scoped
 PIOS consumption. It does not inherit continuing PIOS administration. The setup

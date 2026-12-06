@@ -331,10 +331,10 @@ section{break-inside:avoid}
 </section>
 <section id="handoff">
 <h2>10. Bootstrap and native handoff</h2>
-<p>The external setup helper follows the <a href="skills/agent-vm-pios-bootstrap/SKILL.md">combined bootstrap Skill</a>, prepares both scopes and qualifies a real workspace task plus PIOS intake/readback. Native PIOS loads its durable context, identifies its actual tools and delegation, serves a fresh request and records acceptance.</p>
-<p>Complete a durable one-writer transition. Retire temporary installer credentials/jobs while preserving native package access and independent human recovery. Disconnect setup, issue a fresh native request and verify state after restart/re-entry. Report manual versus automated startup honestly.</p>
+<p>The external setup helper follows the <a href="skills/agent-vm-pios-bootstrap/SKILL.md">combined bootstrap Skill</a>, prepares both scopes and qualifies a real workspace task plus PIOS intake/readback. Before any native mutating proof, quiesce setup mutations, retain the checkpoint and record and enforce the native Builder as the exclusive writer for that phase. Native PIOS then loads its durable context, identifies its tools and delegation, serves a fresh request and records verified acceptance.</p>
+<p>Commit the durable responsibility transition after native acceptance. Retire temporary installer credentials/jobs while preserving native package access and independent human recovery. Disconnect setup, issue a fresh native request and verify state after restart/re-entry. Report manual versus automated startup honestly.</p>
 <p>The workspace continues ordinary owner tasks and scoped PIOS consumption. The original installer stops routine PIOS operation, self-scheduled checks and maintenance, and returns only when the owner requests bounded support. Host upkeep follows its declared policy. The helper is distinct from PIOS’s selected Backup role.</p>
-<p>Interrupted or uncertain handoff retains its checkpoint and reconciles responsibility before mutation. Do not create another Core, drop pending work or replay uncertain effects. See the <a href="docs/bootstrap-and-handoff.md">complete handoff contract</a>.</p>
+<p>This ordering also governs delegated pinned bootstrap instructions. Interrupted or uncertain handoff retains its checkpoint and reconciles the durable phase, exclusive writer and uncertain effects before either actor resumes mutation. Do not create another Core, drop pending work or replay uncertain effects. See the <a href="docs/bootstrap-and-handoff.md">complete handoff contract</a>.</p>
 </section>
 <section id="image">
 <h2>11. Combined golden image</h2>
@@ -357,6 +357,7 @@ section{break-inside:avoid}
 </section>
 <section id="acceptance">
 <h2>14. Evidence and readiness</h2>
+<p>The <a href="docs/implementation-readiness.md">independent readiness audit and first build plan</a> conclude that engineering can begin; a runnable combined provisioning recipe and owner-ready image remain to be built and qualified.</p>
 <p>A usable combined profile must demonstrate the complete workspace surface contract, a tangible task/result, the actual provider/tool route, PIOS acceptance and exact readback, scoped local access, native handoff, restart continuity, bounded shared load and independent restoration. A golden release also proves two fresh identities and no inherited access.</p>
 <p>Record what passed and failed with exact source/runtime/client/platform versions and evidence. The <a href="docs/acceptance.md">acceptance plan</a> separates document checks, runtime proof, image proof and later independent evolution. No compatibility, deployment, image or ongoing-operation claim follows from this publication.</p>
 </section>

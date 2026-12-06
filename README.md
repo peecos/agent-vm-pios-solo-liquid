@@ -14,6 +14,7 @@ runtime identities/state; it does not require a VM inside another VM.
 - [Published master](https://peecos.github.io/agent-vm-pios-solo-liquid/)
 - [Standalone master source](index.html)
 - [Roadmap and actual evidence status](ROADMAP.md)
+- [Independent readiness audit and first implementation package](docs/implementation-readiness.md)
 - [Source authority, pins and deliberate adaptations](SOURCES.md)
 
 Master **0.1**, December 6, 2026. This is a complete blueprint and instruction

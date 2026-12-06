@@ -14,7 +14,7 @@ validation do not pass these tests.
 | Provider and budget | Selected account/route is explicit; required streaming/tool/session behaviors work; expiry/limits/stop behavior are bounded and verified without silent fallback or fabricated monetary guarantees |
 | PIOS first use | Native PIOS accepts a synthetic item with durable identity/receipt, returns exact original bytes, and reports actual available/partial/unsupported behavior |
 | Local connection | Workspace uses its declared actor/contract; permitted operations work and out-of-scope operations fail; no routine direct canonical write or secret sharing |
-| Native handoff | Native Builder uses its own durable context and identity, serves a fresh request, records acceptance and continues after installer access/session ends |
+| Native handoff | Setup mutations stop before the native mutating proof; exclusive responsibility is enforced and recorded. Builder uses its durable context/identity, records acceptance, commits the transition and continues after installer departure. Interruptions around proof/commit require reconciliation without a second writer or uncertain-effect replay |
 | Restart | Host restart and documented manual/automated re-entry preserve PIOS accepted state and the intended workspace checkpoint; no duplicate agent/writer or replay of uncertain external effects |
 | Shared load | A bounded representative workspace/browser/build workload does not break the selected PIOS responsiveness/recovery target; effective CPU/memory/storage limits and headroom are measured |
 | Independent recovery | An isolated restore from outside the failed host reproduces selected Originals, identities/receipts, workspace pending work and usable operations with independently available recovery material |
@@ -39,7 +39,8 @@ actual consumer operations at the destination before retiring the source.
 
 | Area | Status |
 | --- | --- |
-| Blueprint, links, examples, pinned-source integrity and Skill structure | Publication checks to be recorded in ROADMAP.md |
+| Blueprint, links, examples, pinned-source integrity and Skill structure | Publication checks passed; see ROADMAP.md |
+| Independent implementation-readiness audit | Separate reviewer completed; engineering entry gaps recorded in implementation-readiness.md; no runtime acceptance |
 | Claude Code CLI combined runtime | Recommended reference; not tested here |
 | Codex CLI combined runtime | Recommended reference; not tested here |
 | Other agents / clients / providers | Eligible for qualification; no compatibility claim |
