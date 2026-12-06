@@ -9,7 +9,7 @@ Existing owner production roadmaps and deployments are unchanged.
 | --- | --- | --- |
 | 0. Select the combined version | Complete | One optional combined VM, full agent workspace, complete selected PIOS environment and independent configuration are selected; standalone and split placement remain possible. |
 | 1. Publish the complete blueprint | Complete | Separate peecos repository and readable master are published; full stack, settings, bootstrap/handoff, image/recovery, source provenance and acceptance requirements agree and pass publication review. |
-| 2. Prove one combined runtime | In progress — fresh-instance preparation | One clean authorized instance provides all default workspace surfaces, a useful workspace task, governed PIOS intake/readback, native Builder handoff, bounded shared load, restart and independent recovery. |
+| 2. Prove one combined runtime | In progress — first development VM created | One clean authorized instance provides all default workspace surfaces, a useful workspace task, governed PIOS intake/readback, native Builder handoff, bounded shared load, restart and independent recovery. |
 | 3. Release a golden image | Planned | A data-empty artifact built from the accepted recipe has provenance, exact inventory and checksum; two fresh boots prove unique identities, no inherited access and milestone-2 behavior. |
 | 4. Prove independent evolution | Planned | Package update/rollback and a controlled combined-to-split move preserve accepted information, identities, grants, pending work and single-writer responsibility. |
 | 5. Demonstrate growth and economics | Planned | Actual owner needs justify capabilities/Skills/software, with measured cost and reversible changes; maintainability and recovery remain useful in practice. |
@@ -28,12 +28,12 @@ certification is supplied by this first documentation release.
 
 ## Next action
 
-Start the [implementation entry package](docs/implementation-readiness.md): pin
-one reusable Core realization and its adopted contract, qualify a complete first
-platform/dependency set, and define the owner/workspace/native session boundaries.
-Implement the recipe and synthetic acceptance before the corresponding authorized
-instance proof. Capture exact versions and real owner surfaces before treating
-the profile as usable; retain all default workspace surfaces.
+Complete milestone-2 qualification on the fresh instance: authenticate the
+selected CLI in its two independent scopes, implement and qualify the governed
+Core connection, then prove native Builder responsibility, owner entry, bounded
+shared load and accepted-state recovery. The
+[first development instance](docs/first-development-instance.md) records what is
+already installed and tested. Keep the installer quiescent before native proof.
 
 ## Publication validation — December 6, 2026
 
@@ -88,3 +88,51 @@ preflight encountered Google reauthentication-required errors on both authorized
 execution machines. The cloud lane waits for renewed owner sign-in; prepare the
 exact fresh-instance configuration and installation inputs meanwhile. No VM was
 created, and no runtime acceptance is inferred from this preparation.
+
+### First-instance platform qualification
+
+Google sign-in was renewed by the owner; the selected Prifina organization and
+open billing account now verify. The current Chrome Remote Desktop package needs
+a library newer than Ubuntu 24.04 supplies. Qualify the fresh instance on the
+official Ubuntu 26.04 LTS x86-64 image rather than shipping an unqualified older
+remote-desktop package. The earlier 24.04 value remains an inherited reference,
+not a required operating system. Full workspace acceptance and milestone exits
+are unchanged.
+
+
+## First fresh VM created — December 6, 2026
+
+The owner renewed Google sign-in. A separate project and clean Ubuntu 26.04 LTS
+VM were created under verified Prifina identity and billing, with separate
+workspace/PIOS data disks, private IAP administration and a project alert budget.
+The full workspace package installation passed, including current Chrome Remote
+Desktop, Codex CLI, Herdr/Ovis build and isolated Playwright Chromium. The pinned
+Core primitives passed all 12 selected tests on the fresh guest.
+
+The [development recipe](docs/first-development-instance.md) records the exact
+actor and service arrangement. The independent implementation reviewer identified
+cookie-host isolation, listener binding and publication symlink confinement;
+the corrected configuration passed source-boundary review and installed checks.
+An empty upstream Core and native Builder instructions do not establish governed
+intake, model authentication, native handoff or personal-data readiness.
+
+The authentication blocker is resolved and the first instance now exists.
+Milestone 2 remains current; its complete runtime exit is not passed. Milestones
+0–1 remain complete and 3–5 remain planned. No milestone exit or sequencing changed.
+
+
+### Installed-instance verification
+
+All 44 installed-workspace/empty-Core checks passed before and after a real
+guest reboot. The 17-file restart checkpoint was unchanged, including workspace
+output, native instructions, Core bootstrap records and development keys.
+An isolated restore on a different owner VM passed Core health and all 14
+Core-service file hashes. Separate frontend hostnames passed browser cookie
+isolation; all application listeners bound loopback; unauthenticated, invalid-token,
+wrong-host, cross-user and publication-escape probes were denied as intended.
+
+These checks do not include a paid model invocation, an owner-visible desktop
+session, mobile pairing, configured remote sync, governed personal-information
+intake or native acceptance. The installer is left quiescent awaiting selected
+agent authentication and continued milestone-2 qualification. Milestone 2 stays
+current; no golden-image readiness or production key custody is claimed.

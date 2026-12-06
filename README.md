@@ -15,11 +15,12 @@ runtime identities/state; it does not require a VM inside another VM.
 - [Standalone master source](index.html)
 - [Roadmap and actual evidence status](ROADMAP.md)
 - [Independent readiness audit and first implementation package](docs/implementation-readiness.md)
+- [First development instance and executable recipe](docs/first-development-instance.md)
 - [Source authority, pins and deliberate adaptations](SOURCES.md)
 
 Master **0.1**, December 6, 2026. This is a complete blueprint and instruction
-release. **No runnable installer, accepted combined VM or golden image is
-released yet.** Documentation and Skill checks do not establish runtime readiness.
+release. **A first development VM and recipe are being qualified; no accepted combined
+runtime or golden image is released yet.** Documentation and Skill checks do not establish runtime readiness.
 
 ## What is included
 
@@ -81,4 +82,4 @@ Keep private instance state and credentials out of the public repository.
 Documentation, instructional Skills and descriptive examples use **CC BY 4.0**.
 See [LICENSE.md](LICENSE.md), [NOTICE](NOTICE), [OPENNESS.md](OPENNESS.md) and
 [TRADEMARKS.md](TRADEMARKS.md). No third-party software binary or disk image is
-included. Future implementation code declares its license separately.
+included. Implementation scripts under deploy/ use Apache-2.0, declared in deploy/LICENSE.
