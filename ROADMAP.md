@@ -31,3 +31,14 @@ After publication, select an authorized runtime/platform and implement the first
 milestone-2 combined instance. Capture exact package versions and real owner
 surfaces before treating the profile as usable. Choose the smallest complete
 first-use loop; do not build every provider/image variant first.
+
+## Publication validation — December 6, 2026
+
+The complete 37-file package passes document/HTML link checks, JSON parsing,
+exact verification of all 16 pinned foundation files and structural validation
+of the combined and both upstream Skills. Desktop, mobile and mobile without
+JavaScript render the full 16-section master, with working navigation and no
+page overflow. One combined independent publication review found no material
+findings, including initial setup, bounded support after interrupted handoff and
+standalone profile routing. These results concern documents and instructions;
+all runtime and image acceptance remains pending.
