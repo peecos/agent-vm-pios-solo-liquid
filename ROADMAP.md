@@ -8,7 +8,7 @@ Existing owner production roadmaps and deployments are unchanged.
 | Milestone | Status | Exit condition |
 | --- | --- | --- |
 | 0. Select the combined version | Complete | One optional combined VM, full agent workspace, complete selected PIOS environment and independent configuration are selected; standalone and split placement remain possible. |
-| 1. Publish the complete blueprint | Current | Separate peecos repository and readable master are published; full stack, settings, bootstrap/handoff, image/recovery, source provenance and acceptance requirements agree and pass publication review. |
+| 1. Publish the complete blueprint | Complete | Separate peecos repository and readable master are published; full stack, settings, bootstrap/handoff, image/recovery, source provenance and acceptance requirements agree and pass publication review. |
 | 2. Prove one combined runtime | Planned | One clean authorized instance provides all default workspace surfaces, a useful workspace task, governed PIOS intake/readback, native Builder handoff, bounded shared load, restart and independent recovery. |
 | 3. Release a golden image | Planned | A data-empty artifact built from the accepted recipe has provenance, exact inventory and checksum; two fresh boots prove unique identities, no inherited access and milestone-2 behavior. |
 | 4. Prove independent evolution | Planned | Package update/rollback and a controlled combined-to-split move preserve accepted information, identities, grants, pending work and single-writer responsibility. |
@@ -42,3 +42,11 @@ page overflow. One combined independent publication review found no material
 findings, including initial setup, bounded support after interrupted handoff and
 standalone profile routing. These results concern documents and instructions;
 all runtime and image acceptance remains pending.
+
+## Publication complete — December 6, 2026
+
+The public [repository](https://github.com/peecos/agent-vm-pios-solo-liquid) and
+[standalone master](https://peecos.github.io/agent-vm-pios-solo-liquid/) are live.
+GitHub Pages returned HTTP 200 with bytes identical to the committed master.
+Milestone 1 is complete. This is a blueprint/Skill release; no runtime or image
+acceptance is inferred. Milestone 2 is the next implementation work.
