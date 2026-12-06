@@ -9,7 +9,7 @@ Existing owner production roadmaps and deployments are unchanged.
 | --- | --- | --- |
 | 0. Select the combined version | Complete | One optional combined VM, full agent workspace, complete selected PIOS environment and independent configuration are selected; standalone and split placement remain possible. |
 | 1. Publish the complete blueprint | Complete | Separate peecos repository and readable master are published; full stack, settings, bootstrap/handoff, image/recovery, source provenance and acceptance requirements agree and pass publication review. |
-| 2. Prove one combined runtime | Planned | One clean authorized instance provides all default workspace surfaces, a useful workspace task, governed PIOS intake/readback, native Builder handoff, bounded shared load, restart and independent recovery. |
+| 2. Prove one combined runtime | In progress — fresh-instance preparation | One clean authorized instance provides all default workspace surfaces, a useful workspace task, governed PIOS intake/readback, native Builder handoff, bounded shared load, restart and independent recovery. |
 | 3. Release a golden image | Planned | A data-empty artifact built from the accepted recipe has provenance, exact inventory and checksum; two fresh boots prove unique identities, no inherited access and milestone-2 behavior. |
 | 4. Prove independent evolution | Planned | Package update/rollback and a controlled combined-to-split move preserve accepted information, identities, grants, pending work and single-writer responsibility. |
 | 5. Demonstrate growth and economics | Planned | Actual owner needs justify capabilities/Skills/software, with measured cost and reversible changes; maintainability and recovery remain useful in practice. |
@@ -74,3 +74,17 @@ Core source/contract selection, actor/session access and dependency qualificatio
 are explicit milestone-2 prerequisites. Milestone exits and ownership are unchanged.
 Milestones 0–1 remain complete; milestone 2 remains planned; milestones 3–5 remain
 ahead. No roadmap progress: no runtime exit condition has passed in this audit.
+
+## Fresh combined VM selected — December 6, 2026
+
+Valto explicitly selected a fresh new combined VM. The existing Agent VM is the
+build workspace only. Prepare a separate clean instance with the complete Agent
+VM package and native PIOS package, distinct runtime identities/configuration and
+storage, then qualify its owner surfaces and governed first use.
+
+The Prifina default governs cloud identity and billing; current account, project
+and billing verification must precede new resource creation. The first account
+preflight encountered Google reauthentication-required errors on both authorized
+execution machines. The cloud lane waits for renewed owner sign-in; prepare the
+exact fresh-instance configuration and installation inputs meanwhile. No VM was
+created, and no runtime acceptance is inferred from this preparation.
