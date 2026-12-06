@@ -31,7 +31,17 @@ versions, providers and spending/resource limits, source/disclosure scope and
 independent recovery route. Reuse valid recorded choices. Technical access,
 configuration values and successful authentication do not supply missing grants.
 
-## Prepare and qualify both packages
+## Route by the selected profile
+
+For combined or split setup, qualify both packages at their declared locations.
+For agent-only, qualify the complete workspace; connect an existing remote PIOS
+only if selected and granted, without installing, rebinding or administering it.
+For pios-only, follow the included [Liquid bootstrap Skill](../../foundations/pios-solo-liquid/skills/pios-liquid-bootstrap/SKILL.md)
+for native PIOS; no workspace or desktop is required. Apply later handoff steps
+only to packages actually in setup scope. Existing accepted systems retain their
+current operator and identity unless the owner explicitly selected a transition.
+
+## Prepare and qualify the selected packages
 
 - Use a verified released image or an explicitly authorized implementation recipe.
   If neither exists, report the missing artifact/profile and work only within
@@ -39,14 +49,14 @@ configuration values and successful authentication do not supply missing grants.
 - Establish unique host/package identities and protected private access. Keep
   workspace and PIOS service identities, homes, state, credentials, grants and
   update policies separate. Do not substitute pane names for effective boundaries.
-- Deliver every default workspace capability in the foundation. Record exact
+- When the workspace is selected, deliver every default workspace capability in the foundation. Record exact
   Herdr/Ovis/agent/client versions and actual native-session binding, startup and
   environment loading. A running pane or stored layout is not resumed work.
-- Prepare native PIOS, its adopted contracts, instructions, Builder and durable
+- When native PIOS setup is selected, prepare its adopted contracts, instructions, Builder and durable
   context. Preserve existing owner/Core identity and pending information. Connect
   the workspace as a scoped consumer through the actual governed interface.
-- Complete one bounded workspace task with a retrievable artifact and the native
-  synthetic PIOS acceptance/readback path. Qualify required owner surfaces and
+- Complete the selected package’s first-use path: a bounded workspace task with
+  a retrievable artifact, native synthetic PIOS acceptance/readback, or both. Qualify required owner surfaces and
   effective package access/resource limits. Keep absent tests marked absent.
 - Establish independent recovery copies/material and verify restoration of the
   selected accepted PIOS state plus workspace pending work and checkpoint.
@@ -58,7 +68,7 @@ missing consequential authority must be resolved before dependent action.
 
 ## Complete native handoff and stand down
 
-Prepare the durable handoff record from the contract. Have the native Builder
+For native PIOS setup, prepare the durable handoff record from the contract. Have the native Builder
 load it and perform a fresh request with its own accepted tools, context and
 identity. Record its verified acceptance. Quiesce the setup writer, commit one
 responsibility transition, retire temporary setup grants/jobs and preserve native

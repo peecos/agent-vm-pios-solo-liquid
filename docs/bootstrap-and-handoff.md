@@ -3,6 +3,16 @@
 Status: requirements v0.1. The [bootstrap Skill](../skills/agent-vm-pios-bootstrap/SKILL.md)
 is an instruction draft, not an installer or completed operating instance.
 
+## Profile routing
+
+Combined and split setup qualify both packages at the selected locations.
+Agent-only setup qualifies the complete workspace; a remote PIOS connection is
+optional and does not authorize setup or administration of that existing system.
+PIOS-only setup follows the selected Liquid native baseline without requiring a
+workspace or desktop. Apply package-specific preparation and transfer only to
+what is enabled and in scope. Never create a PIOS instance to satisfy an optional
+connection or assume an existing native operator has handed over responsibility.
+
 ## Prepare and personalize
 
 1. Select combined, agent-only, pios-only or split placement and its authorized
@@ -13,9 +23,9 @@ is an instruction draft, not an installer or completed operating instance.
 3. Establish unique host/package identities and protected first-run claiming.
    Configure private owner access and a recovery route independent of fresh
    inference. Configure the selected service startup/environment deliberately.
-4. Prepare the complete workspace and its native context/session. Prepare the
-   PIOS runtime, adopted foundation documents, Builder Skill, data boundary and
-   owner context. Separate their actor/config/state/credential scopes.
+4. For each selected package, prepare its complete native context: the workspace
+   and session, or the PIOS runtime, adopted foundation documents, Builder Skill,
+   data boundary and owner context. Combined/split setup requires both. Separate their actor/config/state/credential scopes.
 5. Connect workspace to PIOS only through the selected governed contract and
    grant. Record actual endpoints; this specification invents none. Keep
    installed, authorized, reachable and accepted status distinct.
@@ -39,6 +49,9 @@ recovery. Workspace submission must use its own bounded actor; its acceptance
 receipt is not permission for direct Core writes or broader disclosure.
 
 ## Transfer routine responsibility
+
+The native PIOS transfer below applies when native setup or recovery is in scope.
+An agent-only consumer connection does not initiate a PIOS handoff.
 
 The durable handoff record names the human owner, current setup writer, native
 PIOS actor, workspace operator, actual delegation, package/config versions,

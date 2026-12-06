@@ -3,6 +3,9 @@
 Status: guide to personalize after a runtime is built and tested. No working
 endpoint, login command or downloadable image is supplied by this blueprint.
 
+For standalone profiles, follow the enabled package’s steps only. Agent-only
+operation does not require a PIOS connection; PIOS-only does not require a workspace.
+
 The deploying agent fills in the actual owner, machine, private entry and recovery
 route, native workspace/session, PIOS entry, provider/budget and accepted scope.
 Deliver credentials separately through protected custody. Do not replace these
