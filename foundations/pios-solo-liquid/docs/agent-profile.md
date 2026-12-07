@@ -54,6 +54,15 @@ remote inference service can supply intelligence without moving those native
 responsibilities to the external setup environment. Preserve the shared PIOS
 boundary and the selected runtime's permission and sandbox controls.
 
+## Enduring positions and current runtimes
+
+Follow the [position and History contract](agent-identity-and-history.md).
+The durable position definition and stable ID, accountable runtime/team assignment,
+actual execution instance and work provenance are separate. A CLI/session/host
+change preserves an adopted position; a Linux account or pane ID does not create
+one. Load existing Update/History context and current work by source coverage.
+Record missing definitions, assignments and coverage honestly until adopted.
+
 ## First interaction and continuity
 
 Document a real owner entry into native PIOS. For the recommended CLI options,
@@ -99,3 +108,7 @@ it does not certify every version, provider, platform or other agent.
 List a profile as “tested with” only when those stated tests have actually run,
 and report partial or failed results explicitly. Until then label it proposed,
 recommended or an initial test target, as appropriate.
+
+## Persistent identity is a separate profile
+
+This file qualifies a runtime choice. The [identity contract](agent-identity-and-history.md) governs persistent individuals, reusable roles, adoption and demand-driven activation. A chosen CLI/model is neither an adopted agent identity nor a mandate to instantiate a roster.

@@ -9,7 +9,7 @@ Existing owner production roadmaps and deployments are unchanged.
 | --- | --- | --- |
 | 0. Select the combined version | Complete | One optional combined VM, full agent workspace, complete selected PIOS environment and independent configuration are selected; standalone and split placement remain possible. |
 | 1. Publish the complete blueprint | Complete | Separate peecos repository and readable master are published; full stack, settings, bootstrap/handoff, image/recovery, source provenance and acceptance requirements agree and pass publication review. |
-| 2. Prove one combined runtime | Planned | One clean authorized instance provides all default workspace surfaces, a useful workspace task, governed PIOS intake/readback, native Builder handoff, bounded shared load, restart and independent recovery. |
+| 2. Prove one combined runtime | Current — separate development track | One clean authorized instance provides all default workspace surfaces, a useful workspace task, governed PIOS intake/readback, native Builder handoff, bounded shared load, restart and independent recovery. |
 | 3. Release a golden image | Planned | A data-empty artifact built from the accepted recipe has provenance, exact inventory and checksum; two fresh boots prove unique identities, no inherited access and milestone-2 behavior. |
 | 4. Prove independent evolution | Planned | Package update/rollback and a controlled combined-to-split move preserve accepted information, identities, grants, pending work and single-writer responsibility. |
 | 5. Demonstrate growth and economics | Planned | Actual owner needs justify capabilities/Skills/software, with measured cost and reversible changes; maintainability and recovery remain useful in practice. |
@@ -28,12 +28,11 @@ certification is supplied by this first documentation release.
 
 ## Next action
 
-Start the [implementation entry package](docs/implementation-readiness.md): pin
-one reusable Core realization and its adopted contract, qualify a complete first
-platform/dependency set, and define the owner/workspace/native session boundaries.
-Implement the recipe and synthetic acceptance before the corresponding authorized
-instance proof. Capture exact versions and real owner surfaces before treating
-the profile as usable; retain all default workspace surfaces.
+Continue the existing [runtime development track](https://github.com/peecos/agent-vm-pios-solo-liquid/pull/2):
+qualify the selected CLI, governed Core use and native Builder handoff, remaining
+workspace surfaces, shared load and accepted-state recovery. Its development
+recipe and instance evidence do not establish complete runtime acceptance. This
+public documentation alignment can publish independently of that draft release.
 
 ## Publication validation — December 6, 2026
 
@@ -74,3 +73,19 @@ Core source/contract selection, actor/session access and dependency qualificatio
 are explicit milestone-2 prerequisites. Milestone exits and ownership are unchanged.
 Milestones 0–1 remain complete; milestone 2 remains planned; milestones 3–5 remain
 ahead. No roadmap progress: no runtime exit condition has passed in this audit.
+
+## Standalone workspace source and agent identity alignment — December 8, 2026
+
+The owner selects a separate `peecos/agent-vm-starter` public master for the
+independently useful workspace. It supports PIOS absent or remote. This combined
+profile will pin that complete source and the selected Solo Liquid foundation;
+it does not maintain another workspace master. The December 8 PIOS persistent-agent
+model informs demand-driven creation, distinct adoption/operation/runtime states,
+source-linked History and owner transfer. No predefined personal roster is adopted.
+
+This is source alignment within milestone 2's identity and native-handoff work.
+Update the generic masters/Skills and templates, review one complete package,
+then apply a versioned guidance upgrade to the selected reference instance.
+The existing runtime development PR retains its independent acceptance boundary.
+Milestones 0–1 remain complete, 2 current in the development track, and 3–5 planned.
+Documentation publication and installed guidance do not pass runtime/image exits.

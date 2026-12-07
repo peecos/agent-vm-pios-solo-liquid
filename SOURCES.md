@@ -5,9 +5,9 @@ assistance. Its first master is version 0.1, December 6, 2026.
 
 | Foundation | Adopted basis | Local material / authority |
 | --- | --- | --- |
-| Agent VM Starter | Owner-provided v0.9, November 26, 2026 | [Complete public adaptation](foundations/agent-vm-starter.md). The original is private and is not redistributed with private instance observations. This adaptation is sufficient to understand the generic workspace requirements. |
-| PIOS Solo Liquid | Master 0.4; source commit `01da7f243f6a6419acdd331f7f77a4cb8331c615` | [Exact pinned documents and Skills](foundations/pios-solo-liquid/README.md), with [file hashes](foundations/pios-solo-liquid.manifest.json). [Upstream source](https://github.com/peecos/pios-solo-liquid) retains authority over that standalone profile. |
-| Shared PIOS framework | Reviewed framework commit `b3eb8b8b3ddc395bb8c4796b22609df0e7903a8f` | [Official master](https://github.com/peecos/pios/blob/b3eb8b8b3ddc395bb8c4796b22609df0e7903a8f/index.html) and [hosting/boundary companion](https://github.com/peecos/pios/blob/b3eb8b8b3ddc395bb8c4796b22609df0e7903a8f/docs/hosting-core-boundaries-and-portability-principles-v0.1.md). Shared contracts are not redefined here. |
+| Agent VM Starter | Standalone public master 0.2; source commit `a084364a872036281825dbd03057cc5d6b8aa6a6` | [Exact pinned workspace source](foundations/agent-vm-starter/SPECIFICATION.md) and [manifest](foundations/agent-vm-starter.manifest.json). [Upstream](https://github.com/peecos/agent-vm-starter) owns general workspace requirements. |
+| PIOS Solo Liquid | Master 0.6; source commit `63168a3fafc31591ab9698481841b1f68c2203d9` | [Exact pinned documents and Skills](foundations/pios-solo-liquid/README.md), with [file hashes](foundations/pios-solo-liquid.manifest.json). [Upstream](https://github.com/peecos/pios-solo-liquid) retains authority over that standalone profile. |
+| Shared PIOS framework | Reviewed framework commit `0faffaba4e077b345d33456b0d3efc14c9cb36eb` | [Official master](https://github.com/peecos/pios/blob/0faffaba4e077b345d33456b0d3efc14c9cb36eb/index.html) and [hosting/boundary companion](https://github.com/peecos/pios/blob/0faffaba4e077b345d33456b0d3efc14c9cb36eb/docs/hosting-core-boundaries-and-portability-principles-v0.1.md). Shared contracts are not redefined here. |
 | Liquid Software | Reviewed source commit `c6f6f8f3f13c1a4e743e8ebfe226587d5e72cd5d` | [Principles](https://valto.github.io/liquid/) and [versioned source](https://github.com/valto/liquid/tree/c6f6f8f3f13c1a4e743e8ebfe226587d5e72cd5d). Information continuity, adaptive interfaces, capability economics and documentation as foundations guide realization. |
 
 Private-source provenance: the owner-provided Starter v0.9 source has SHA-256
@@ -52,3 +52,12 @@ review changed contracts and repeat affected acceptance. Do not automatically
 adopt upstream HEAD into owner instances. Record implementation versions and
 actual tests separately from documentation pins. No PIOS compatibility level,
 wire protocol, deployed adapter or tested runtime is conferred by this repository.
+
+## Standalone workspace source — December 8, 2026
+
+The complete public workspace is now authored in `peecos/agent-vm-starter`.
+This composition consumes exact selected files; its old adaptation path is only
+a navigation pointer. Refresh both upstreams deliberately and retain their own
+masters/roadmaps. A source pin is documentation provenance, not runtime adoption.
+The PIOS persistent-profile schema remains a draft optional representation.
+No private named roster, owner History or profile assignment is embedded here.

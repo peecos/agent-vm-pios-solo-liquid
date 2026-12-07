@@ -24,7 +24,7 @@ by the independent reviewer.
 
 Source requirements: [configuration](configuration.md),
 [handoff](bootstrap-and-handoff.md), [profiles](deployment-profiles.md),
-[full workspace foundation](../foundations/agent-vm-starter.md),
+[full workspace foundation](../foundations/agent-vm-starter/SPECIFICATION.md),
 [image/recovery](golden-image-and-recovery.md), and
 [acceptance](acceptance.md). The one-host composition, open agent eligibility,
 separate settings and complete workspace remain the adopted direction.

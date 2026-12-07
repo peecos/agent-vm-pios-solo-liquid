@@ -1,0 +1,102 @@
+{
+  "source_repository": "https://github.com/peecos/agent-vm-starter",
+  "source_revision": "a084364a872036281825dbd03057cc5d6b8aa6a6",
+  "snapshot_kind": "complete public documentation, Skills and document-rendering source; no runtime implementation",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 20,
+      "sha256": "e99f6ee4eb88882ea6589ecb717e10a41401763241b246b6821bc091cfe2227e"
+    },
+    {
+      "path": ".nojekyll",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 1442,
+      "sha256": "6fe3ca95ee16aa7ae7ed861452fc1a2ccdc3dddb72c29f4cd571f9e6e893615e"
+    },
+    {
+      "path": "LICENSE.md",
+      "bytes": 18656,
+      "sha256": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94"
+    },
+    {
+      "path": "NOTICE",
+      "bytes": 236,
+      "sha256": "c214833e3e2ec96dc90176ac56c77097a2b5adc2abecd106f312fa312132e0d4"
+    },
+    {
+      "path": "OPENNESS.md",
+      "bytes": 295,
+      "sha256": "9808a79a396ae7aad823c88b1f8584b00a05e389c66084422c8579fc3657b82a"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1946,
+      "sha256": "6f7bbcc7822601498805aff4adfa39f4b9d0099c9918d90e4b34af1b951c26cd"
+    },
+    {
+      "path": "ROADMAP.md",
+      "bytes": 1365,
+      "sha256": "ad9c7baa49c4eff3245c0775365b6fb31c22996c17c52b0220d889946d4cc14b"
+    },
+    {
+      "path": "SOURCES.md",
+      "bytes": 1937,
+      "sha256": "197f155d44083c17bc5a6fea4f86c39473e78d5ab50fd28cc542062cf1601423"
+    },
+    {
+      "path": "SPECIFICATION.md",
+      "bytes": 18047,
+      "sha256": "5177ce59baab49f278cc6f398d1fb8856cab9be3765628a01ceb01916f0dbf80"
+    },
+    {
+      "path": "TRADEMARKS.md",
+      "bytes": 787,
+      "sha256": "5fbe03939856aeb6aa555f53f752a14726f88fb938f29f987a22a4d497e56d74"
+    },
+    {
+      "path": "docs/FIRST-USE.template.md",
+      "bytes": 1198,
+      "sha256": "07b262f0f69219c0fe67b73135eea17527cadc1cd6e3d21f1acfa5a39f83ba6c"
+    },
+    {
+      "path": "docs/acceptance.md",
+      "bytes": 2022,
+      "sha256": "741c8575bdecdf00e592d5113ccf33557b703e4f7628ee621fbb69c4d2989379"
+    },
+    {
+      "path": "docs/agent-identity-and-history.md",
+      "bytes": 6640,
+      "sha256": "ddf89a487229c35c95d2259fa9229296865496564477a44f8bb54db48dd017b1"
+    },
+    {
+      "path": "index.html",
+      "bytes": 21747,
+      "sha256": "1b905c2e65ff77734708e7945e951d4711c1d69b7fd447a8e78d779d233f8154"
+    },
+    {
+      "path": "requirements-build.txt",
+      "bytes": 16,
+      "sha256": "86447369d361ed69cafded89a3120c08cd5c91248800ac478ed310a1dc5cc544"
+    },
+    {
+      "path": "scripts/LICENSE",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "scripts/render.py",
+      "bytes": 2271,
+      "sha256": "88613c294c2e22f28fc1ae6bee9f969ea053cdbe8eb1fba24df9ec5fb90de083"
+    },
+    {
+      "path": "skills/agent-vm-bootstrap/SKILL.md",
+      "bytes": 3461,
+      "sha256": "ed5afe02e4d8b80e326f20bcb4da08b71236520aabe7faa10f3aa0d2ea91305f"
+    }
+  ]
+}

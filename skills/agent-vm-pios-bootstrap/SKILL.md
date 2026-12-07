@@ -11,13 +11,23 @@ capabilities and delegation. Claude Code CLI and Codex CLI are recommended
 references, not exclusive requirements or certified profiles.
 
 Read the [master](../../index.html), [profiles](../../docs/deployment-profiles.md),
-[full workspace foundation](../../foundations/agent-vm-starter.md),
+[full workspace foundation](../../foundations/agent-vm-starter/SPECIFICATION.md),
 [handoff](../../docs/bootstrap-and-handoff.md) and
 [acceptance plan](../../docs/acceptance.md). Read image/recovery guidance when
 using or creating an image. The included [native Builder Skill](../../foundations/pios-solo-liquid/skills/pios-liquid-builder/SKILL.md)
 provides native PIOS responsibilities. This composition changes its dedicated
 physical placement to the declared PIOS environment on a combined host; it does
 not relax its authority, continuity or handoff requirements.
+
+## Select profiles from demand
+
+Read the [identity/History contract](../../foundations/pios-solo-liquid/docs/agent-identity-and-history.md).
+Use existing capabilities and bounded workers when sufficient. Create/adopt only
+profiles justified by a continuing relationship, distinct mandate/perspective,
+independence or capacity; enable a selected verified accountable assignment.
+Names/personality are optional presentation. Reuse existing History/newer work,
+preserve actual execution attribution and keep workspace/native authority separate.
+No fixed roster, mass ID generation or model loops are bootstrap defaults.
 
 ## Establish the actual scope
 
