@@ -1,6 +1,6 @@
 {
   "source_repository": "https://github.com/peecos/pios-solo-liquid",
-  "source_revision": "9b09de4fea44539e1e9b18849014893665f440d8",
+  "source_revision": "d86f7b1eca43497444b4f01ce9e4fa99ea8f9f24",
   "snapshot_kind": "selected exact documentation and Skills; no runtime implementation",
   "files": [
     {
@@ -66,7 +66,7 @@
     {
       "path": "index.html",
       "bytes": 43976,
-      "sha256": "c0e626df826df1cbd38f616a474ffe9031445b2ec2e00c05b6722a9dbe370822"
+      "sha256": "d5b2b182d8aae3b25d843cd49666068d5349519ae1435ac8542e75f6f228462d"
     },
     {
       "path": "skills/pios-liquid-bootstrap/SKILL.md",
