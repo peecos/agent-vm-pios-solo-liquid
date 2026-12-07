@@ -22,8 +22,10 @@ on entry, resume or handoff. Resolve position/adoption status separately from th
 current assignment and actual runtime/session/host. Reuse existing Updates/History,
 follow source coverage into newer current work, and keep acknowledgement and unknown
 outcomes explicit. Preserve original operation IDs and scoped writer responsibility.
-A missing position ID remains pending until deliberate adoption; do not promote a
-session ID or create a parallel registry/accumulating summary to fill the gap.
+A role candidate or blank template needs no ID. Deliberate persistent-profile
+creation establishes its stable ID; adoption, assignment, enabling and observed
+runtime remain separate. Do not promote a session ID or create a parallel
+registry/accumulating summary to fill a gap.
 
 
 ## Select identities through actual demand
