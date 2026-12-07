@@ -1,6 +1,6 @@
 {
   "source_repository": "https://github.com/peecos/agent-vm-starter",
-  "source_revision": "a084364a872036281825dbd03057cc5d6b8aa6a6",
+  "source_revision": "ef84adfb38cf554e04b8b9bb433b31cc141ed66e",
   "snapshot_kind": "complete public documentation, Skills and document-rendering source; no runtime implementation",
   "files": [
     {
@@ -75,8 +75,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 21747,
-      "sha256": "1b905c2e65ff77734708e7945e951d4711c1d69b7fd447a8e78d779d233f8154"
+      "bytes": 21770,
+      "sha256": "602e9b5f60fdfec97d132ae1eb35c19661265cfe0fd59aab8fbeffa8e9c18e9f"
     },
     {
       "path": "requirements-build.txt",
@@ -90,8 +90,8 @@
     },
     {
       "path": "scripts/render.py",
-      "bytes": 2271,
-      "sha256": "88613c294c2e22f28fc1ae6bee9f969ea053cdbe8eb1fba24df9ec5fb90de083"
+      "bytes": 2294,
+      "sha256": "b56dd4340276087ed03f2d51659ce003761ec083b45b9cd0aeaa965b403ce619"
     },
     {
       "path": "skills/agent-vm-bootstrap/SKILL.md",
