@@ -49,3 +49,7 @@ material, reconstruct the destination, rebind identity/trust/grants as appropria
 verify accepted operations, then switch responsibility and retire the old writer.
 A new URL alone does not prove the move. Preserve originals and rollback records;
 never create a second active Core or replay interrupted consequential work.
+
+## Independent workspace source
+
+The [standalone Agent VM Starter](https://github.com/peecos/agent-vm-starter) owns the complete workspace contract. Its source is pinned here. Agent-only deployments remain useful with PIOS absent or remote; connecting an external PIOS does not bootstrap or take over that instance. Combined and split deployments retain separate package identities, settings, accepted scope and authority.

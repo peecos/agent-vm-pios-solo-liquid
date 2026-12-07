@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light">
 <title>Agent VM + PIOS Solo Liquid — Master Document</title>
-<meta name="description" content="A complete agent computer and PIOS Solo Liquid, together in one optional VM with independent settings, authority and recovery. Master blueprint 0.2.">
+<meta name="description" content="A complete agent computer and PIOS Solo Liquid, together in one optional VM with independent settings, authority and recovery. Master blueprint 0.3.">
 <link rel="canonical" href="https://peecos.github.io/agent-vm-pios-solo-liquid/">
 <style>
 *{box-sizing:border-box}
@@ -71,11 +71,11 @@ section{break-inside:avoid}
 <body>
 <a class="skip" href="#main">Skip to master</a>
 <header>
-<div class="eyebrow">peecos · combined version · master 0.2</div>
+<div class="eyebrow">peecos · combined version · master 0.3</div>
 <h1>Agent VM + PIOS Solo Liquid</h1>
 <p class="lead">A full agent computer and a personal intelligence operating environment. One optional VM, independently configured packages, and a path to separate deployment.</p>
 <div class="status">
-<strong>Blueprint revision · December 7, 2026.</strong> The combined version is defined. A first development VM has been created; complete operating acceptance and a golden image remain to be demonstrated.</div>
+<strong>Blueprint release · December 8, 2026.</strong> The combined version is defined. A first development VM is being qualified; complete operating acceptance and a golden image remain to be demonstrated.</div>
 <details class="mobile-toc">
 <summary>Contents</summary>
 <ol>
@@ -194,7 +194,7 @@ section{break-inside:avoid}
 <section id="foundations">
 <h2>2. Foundations and source authority</h2>
 <p>This is a separate combined version under peecos. It composes the complete Agent VM Starter requirements and a pinned PIOS Solo Liquid foundation. The shared PIOS framework governs architecture, meaning and compatibility; Liquid Software guides realization through use.</p>
-<p>The <a href="foundations/agent-vm-starter.md">public Starter foundation</a> adapts the owner-provided v0.9 without private instance records. The <a href="foundations/pios-solo-liquid/README.md">Liquid snapshot</a> retains exact source documents and Skills. <a href="SOURCES.md">Source provenance and deliberate adaptations</a> identify what this composition changes.</p>
+<p>The <a href="foundations/agent-vm-starter/SPECIFICATION.md">pinned Starter master</a> comes from the independently maintained <a href="https://github.com/peecos/agent-vm-starter">Agent VM Starter repository</a>; PIOS may be absent or external in that profile. The <a href="foundations/pios-solo-liquid/README.md">Liquid snapshot</a> retains exact source documents and Skills. <a href="SOURCES.md">Source provenance and deliberate adaptations</a> identify what this composition changes.</p>
 <p>The upstream dedicated Solo Liquid profile remains distinct. This combined profile changes physical placement: its PIOS package occupies a declared runtime environment within the shared host. Native responsibility, owner authority, canonical information, governed interfaces and recovery retain their meaning.</p>
 </section>
 <section id="profiles">
@@ -299,7 +299,7 @@ section{break-inside:avoid}
 </tbody>
 </table>
 </div>
-<p>The <a href="foundations/agent-vm-starter.md">complete public foundation</a> specifies startup, environment loading, private access, provider routes/budgets, workspace authority, optional integrations, continuous jobs, image hygiene, ownership transfer and upkeep. None of these default surfaces may be silently omitted to fit an undersized host.</p>
+<p>The <a href="foundations/agent-vm-starter/SPECIFICATION.md">complete public foundation</a> specifies startup, environment loading, private access, provider routes/budgets, workspace authority, optional integrations, continuous jobs, image hygiene, ownership transfer and upkeep. None of these default surfaces may be silently omitted to fit an undersized host.</p>
 <p>Ubuntu 24.04 LTS/x86-64 is an inherited reference family; actual patched releases and package compatibility must be selected and recorded. The inherited 4-vCPU/16-GiB/100-GiB reference is a measurement starting point, not a tested combined minimum. Specialist toolchains and GPU workloads remain optional.</p>
 </section>
 <section id="interfaces">
@@ -311,8 +311,9 @@ section{break-inside:avoid}
 </section>
 <section id="agents">
 <h2>7. Agents, roles and Liquid realization</h2>
-<p>The enduring agent position is separate from its current runtime/team assignment and execution instances. Preserve an adopted position ID across CLI, model, session and host changes; names, Linux users and pane IDs are not position IDs. Record actual executor/host and scoped responsibility, including explicit team membership when several runtimes serve one position. Workspace and native PIOS remain independently governed.</p>
-<p>On entry and handoff, reuse existing owner-facing Updates and History, follow source coverage into newer work, and reconcile pending operations before execution. Keep published, acknowledged and decided distinct; do not create another accumulating per-agent summary. Definitions, bindings and adoption remain pending until deliberately established under PIOS System governance. See the <a href="foundations/pios-solo-liquid/docs/agent-identity-and-history.md">Liquid position and History contract</a>. Its shared semantics do not grant this workspace native access.</p>
+<p>Keep reusable professional roles, persistent agent profiles, accountable operational assignments, actual execution and optional names/personality distinct. Stable identity survives runtime, machine or name changes. Peers may be contacted directly; manager/worker composition supplies scoped execution under a mandate, not standing rank.</p>
+<p>Actual needs govern creation. Use existing agents, Skills and bounded workers when sufficient; establish a persistent profile for a justified continuing relationship, perspective, mandate, independence or capacity. Adoption, enabled operation and observed runtime are separate. No fixed named roster, one-profile-per-role scheme or general registry is required. See the <a href="foundations/pios-solo-liquid/docs/agent-identity-and-history.md">identity and History contract</a> and its optional upstream reference format.</p>
+<p>Reuse existing owner Updates/History and current work beyond known source coverage. Preserve original actors and work/operation IDs, explicit team membership and scoped writers. Voice is an interface; a profile, name or instruction file does not prove actual capability or authority. Workspace and native PIOS remain independently governed.</p>
 <p>
 <strong>Any capable agent/runtime can qualify. Claude Code CLI and Codex CLI are recommended reference options.</strong> Either package can choose its own agent, model, provider and execution policy. Recommendation is separate from “tested with,” which requires exact versions, scenarios, dates, outcomes and evidence. No combined agent/runtime is certified here.</p>
 <p>PIOS Main, Coordinator, Builder, Interface, Backup and Security are responsibilities, not mandatory separate models or always-running processes. Roles use shared instructions, Skills and durable context. The Builder develops the capabilities actual use calls for, choosing agent fulfillment, a Skill, existing tools, dedicated software or a combination.</p>
@@ -344,15 +345,15 @@ section{break-inside:avoid}
 <p>Keep the data-empty release, non-secret instance manifest, owner state and protected secrets/grants separate. Prepare a clean golden source, not a cleaned-up owner machine. Exclude authentication, prior sessions, owner data, paired devices and producer access; regenerate unique clone identity.</p>
 <p>First boot supplies owner binding, authorized package connections and resource limits, protected access, storage and independent recovery. Verify two fresh boots and the same first-use/handoff/recovery outcomes as a fresh VM. Record inventory, licenses, artifact checksum, source/build provenance, actual support scope and limitations.</p>
 <p>
-<strong>A first development recipe is being qualified; no accepted golden image is released yet.</strong> See <a href="docs/golden-image-and-recovery.md">image, update and recovery requirements</a>.</p>
+<strong>No accepted runtime or golden image is released yet.</strong> See <a href="docs/golden-image-and-recovery.md">image, update and recovery requirements</a>.</p>
 </section>
 <section id="operations">
 <h2>12. Upkeep, administration and optional work</h2>
 <p>Owner-instance upkeep is separate from periodic golden-template refresh. The owner chooses updates, OS/reboot policy, budgets, backups and optional support; this blueprint offers no central maintenance SLA. Package updates preserve the other scope, native sessions and accepted state. A new seed cannot replace a working data disk as an upgrade.</p>
 <p>A selected provisioner may administer during setup; accepted transfer verifies full human cloud/guest/billing/recovery control and reconciles inherited or third-party authority. A cloned disk or project role alone is not that receipt. Private source/state remains until accepted disposition.</p>
 <p>Optional continuous jobs need explicit purpose, actor, input/output scope, provider/budget, schedule, limits, retry/reconciliation, cancellation and notification behavior. Public routes, email onboarding, voice, connectors and broad information adoption do not activate merely because capabilities are installed. Voice reuses an existing selected voice agent through a bounded connector.</p>
-<p>Optional email can use one shared inbox per owner environment, with explicit agent attribution and a separate stable conversation reference. Preserve reply subjects, work and operation identities across runtime changes; reuse existing History rather than additional contact summaries. A credential-holding workspace connector preserves native PIOS permissions. See <a href="docs/shared-agentmail.md">shared email, custody, recovery and acceptance</a> and its <a href="skills/shared-agentmail/SKILL.md">CLI skill</a>. This does not activate unattended replies or mailbox access for every agent.</p>
 </section>
+<p>Optional email can use one shared inbox per owner environment, with explicit agent attribution and a separate stable conversation reference. Preserve reply subjects, work and operation identities across runtime changes; reuse existing History rather than additional contact summaries. A credential-holding workspace connector preserves native PIOS permissions. See <a href="docs/shared-agentmail.md">shared email, custody, recovery and acceptance</a> and its <a href="skills/shared-agentmail/SKILL.md">CLI skill</a>. This does not activate unattended replies or mailbox access for every agent.</p>
 <section id="evolution">
 <h2>13. Grow through use; separate when useful</h2>
 <p>Keep stable capability meanings, information and authority while changing realization. A request may be fulfilled directly; repeated work may justify a Skill, deterministic tool or materialized service. Measure outcome, reliability, latency, lifecycle cost and reversibility. Avoid building a framework or every provider variant before useful first use.</p>
@@ -367,7 +368,7 @@ section{break-inside:avoid}
 <section id="roadmap">
 <h2>15. Status and next milestone</h2>
 <p>
-<strong>Master 0.2 · December 7, 2026 · Position and History continuity.</strong> This release establishes a separate master, public full-workspace foundation, pinned Liquid documents/Skills, configuration convention, combined bootstrap Skill and acceptance requirements. A first development VM and executable recipe are now being qualified. Full runtime acceptance and a tested golden image remain pending.</p>
+<strong>Master 0.3 · December 8, 2026 · Independent workspace source and persistent profiles.</strong> This release establishes a separate master, public full-workspace foundation, pinned Liquid documents/Skills, configuration convention, combined bootstrap Skill and acceptance requirements. A first development VM and executable recipe are being qualified. This source revision certifies no complete runtime or golden image.</p>
 <p>The <a href="ROADMAP.md">roadmap</a> tracks concept selection, publication, one working combined runtime, golden image, independent evolution and growth/economics. The next implementation milestone proves one authorized clean combined instance. Existing standalone PIOS and owner production roadmaps retain their own status.</p>
 </section>
 <section id="openness">
@@ -380,6 +381,6 @@ section{break-inside:avoid}
 </section>
 </div>
 </main>
-<footer>Agent VM + PIOS Solo Liquid · Valto Loikkanen / peecos · CC BY 4.0 · Master 0.2</footer>
+<footer>Agent VM + PIOS Solo Liquid · Valto Loikkanen / peecos · CC BY 4.0 · Master 0.3</footer>
 </body>
 </html>

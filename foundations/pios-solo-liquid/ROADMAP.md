@@ -130,3 +130,17 @@ This changes the selected handoff acceptance detail, not the current runtime
 status. Milestone 0 is complete; 1 live website and 2 bootstrap remain current;
 3 growth and 4 continuity/economics remain planned. No roadmap progress: no live
 publication, native bootstrap or identity-adoption exit has passed in this revision.
+
+## Demand-driven persistent agents — December 8, 2026
+
+The owner selects alignment with PIOS framework commit `0faffaba4e077b345d33456b0d3efc14c9cb36eb`.
+Step 2a clarifies reusable roles, optional named presentation, persistent profiles,
+accountable assignments and observed runtimes. Step 2b qualifies only the selected
+native assignment; actual need and an attributable mandate govern later creation
+and activation. The upstream profile schema is optional, not a new compatibility
+requirement or a reason to instantiate a roster. Golden-image templates remain
+owner-neutral. Shared-host composition consumes this source through a pin.
+
+Publication/Skill alignment changes no runtime acceptance exit. Milestone 0 is
+complete; 1 website publication and 2 bootstrap remain current as recorded above;
+3 growth and 4 continuity/economics remain planned.

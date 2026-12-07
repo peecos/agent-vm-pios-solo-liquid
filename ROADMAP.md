@@ -28,13 +28,11 @@ certification is supplied by this first documentation release.
 
 ## Next action
 
-Use the now-qualified private HTTPS workspace entry and complete the owner's
-browser pairing. Then authenticate the selected CLI in its two independent
-scopes, implement and qualify the governed Core connection, and prove
-native Builder responsibility, remaining workspace surfaces, bounded shared load
-and accepted-state recovery. The
-[first development instance](docs/first-development-instance.md) records what is
-already installed and tested. Keep the installer quiescent before native proof.
+Use the qualified private workspace entry and complete the selected CLI/native
+first-use package: independent CLI scopes, governed Core intake/readback, native
+Builder responsibility, remaining workspace surfaces, bounded shared load and
+accepted-state recovery. Keep setup quiescent before native proof. The source
+alignment below changes guidance, not the actual adoption or handoff phase.
 
 ## Publication validation — December 6, 2026
 
@@ -253,3 +251,20 @@ canonical PIOS intake remain separate. Full milestone-2 runtime acceptance is
 still open; milestones 0–1 are complete and 3–5 planned. Next complete selected
 CLI authentication and native Builder/governed Core qualification. The first
 owner-requested email can separately qualify actual sending and Gmail behavior.
+
+## Standalone workspace source and agent identity alignment — December 8, 2026
+
+
+The owner selects a separate `peecos/agent-vm-starter` public master for the
+independently useful workspace. It supports PIOS absent or remote. This combined
+profile will pin that complete source and the selected Solo Liquid foundation;
+it does not maintain another workspace master. The December 8 PIOS persistent-agent
+model informs demand-driven creation, distinct adoption/operation/runtime states,
+source-linked History and owner transfer. No predefined personal roster is adopted.
+
+This is source alignment within milestone 2's identity and native-handoff work.
+Update the generic masters/Skills and templates, review one complete package,
+then apply a versioned guidance upgrade to the selected reference instance.
+The existing runtime development PR retains its independent acceptance boundary.
+Milestones 0–1 remain complete, 2 current in the development track, and 3–5 planned.
+Documentation publication and installed guidance do not pass runtime/image exits.

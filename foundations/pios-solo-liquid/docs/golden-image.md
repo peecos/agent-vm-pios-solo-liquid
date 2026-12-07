@@ -124,3 +124,7 @@ separate from image boot and Linux/instance identity creation. Recovery of the s
 instance preserves its adopted position/work IDs and context references. Owner
 transfer must explicitly select what may transfer; never relabel old attribution
 or inherit the former owner's agent relationship merely by copying the VM.
+
+## Profile creation after first boot
+
+Ship neutral responsibility patterns and optional profile templates. Do not mint persistent owner profiles/IDs, copy names/personas, adopt assignments or enable loops at image creation or unattended boot. Actual demand and an attributable owner mandate select the profiles to create/adopt; the selected reference format assigns its stable ID at deliberate profile creation. Keep same-owner recovery distinct from a different-owner transfer under the [identity contract](agent-identity-and-history.md).

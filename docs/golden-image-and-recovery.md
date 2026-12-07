@@ -81,3 +81,7 @@ When selected, apply [shared email](shared-agentmail.md) for separate credential
 custody, workspace/native authority, attribution, conversation/operation continuity,
 actual send/Gmail acceptance and image/owner-transfer exclusions. No automatic
 responder or native mailbox grant follows from installation.
+
+## Persistent profiles and owner transfer
+
+Images contain neutral responsibility templates and Skills, not adopted owner profiles, names/personas, assignments, History or runtime bindings. Actual need and an attributable mandate govern deliberate profile creation/adoption after setup. Same-owner recovery preserves identities and pending operations; different-owner transfer explicitly selects what can carry and establishes that owner's relationships. Source upgrade alone does not activate agents.

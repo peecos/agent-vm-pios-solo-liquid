@@ -36,3 +36,13 @@ then bind and qualify one assignment. Preserve any already adopted identity.
 Keep actual execution/host attribution separate. Do not mint a position ID from
 this file or copy a CLI/pane/Core/instance ID into that role. Ordinary authorized
 workspace tasks continue under their current identities while adoption is prepared.
+
+## Deliberate profile creation and lifecycle
+
+This inventory describes observed bindings and gaps; it is not itself an adopted
+profile. Role candidates need no stable ID. If a justified persistent profile is
+created using the optional upstream format, assign its stable agent_id deliberately
+and record recognized/adopted/retired independently from disabled/enabled/paused
+operation and timestamped runtime observation. A new name or session creates no
+mandate. Select only what actual needs justify; no fixed named roster is installed.
+Existing History and pending operations retain their original actors and identities.

@@ -108,3 +108,7 @@ it does not certify every version, provider, platform or other agent.
 List a profile as “tested with” only when those stated tests have actually run,
 and report partial or failed results explicitly. Until then label it proposed,
 recommended or an initial test target, as appropriate.
+
+## Persistent identity is a separate profile
+
+This file qualifies a runtime choice. The [identity contract](agent-identity-and-history.md) governs persistent individuals, reusable roles, adoption and demand-driven activation. A chosen CLI/model is neither an adopted agent identity nor a mandate to instantiate a roster.

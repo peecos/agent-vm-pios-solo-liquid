@@ -23,3 +23,14 @@ Use existing Updates/History and per-source coverage, then current/newer work.
 Keep reported, acknowledged and decided separate; reconcile uncertain operations.
 Retain original work IDs and actual executor provenance. Never create a second
 accumulating agent summary or treat a runtime ID as a canonical position ID.
+
+## Persistent profiles from actual needs
+
+Use the pinned identity/History contract and its optional upstream profile model.
+Roles, names/personality, persistent identity, accountable assignments and observed
+runtime are separate. Owner-facing peers have no standing rank from manager/worker
+labels. Use existing Skills and bounded workers first; create/adopt a profile only
+for a justified continuing relationship, distinct mandate/perspective, independence
+or capacity, then enable only its verified assignment within the owner mandate.
+No fixed roster, inherited personal names, mass IDs or background model loops are
+setup defaults. Preserve actual execution provenance, current work and sole writers.

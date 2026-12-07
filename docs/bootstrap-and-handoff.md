@@ -117,3 +117,7 @@ When selected, apply [shared email](shared-agentmail.md) for separate credential
 custody, workspace/native authority, attribution, conversation/operation continuity,
 actual send/Gmail acceptance and image/owner-transfer exclusions. No automatic
 responder or native mailbox grant follows from installation.
+
+## Persistent identity and demand-driven adoption
+
+Apply the [Liquid identity/History contract](../foundations/pios-solo-liquid/docs/agent-identity-and-history.md) and [workspace contract](../foundations/agent-vm-starter/docs/agent-identity-and-history.md). Recognize necessary responsibilities first; create/adopt only justified profiles. Distinguish definition, configured operation and observed execution. Qualify the selected native assignment during handoff while preserving setup quiescence, original operations and one writer. A named roster or shared registry is not a prerequisite. Ordinary workspace use does not adopt or administer native PIOS.
