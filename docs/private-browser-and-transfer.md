@@ -22,16 +22,20 @@ It is prepared guidance; an active browser address requires per-instance receipt
    Browser entry requires no exit node, subnet advertising, Tailscale SSH or
    public Funnel. Preserve existing network policies; do not widen access merely
    because a connection fails. Resolve any paid-plan decision separately.
-3. Preserve a hash-checked copy of the workspace Caddy configuration. Add only
-   the verified tailnet DNS hostname beside `agent-pios.localhost` in its host
-   allowlist. Keep loopback binding, the workspace runtime user, backend 4280 and
-   wrong-host rejection. Validate before replacing or restarting this frontend.
-   Keep the native PIOS frontend and its credentials separate.
+3. Preserve a hash-checked copy of the workspace Caddy configuration. Keep the
+   IAP frontend on loopback 4180 and add a separate loopback 4182 frontend for
+   Serve. The new frontend requires the exact verified DNS hostname and the
+   selected owner's Tailscale-User-Login header in addition to Ovis authentication.
+   Do not allow the IAP localhost hostname on the Serve frontend: HTTPS SNI and
+   HTTP Host can differ. Keep the workspace runtime user, backend 4280 and
+   wrong-host rejection. Validate before replacement or restart. Forward HTTPS
+   and the actual verified Host/client information for secure cookies and origin
+   checking. Native PIOS remains on its separate frontend with separate credentials.
 4. Inspect current Serve configuration before changing it. On a fresh node with
    no existing routes, configure private HTTPS proxying to the workspace frontend:
 
    ```sh
-   sudo tailscale serve --bg --https=443 http://127.0.0.1:4180
+   sudo tailscale serve --bg --https=443 http://127.0.0.1:4182
    ```
 
    Confirm the installed CLI's syntax, tailnet HTTPS availability, actual request
@@ -43,7 +47,13 @@ It is prepared guidance; an active browser address requires per-instance receipt
 5. Keep workspace Ovis authentication required. Tailnet membership is not proof
    that the browser user is the owner. Retrieve the fresh workspace token through
    the owner's administrative channel; never put it in a URL, chat, Git, shared
-   file or History. No native credential enters the workspace, even for a test.
+   file or History. Alternatively, use the installed Ovis version's authenticated
+   device-pairing flow to issue a single-use short-lived code for the owner's
+   browser. Treat that code as a credential: deliver it privately, exclude it
+   from repository/shared/History records, and verify the device cookie and
+   actual browser connection after use. Do not expose the long-lived workspace
+   token to create a convenient sign-in link. No native credential enters the
+   workspace, even for a test.
 6. Verify HTTPS and login from an authorized tailnet device, rejected anonymous
    and synthetic invalid API/WebSocket authentication, authenticated Ovis behavior,
    wrong-host rejection at Caddy and through Serve, cross-origin protection, and
@@ -52,14 +62,26 @@ It is prepared guidance; an active browser address requires per-instance receipt
    that public Funnel is off. Preserve native isolation and independent IAP access.
    A headless browser check does not prove owner-visible use or native acceptance.
 
+`deploy/ubuntu/activate_private_browser.py` applies the qualified two-listener
+configuration to an already prepared, enrolled fresh node with empty Serve
+configuration. It checks the enrolled owner, preserves the old configuration,
+validates workspace authentication and host separation, then enables the single
+HTTPS route. It must not be replayed after activation: reconcile its receipt and
+current services first. The route still needs actual client TLS/authentication,
+WebSocket, origin and owner-browser qualification. Record automatic-update
+preferences explicitly; the reference instance keeps application of daemon updates
+off until a bounded maintenance operation requalifies the installed version.
+
 The direct route opens the general workspace first. Native PIOS remains reachable
 through its documented independent administrative/forwarded entry until a separate
 private hostname and credential route is qualified. Do not publish native access
 under the workspace hostname at another path or port: cookies are scoped by host,
 not port. Open native PIOS on the owner's own device, not a workspace browser.
 
-Rollback removes only the new node's workspace HTTPS route and restores the exact
-previous workspace frontend configuration. Keep IAP available. Do not reset other
+Rollback restores the exact previous workspace frontend configuration and removes
+only the new node's workspace HTTPS route. Attempt and verify both independently;
+a Serve cleanup timeout must not skip frontend restoration, and incomplete rollback
+must be reported explicitly. Keep IAP available. Do not reset other
 services' Serve routes or other machines' enrollment. Browser rollback does not
 remove Tailscale membership. If node identity or network qualification fails,
 disable and remove only this fresh enrollment using the verified independent IAP

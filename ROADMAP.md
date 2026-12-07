@@ -28,9 +28,9 @@ certification is supplied by this first documentation release.
 
 ## Next action
 
-Establish owner browser entry to the fresh instance through the owner's selected
-personal Tailscale network first. Then authenticate the selected CLI in its two
-independent scopes, implement and qualify the governed Core connection, and prove
+Use the now-qualified private HTTPS workspace entry and complete the owner's
+browser pairing. Then authenticate the selected CLI in its two independent
+scopes, implement and qualify the governed Core connection, and prove
 native Builder responsibility, remaining workspace surfaces, bounded shared load
 and accepted-state recovery. The
 [first development instance](docs/first-development-instance.md) records what is
@@ -168,3 +168,30 @@ policy/endpoint inventory and private Serve/Ovis qualification. No owner browser
 session is accepted yet. Milestones 0–1 remain complete, 2 current and 3–5 planned;
 no milestone exit or sequencing changed. The guarded preparation is in
 `deploy/ubuntu/prepare_private_browser.py`, with an isolated verifier beside it.
+
+### Private HTTPS workspace entry qualified — December 7, 2026
+
+The owner completed personal Tailscale enrollment. The actual node identity,
+effective policy, userspace protocol endpoints and guest restrictions were checked.
+The private workspace route now uses a dedicated loopback frontend, exact HTTPS
+hostname and injected owner identity, plus independent Ovis authentication. IAP
+recovery and the separate native PIOS entry remain available. Public Funnel is off.
+
+An independent agent passed the corrected activation/rollback package. A separate
+owner device validated the certificate and HTTPS route; all 11 authentication,
+secure-cookie, session, WebSocket, origin and native-host isolation checks passed.
+SSH and internal application ports were unreachable over the tailnet. Taildrop
+and Taildrive probes were refused; protocol endpoints are documented separately
+from host firewall coverage. Automatic daemon update application is disabled for
+bounded version qualification.
+
+The private HTTPS setup blocker is resolved. An actual Chrome window opened the
+workspace address; the owner's authenticated browser session remains pending
+short-lived Ovis device pairing. Do not equate synthetic authentication checks
+with owner-confirmed use. The setup agent remains quiescent with native acceptance
+pending. CLI authentication, governed Core use, the remaining workspace surfaces,
+shared load and accepted-state recovery still belong to milestone 2.
+
+Milestones 0–1 remain complete, 2 current, and 3–5 planned. No milestone exit,
+sequencing or product scope changed. The next action is owner browser pairing,
+followed by selected CLI sign-in. User transfer remains a later operation.
