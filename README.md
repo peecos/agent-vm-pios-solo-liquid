@@ -17,9 +17,9 @@ runtime identities/state; it does not require a VM inside another VM.
 - [Independent readiness audit and first implementation package](docs/implementation-readiness.md)
 - [Source authority, pins and deliberate adaptations](SOURCES.md)
 
-Master **0.1**, December 6, 2026. This is a complete blueprint and instruction
-release. **No runnable installer, accepted combined VM or golden image is
-released yet.** Documentation and Skill checks do not establish runtime readiness.
+Master **0.3**, December 8, 2026. This is a complete blueprint and instruction
+release. **No accepted combined runtime or golden image is released yet.**
+Executable development work remains in the separate draft runtime track. Documentation and Skill checks do not establish runtime readiness.
 
 ## What is included
 
@@ -46,7 +46,7 @@ services. Native device interfaces remain on owner devices.
 
 ## Work with the specification
 
-1. Read the master and [complete public Starter foundation](foundations/agent-vm-starter.md).
+1. Read the master and [complete public Starter foundation](foundations/agent-vm-starter/SPECIFICATION.md).
 2. Select a [deployment profile](docs/deployment-profiles.md) and record its
    [independent configuration](docs/configuration.md). The
    [JSON example](examples/instance.example.json) is descriptive, not executable.
@@ -82,3 +82,11 @@ Documentation, instructional Skills and descriptive examples use **CC BY 4.0**.
 See [LICENSE.md](LICENSE.md), [NOTICE](NOTICE), [OPENNESS.md](OPENNESS.md) and
 [TRADEMARKS.md](TRADEMARKS.md). No third-party software binary or disk image is
 included. Future implementation code declares its license separately.
+
+## Independently maintained workspace
+
+[Agent VM Starter](https://github.com/peecos/agent-vm-starter) is the standalone
+workspace master, useful with PIOS absent or external. This repository pins its
+complete source alongside Solo Liquid. Persistent profiles emerge from real needs;
+names, responsibilities, assignments and runtimes remain separate. Installing a
+template does not create or enable a named roster.

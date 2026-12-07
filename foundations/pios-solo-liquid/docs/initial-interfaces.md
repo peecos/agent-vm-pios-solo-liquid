@@ -98,3 +98,7 @@ The native agent may initially present these outcomes through conversation and a
 simple item listing. A search index, vector database or bespoke application is not
 an acceptance prerequisite. Existing mandatory PIOS contract requirements
 still apply to any claimed compatibility level.
+
+## Explain agent state without inventing a roster
+
+Through the selected native interface, the owner can ask which responsibilities/capabilities are available, who is accountable, and which profiles are recognized, adopted or enabled versus actually observed working. Answers use existing records and expose unknowns; a separate profile UI or registry is optional. Creating a named agent is a demand-driven decision under the [identity contract](agent-identity-and-history.md), distinct from starting a task or changing interface/model.

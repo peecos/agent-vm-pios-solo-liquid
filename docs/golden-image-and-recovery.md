@@ -64,3 +64,7 @@ Two independent golden boots must have unique host/package identity, no shared
 owner authentication and no producer access. Run the [acceptance plan](acceptance.md)
 on the declared release. Exact agent/session-manager/desktop versions and all
 runtime/image outcomes remain unselected or unproved in this documentation release.
+
+## Persistent profiles and owner transfer
+
+Images contain neutral responsibility templates and Skills, not adopted owner profiles, names/personas, assignments, History or runtime bindings. Actual need and an attributable mandate govern deliberate profile creation/adoption after setup. Same-owner recovery preserves identities and pending operations; different-owner transfer explicitly selects what can carry and establishes that owner's relationships. Source upgrade alone does not activate agents.

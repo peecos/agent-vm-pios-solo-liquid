@@ -19,9 +19,9 @@ Read README.md, index.html, ROADMAP.md and SOURCES.md before changes.
   files or treat them as a competing upstream master. Its dedicated-VM wording
   is composed under the explicit placement rule in this master; other adopted
   contracts and authority requirements retain their meaning.
-- foundations/agent-vm-starter.md is the complete public adaptation of the
-  owner-provided v0.9 blueprint for this composition. Keep private observations,
-  accounts, hostnames, credentials and raw source transcripts outside this repo.
+- foundations/agent-vm-starter is an exact pinned public source from the separate
+  peecos/agent-vm-starter repository, with its own manifest. General workspace
+  changes belong upstream; keep private observations and credentials out of public source.
 - Apply the combined handoff ordering even when delegating to pinned Skills:
   quiesce setup mutations and establish exclusive native proof responsibility
   before native mutation; reconcile interrupted phases before either actor writes.
@@ -35,3 +35,5 @@ Read README.md, index.html, ROADMAP.md and SOURCES.md before changes.
   publication and synthetic checks are not production runtime outcomes.
 - No deployment, paid invocation, grants, automatic host maintenance or owner
   data activation follows merely from a recipe, Skill or repository publication.
+
+Apply demand-driven persistent-agent creation: roles and optional names do not create profiles or authority; adoption, enabled operation and observed runtime remain separate. Preserve flat peer access and existing assignment/writer scopes. No predefined named roster or general registry is required.

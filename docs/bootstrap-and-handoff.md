@@ -94,3 +94,7 @@ reinitialization, dropped pending work or uncertain-effect replay. Keep setup
 incomplete until native acceptance passes; failure alone does not authorize
 external takeover. An owner-requested check permits that check, while repairs
 need applicable repair scope. Return support to standby after reconciliation.
+
+## Persistent identity and demand-driven adoption
+
+Apply the [Liquid identity/History contract](../foundations/pios-solo-liquid/docs/agent-identity-and-history.md) and [workspace contract](../foundations/agent-vm-starter/docs/agent-identity-and-history.md). Recognize necessary responsibilities first; create/adopt only justified profiles. Distinguish definition, configured operation and observed execution. Qualify the selected native assignment during handoff while preserving setup quiescence, original operations and one writer. A named roster or shared registry is not a prerequisite. Ordinary workspace use does not adopt or administer native PIOS.

@@ -11,6 +11,13 @@ Read README.md, index.html and ROADMAP.md before changes.
 - Keep the dedicated server VM for PIOS itself. Independent applications and assistants normally run outside it. Native device interfaces remain part of PIOS on their devices.
 - The bootstrap must preserve accepted information and enforce owner authority. Describe implementation evidence honestly.
 
+- Apply docs/agent-identity-and-history.md when changing agents, context, handoff
+  or image/recovery behavior. Position definitions, assignments and execution
+  instances remain separate; reuse existing Update/History context without another
+  accumulating summary. Pending adoption must not be represented as operational.
+
+Apply the December 8 PIOS persistent-agent semantics through the identity companion. Names/personas are optional; role recognition, profile creation/adoption, operation and observation remain distinct. Real demand governs expansion, with no fixed roster or extra registry prerequisite.
+
 ## Editing and publication
 
 - index.html is the single master authoring source. Keep it standalone, accessible, light-themed and usable without JavaScript or remote assets.
