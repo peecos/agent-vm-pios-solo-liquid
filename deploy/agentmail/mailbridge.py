@@ -290,7 +290,8 @@ class Bridge:
         with self.db:
             self.db.execute("UPDATE operations SET state='sent',receipt=? WHERE id=?", (compact(clean), row['id']))
             self.db.execute('UPDATE conversations SET thread_id=COALESCE(thread_id,?) WHERE id=?', (clean['thread_id'], row['conversation_id']))
-        verification = {'provider_accepted': True, 'owner_acknowledged': False, 'readback': 'unknown'}
+        verification = json.loads(row['verification'] or '{}')
+        verification.update(provider_accepted=True, owner_acknowledged=False, readback='unknown')
         try:
             actual = self.provider.get(clean['message_id'])
             verification.update(readback='complete', subject=actual.get('subject'),
@@ -324,9 +325,11 @@ class Bridge:
             if not cursor: break
         if len(matches) == 1 and not cursor:
             self.record_sent(row, matches[0]); return self.public_operation(self.operation(uid, row['id']), False)
+        verification = json.loads(row['verification'] or '{}')
+        verification.update(recovery_scan_complete=not bool(cursor), matched_messages=len(matches))
         with self.db:
             self.db.execute('UPDATE operations SET verification=? WHERE id=?',
-                            (compact({'recovery_scan_complete': not bool(cursor), 'matched_messages': len(matches)}), row['id']))
+                            (compact(verification), row['id']))
         return {'state': 'uncertain', 'matched_messages': len(matches), 'scan_complete': not bool(cursor),
                 'next_page_token': cursor, 'automatic_resend': False,
                 'next_action': 'Operator must reconcile provider evidence; this command never resends.'}

@@ -173,6 +173,10 @@ class MailTests(unittest.TestCase):
         result=self.bridge.dispatch(0,req)
         self.assertEqual(result['id'],draft['id']);self.assertFalse(result['restoration_review_required'])
         self.send(draft);self.assertEqual(len(self.provider.posts),1)
+        self.bridge.close();self.bridge=m.Bridge(self.tmp.name,self.policy,self.provider,epoch='another-restart')
+        result=self.bridge.dispatch(123,{'action':'reconcile','operation_id':draft['id']})
+        self.assertEqual(result['verification']['operator_confirmed_unsent'],
+                         {'outcome_ref':'synthetic-known-unsent-checkpoint','owner_request_ref':'synthetic-owner'})
 
 
 if __name__ == '__main__': unittest.main()
