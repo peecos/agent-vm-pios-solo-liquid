@@ -18,7 +18,9 @@ Any capable agent may qualify; Codex CLI and Claude Code CLI are recommended.
 Use ordinary CLI permission controls. No autonomous scheduler is enabled.
 Follow .agents/docs/agent-identity-and-history.md on entry, resume and handoff.
 An enduring position, its assignment and this CLI/session/host are distinct.
-Position definition/ID and assignment remain pending until deliberately adopted.
+A role candidate or blank template needs no ID. Deliberate persistent-profile
+creation establishes its stable ID; adoption, assignment, enabling and observed
+runtime remain separate. This unbound instance has no adopted profile or assignment.
 Use existing Updates/History and per-source coverage, then current/newer work.
 Keep reported, acknowledged and decided separate; reconcile uncertain operations.
 Retain original work IDs and actual executor provenance. Never create a second
