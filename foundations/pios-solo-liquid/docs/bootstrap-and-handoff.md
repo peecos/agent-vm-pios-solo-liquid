@@ -38,6 +38,10 @@ secrets, covering:
 
 - Owner identity, delegated scope, reserved decisions, spending/resource limits,
   and the identity that currently holds operating responsibility.
+- Position definition/ID and its declared authority or pending adoption; separate
+  assignment, team membership, runtime/session/host and scoped writer references.
+- Existing Update/History references, per-source coverage or explicit unknown gaps,
+  reported versus acknowledged state, original work/operation IDs and uncertain effects.
 - Adopted PIOS/Liquid revisions, installed Skill versions, actual source and
   dependency revisions, start/restart procedure and tool permissions.
 - Information locations and authority, Originals and acceptance/revision rules,
@@ -69,9 +73,10 @@ A successful upload of the handoff document is not native acceptance. The
 Builder must execute and acknowledge from the target runtime. Passing the test
 through the setup agent's credentials or context does not prove independence.
 
-Implement the responsibility transition durably: quiesce the setup writer,
-record the accepted handoff and active native identity, retire temporary setup access
-and verify the resulting state. Preserve the native agent account configuration
+Implement the responsibility transition durably: quiesce setup mutations and
+establish exclusive native responsibility for the affected scope before any native
+mutating proof. Record verified acceptance and the active native assignment before
+retiring temporary setup access, then verify the resulting state. Preserve the native agent account configuration
 that belongs to the accepted instance, rather than revoking it with setup access. Preserve an owner-controlled recovery route.
 Do not leave two routine writers active. A crash or unknown transition state
 requires reconciliation of the last durable checkpoint before either agent
@@ -110,14 +115,21 @@ that maintains information copies under the owner's configured policy.
 On one selected, recorded agent/runtime profile:
 
 1. Bootstrap with synthetic content and an independently available recovery copy.
-2. Have the native Builder load its durable context and identify its authority,
-   interfaces, preserved item, limitations and recovery procedure.
+2. Reconcile the selected native position and its authoritative home, then bind the
+   actual assignment. Quiesce setup and record exclusive proof responsibility.
+   Have the Builder load its durable context, existing Update/History references
+   and newer work by source coverage under the [continuity contract](agent-identity-and-history.md).
+   It identifies actual authority, interfaces, preserved item, limits and recovery.
+   Keep unresolved adoption and context gaps explicit; a file copy is not acceptance.
 3. End the setup-agent session and remove its temporary runtime access while
    retaining the owner's recovery route.
 4. From the owner entry, issue a fresh request; verify native execution and exact
    retrieval. Restart the VM, start or re-enter the native agent using the recorded
    owner-authorized procedure, and repeat with retained state. Report whether
-   restart was manual or automated; do not imply unattended operation.
+   restart was manual or automated; do not imply unattended operation. A fresh
+   occupant must retain adopted position/work IDs, recover owner-facing commitments
+   and reconcile a pending/unknown operation without duplicate execution. Actual
+   runtime/host attribution changes independently of the represented position.
 5. Demonstrate a bounded owner-requested external check, then return the helper
    to standby. Verify it has not acquired a routine scheduler or competing writer.
 6. Restore the synthetic scope independently and compare Originals, identities,

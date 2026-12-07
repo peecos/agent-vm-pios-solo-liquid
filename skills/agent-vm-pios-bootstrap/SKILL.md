@@ -5,7 +5,7 @@ description: Establish an owner-authorized combined Agent VM and PIOS Solo Liqui
 
 # Bootstrap the combined environment
 
-Instruction draft v0.1. No runnable installer, accepted runtime or image is
+Instruction draft v0.2. No runnable installer, accepted runtime or image is
 released here. Any capable agent may execute this Skill within its actual
 capabilities and delegation. Claude Code CLI and Codex CLI are recommended
 references, not exclusive requirements or certified profiles.
@@ -18,6 +18,13 @@ using or creating an image. The included [native Builder Skill](../../foundation
 provides native PIOS responsibilities. This composition changes its dedicated
 physical placement to the declared PIOS environment on a combined host; it does
 not relax its authority, continuity or handoff requirements.
+
+Read the [position and History contract](../../foundations/pios-solo-liquid/docs/agent-identity-and-history.md)
+on entry/resume. Keep position/adoption status separate from assignment and actual
+runtime/session/host, independently for workspace and native PIOS. Reuse existing
+Update/History sources by coverage and reconcile current work/unknown effects.
+Do not reinterpret runtime IDs as adopted positions or add another accumulated
+agent summary. Preserve actual attribution and scoped writers in team operation.
 
 ## Establish the actual scope
 

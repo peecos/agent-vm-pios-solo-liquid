@@ -25,6 +25,10 @@ Read README.md, index.html, ROADMAP.md and SOURCES.md before changes.
 - Apply the combined handoff ordering even when delegating to pinned Skills:
   quiesce setup mutations and establish exclusive native proof responsibility
   before native mutation; reconcile interrupted phases before either actor writes.
+- Apply the pinned Liquid agent-identity-and-history contract. Keep enduring
+  positions, accountable assignments, actual execution and work provenance separate.
+  Reuse existing Updates/History; do not add an accumulating per-agent summary or
+  claim missing position IDs/definitions have been adopted.
 - Preserve original and pending state, native session identity, one-writer
   handoff and owner recovery. Host sharing grants no additional permissions.
 - Keep blueprint, installed, configured, authorized, reachable and accepted

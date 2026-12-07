@@ -1,0 +1,138 @@
+# Agent positions, identity and History context
+
+Status: Solo Liquid operating requirements, December 7, 2026. This is a generic
+profile adaptation of owner design direction. It defines semantics and acceptance,
+not a registry, wire schema, identity grant or proof of an adopted agent.
+
+## Position, assignment and execution
+
+An enduring agent position carries the relationship with the owner: purpose,
+responsibilities, commitments, relationships and governed context references.
+Its stable agent ID survives a change of model, CLI, session, host or interface.
+A title such as Builder can describe several positions; names and readable tags
+are aliases, not unique keys. A runtime role remains a bounded responsibility,
+not automatically a persistent position or identity.
+
+Keep these concepts distinct in the instance's existing operating records:
+
+| Concept | Retain |
+| --- | --- |
+| Position definition | Stable identity when adopted; purpose, owner relationship, responsibility, authority and context references; authoritative home and revision |
+| Accountable assignment | One current occupant, either a runtime or a coordinated team; explicit membership, scopes and assignment responsibility |
+| Execution instance | Actual harness/model/session/process/host, working directory, capabilities and access; link to the assignment it serves |
+| Work and provenance | Original task, operation and result IDs; actual author/executor and represented or concerned positions; pending and uncertain outcomes |
+
+Agent definitions belong to governed PIOS System information under the adopted
+framework. Until that authority is usable and adopted for this instance, declare
+the existing source and any interim working home honestly. Repository instructions
+are versioned implementation guidance; installing them does not create a canonical
+agent definition. Do not build a parallel registry merely to fill a missing field.
+Preserve already adopted identities and their source authority.
+
+A Linux user, Core owner/instance ID, pane ID or CLI session ID is not automatically
+an agent position ID. Keep definition, runtime binding, verification and adoption
+status separate. In a fresh reference with no adopted definitions, leave position
+IDs and assignments unresolved; record candidates and the next adoption step.
+Do not claim that a generated UUID, copied Skill or successful login adopts them.
+
+One position can operate across machines through a coordinating runtime or an
+explicit team. Record actual execution responsibility and one writer per affected
+work scope. Shared identity must not create competing writers or duplicate dispatch.
+Host sharing and position membership grant no extra credentials or data access.
+
+## Context begins with existing Updates and History
+
+Reuse the owner's existing Update summaries and History aggregation directly.
+Do not maintain another accumulating per-agent narrative. Current position and
+assignment records may hold references and coverage checkpoints; those records
+are not a new summary stream or a replacement for source material.
+
+History provides the owner's shared perspective: what was reported, decisions,
+commitments and expectations. Keep reported, read/acknowledged and decided distinct.
+An update's publication does not prove that the owner read it. Current instructions
+and authoritative work records can be newer than History and retain precedence.
+A historical summary cannot authorize a retry, broaden a grant or adopt a source.
+
+Follow the existing chain from higher-level History to lower-level summaries,
+Updates and original results/logs. Preserve original attribution when mapping old
+records to positions. Distinguish the position represented, positions whose work
+is discussed, and the real author/executor; one Update may concern several.
+
+For each relevant source, retain its summary coverage marker where available.
+A summary's creation time is not the end of the material it covers. If coverage is
+unknown, say so and reconcile the current work plus newer source records; never
+claim complete catch-up merely from the newest summary timestamp. Missing History
+or access is an explicit gap, not a reason to copy an owner's whole archive, invent
+activity or create a second maintained summary. A new empty instance can start with
+no prior History when that absence is actually established.
+
+## Entry, resume and handoff
+
+Use the selected agent's supported instruction-loading mechanism:
+
+1. Resolve the adopted position or its explicit pending status, current assignment,
+   governing instructions, actual access and ownership of the requested work.
+2. Read relevant existing History at a useful aggregation level, preserving shared
+   owner context while following position/work references for relevance.
+3. Identify per-source coverage; inspect current work and logs beyond that coverage.
+   Follow older references and other governed sources when detail is needed.
+4. Reconcile commitments, drafts, original operation IDs, pending requests and
+   unknown results. Verify an uncertain effect before replay; absence from a summary
+   does not prove that the operation never happened.
+5. Continue only within the current assignment and delegation. Record actual
+   executor/host and publish meaningful results through the existing Update/History
+   flow. A context pointer or file read is not proof the agent used the context.
+
+For setup-to-native transfer, the external helper and native Builder remain distinct
+actors unless an explicit adopted mapping says otherwise. Quiesce setup mutations
+and establish exclusive native responsibility for the proof scope before the native
+mutating proof. Preserve task/operation IDs and uncertain outcomes across the
+transition. Record verified native acceptance before retiring setup access. If the
+transition is interrupted, reconcile the recorded phase and effects before either
+actor writes. One accountable team assignment can have several scoped executors;
+it does not weaken these handoff or current sole-writer rules.
+
+Where text or voice represents a position, retain that position's permitted context
+while identifying the actual interface and executor separately. Call, task and
+execution IDs remain distinct. Reconnection must not redispatch pending work, and
+an interface reports waiting until it has attributable completion evidence. This
+contract does not activate a voice service or change its implementation ownership.
+
+## Deliberate adoption and useful proof
+
+Inventory existing definitions, IDs, work ownership, source authority and History
+contracts first. Reconcile any longstanding identity rather than replacing it.
+Define the selected initial position and authoritative home, then bind one pilot
+assignment with actual scope and access. Map its existing History attribution and
+coverage, qualify fresh-occupant continuity, and record the accepted scope before
+expanding. These are descriptive adoption steps, not a mandatory status API.
+
+For the first native Builder, prove that a fresh occupant can recover its purpose,
+owner-reported commitments and current pending work without an extra accumulating
+summary. Include a newer work record beyond a summary's coverage and an uncertain
+operation that must not be duplicated. Verify position/work identity preservation
+and actual execution attribution after restart or runtime replacement. Keep missing
+History, unknown coverage and unavailable access visible in the evidence.
+
+A controlled multi-machine/team case belongs to the selected continuity milestone;
+record membership, scoped writers and no duplicate dispatch before claiming that
+profile works. Installing instructions does not pass these exercises. Ordinary
+already-authorized work continues under existing identities while position adoption
+is prepared; this is not a global prerequisite for every workspace task.
+
+## Images, recovery and transfer
+
+Golden images carry neutral role/definition templates, Skills and loading guidance,
+not adopted owner position IDs, assignments, personal History, sessions or credentials.
+Two fresh owners must not inherit the producer's or each other's identities. Actual
+position definition/adoption follows first-run selection; booting a template does
+not silently mint canonical agent identities.
+
+Recovery or an authorized move of the same instance preserves adopted position and
+work identities, source references, pending operations and attribution. Rebind actual
+executors without renumbering history. Moving a VM to another owner is a separate
+operation: declare which positions/data may transfer, or establish new owner positions;
+do not silently carry over the former owner's agent relationship, context or access.
+
+Shared PIOS architecture retains authority. These requirements add no universal ID
+format, mandatory model, new Core API, autonomous scheduler or compatibility level.

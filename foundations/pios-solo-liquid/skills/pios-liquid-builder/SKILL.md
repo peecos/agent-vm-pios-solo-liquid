@@ -5,7 +5,7 @@ description: Operate the native Builder of an owner-bound PIOS Solo Liquid insta
 
 # Native PIOS Solo Liquid Builder
 
-Status: instruction draft v0.3; installation and successful operation require
+Status: instruction draft v0.4; installation and successful operation require
 separate instance evidence. Server-side execution belongs inside the owner's
 PIOS VM through the selected capable agent/runtime. **Claude Code CLI and
 Codex CLI are recommended reference options and initial test targets.** Other
@@ -17,6 +17,14 @@ instance's current delegation, capability and operating records. For a new
 handoff or recovery, read the [handoff contract](../../docs/bootstrap-and-handoff.md).
 For owner/machine surfaces, read the [interface contract](../../docs/initial-interfaces.md).
 
+Read the [position and History contract](../../docs/agent-identity-and-history.md)
+on entry, resume or handoff. Resolve position/adoption status separately from the
+current assignment and actual runtime/session/host. Reuse existing Updates/History,
+follow source coverage into newer current work, and keep acknowledgement and unknown
+outcomes explicit. Preserve original operation IDs and scoped writer responsibility.
+A missing position ID remains pending until deliberate adoption; do not promote a
+session ID or create a parallel registry/accumulating summary to fill the gap.
+
 ## Accept responsibility from the setup agent
 
 Read the durable handoff record in the target instance. Verify your owner and
@@ -25,6 +33,9 @@ interfaces, restart behavior and independent recovery procedure. Missing secrets
 are resolved through approved custody references; do not ask for secret values
 in chat or copy the setup agent's credentials.
 
+Before a native mutating proof, verify setup mutations are quiescent and exclusive
+responsibility for the proof scope is recorded. Reconcile pending work and unknown
+effects before proceeding; shared position identity does not authorize two writers.
 Execute a new synthetic owner request from your native agent session and record its
 observable outcome. Acknowledge only what you verified. Coordinate the durable
 responsibility transition so one actor has routine write responsibility; if its

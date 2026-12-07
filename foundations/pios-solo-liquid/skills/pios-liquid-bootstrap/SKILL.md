@@ -5,7 +5,7 @@ description: Establish an owner-authorized PIOS Solo Liquid instance from a fres
 
 # Bootstrap PIOS Solo Liquid and stand down
 
-Status: instruction draft v0.3. No runtime profile, image or successful VM
+Status: instruction draft v0.4. No runtime profile, image or successful VM
 bootstrap is certified by this Skill's presence.
 
 Read the [master](../../index.html#bootstrap),
@@ -18,6 +18,14 @@ meeting its operating contract can execute this Skill and establish the native
 Builder inside the PIOS VM. Claude Code CLI and Codex CLI are recommended
 reference options and initial test targets. Claim “tested with” only for recorded
 versions, scenarios and results; this Skill does not certify a runtime.
+
+Read the [position and History contract](../../docs/agent-identity-and-history.md)
+on entry, resume or handoff. Resolve position/adoption status separately from the
+current assignment and actual runtime/session/host. Reuse existing Updates/History,
+follow source coverage into newer current work, and keep acknowledgement and unknown
+outcomes explicit. Preserve original operation IDs and scoped writer responsibility.
+A missing position ID remains pending until deliberate adoption; do not promote a
+session ID or create a parallel registry/accumulating summary to fill the gap.
 
 ## Select the task and authority
 
@@ -55,12 +63,12 @@ provider access is not spending permission. Keep credentials out of transcripts.
 
 ## Complete native acceptance and retire setup authority
 
-Prepare the handoff record specified in the handoff contract. Have the native
-[Builder](../pios-liquid-builder/SKILL.md) read it and execute a fresh request
-in a native agent session with its own durable context, tools
-and delegated identity. Obtain its durable
-acceptance, quiesce the setup writer, commit the responsibility transition and
-retire only the agreed setup credentials/jobs. Preserve native agent account
+Prepare the handoff record specified in the handoff contract. Quiesce setup
+mutations and establish exclusive native proof responsibility before any native
+mutating proof. Have the native [Builder](../pios-liquid-builder/SKILL.md) load
+its position, assignment, existing History and current work context, then execute
+a fresh request with its own tools and delegation. Record verified acceptance,
+commit the responsibility transition and retire only agreed setup credentials/jobs. Preserve native agent account
 configuration and the owner's recovery access. Check native operation after
 installer disconnection and VM restart/re-entry; report manual versus automated
 startup honestly.

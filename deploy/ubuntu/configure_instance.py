@@ -39,41 +39,16 @@ def main():
  run("chown","pios-core:pios-core",str(manifestpath))
  run("runuser","-u","pios-core","--","python3",str(ROOT/"core-source/scripts/pios_core_init.py"),"--manifest",str(manifestpath))
  builder=P("/srv/pios/home/Builder");builder.mkdir()
- write(builder/"AGENTS.md",'''# Native PIOS Builder — combined development instance
-This is the native PIOS working directory, under the pios runtime identity.
-Read /opt/pios-combined/spec/index.html, its docs/bootstrap-and-handoff.md,
-and .agents/skills/pios-liquid-builder/SKILL.md before work.
-The shared PIOS framework and exact pinned Liquid foundation govern meaning.
-Core source is pinned at /opt/pios-combined/core-source. Core is under the
-separate pios-core identity. Do not seek sudo, raw canonical writes, workspace
-credentials or administrative access.
-This new instance is a development environment with an empty Core and local
-development keys. Personal-data adoption and a governed cross-identity Core
-adapter are not yet enabled. Upstream synthetic harnesses are not a live API.
-Check /var/lib/pios-combined/public-status.json and the owner's handoff record.
-No native mutating proof is authorized until setup is quiesced, exclusive native
-responsibility is recorded, and the selected Core interface is qualified.
-Model login alone does not complete this handoff. After acceptance the external
-installer is standby only; it may check or recover only at the owner's request.
-Any capable agent may qualify; Codex CLI and Claude Code CLI are recommended.
-Use ordinary CLI permission controls. No autonomous scheduler is enabled.
-''')
+ write(builder/"AGENTS.md",(ROOT/"spec/deploy/ubuntu/templates/builder-AGENTS.md").read_text())
+ write(builder/"CONTINUITY.md",(ROOT/"spec/deploy/ubuntu/templates/continuity.md").read_text().format(candidate="native PIOS Builder",runtime_user="pios"),0o600)
  skill=builder/".agents/skills/pios-liquid-builder";skill.mkdir(parents=True)
  shutil.copy2(ROOT/"spec/foundations/pios-solo-liquid/skills/pios-liquid-builder/SKILL.md",skill/"SKILL.md")
  for item in ("docs","index.html"):
   (builder/".agents"/item).symlink_to(ROOT/"spec/foundations/pios-solo-liquid"/item)
- write(P("/srv/agent/home/AGENTS.md"),'''# General agent workspace
-Use Projects, Tasks, Results and Wiki for independently useful work.
-PIOS native work belongs to the separate pios identity and Builder directory.
-Do not read or control its sessions, credentials or canonical state.
-The combined specification is /opt/pios-combined/spec/index.html.
-Cross-identity intake is pending qualification; do not substitute raw file writes.
-Any capable agent may qualify. Codex CLI and Claude Code CLI are recommended.
-No provider account is inherited. Use standard CLI permissions and owner-selected
-credentials. This workspace has no routine sudo or cloud service-account access.
-''')
+ write(P("/srv/agent/home/AGENTS.md"),(ROOT/"spec/deploy/ubuntu/templates/workspace-AGENTS.md").read_text())
+ write(P("/srv/agent/home/CONTINUITY.md"),(ROOT/"spec/deploy/ubuntu/templates/continuity.md").read_text().format(candidate="owner-selected workspace assistant",runtime_user="agent"),0o600)
  run("chown","-R","pios:pios",str(builder))
- run("chown","agent:agent","/srv/agent/home/AGENTS.md")
+ run("chown","agent:agent","/srv/agent/home/AGENTS.md","/srv/agent/home/CONTINUITY.md")
  # Publication has no host home, /srv or /proc namespace. Only its selected
  # directory and public executable/configuration are visible inside this jail.
  jail=P("/var/lib/combined-publication-root");jail.mkdir(mode=0o755)
@@ -96,7 +71,7 @@ http://127.0.0.1:8080 {
  write("/etc/systemd/system/combined-publication.service","[Unit]\nDescription=Confined workspace publication\nRequiresMountsFor=/srv/agent/home\n[Service]\nUser=agent\nGroup=agent\nRootDirectory=/var/lib/combined-publication-root\nMountAPIVFS=no\nBindReadOnlyPaths=/srv/agent/home/Published:/published\nExecStart=/usr/bin/caddy run --config /Caddyfile --adapter caddyfile\nNoNewPrivileges=yes\nProtectSystem=strict\nProtectHome=yes\nSlice=combined-agent.slice\n[Install]\nWantedBy=multi-user.target\n")
  write("/srv/agent/home/Published/index.html",'<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Combined workspace</title><body style="background:#faf9f6;color:#25303b;font:18px system-ui;max-width:760px;margin:4rem auto;padding:1rem"><h1>Agent VM + PIOS Solo Liquid</h1><p>The new workspace is installed. Use the separate workspace and PIOS Builder sessions through private access.</p><p>Agent authentication, remote-desktop pairing, governed Core intake and native handoff still require qualification.</p></body></html>\n')
  run("chown","agent:agent","/srv/agent/home/Published/index.html")
- status={"instance_id":str(uuid.uuid4()),"profile":"combined-development","workspace":"installed","pios_core":"empty-upstream-initialized-development-keys","native_builder":"instructions-installed-awaiting-cli-sign-in","governed_cross_identity_intake":"not-enabled","handoff":"setup-in-progress","golden_image":"not-built"}
+ status={"instance_id":str(uuid.uuid4()),"profile":"combined-development","workspace":"installed","pios_core":"empty-upstream-initialized-development-keys","native_builder":"instructions-installed-awaiting-cli-sign-in","agent_position_adoption":"pending","governed_cross_identity_intake":"not-enabled","handoff":"setup-in-progress","golden_image":"not-built"}
  # Public status contains no credential or private owner data.
  write(STATE/"public-status.json",json.dumps(status,indent=2)+"\n")
  STATE.chmod(0o755)

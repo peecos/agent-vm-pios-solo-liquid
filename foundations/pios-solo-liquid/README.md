@@ -32,7 +32,7 @@ The VM houses PIOS itself. Independent applications and assistants use it throug
 
 The repository and [standalone master](https://peecos.github.io/pios-solo-liquid/) are published. The peecos.org integration is merged into the website source; the live website still awaits its separate Lovable publish step as of December 6, 2026.
 
-Version **0.4**, dated **December 6, 2026**, allows any capable agent/runtime meeting the PIOS operating contract. **Claude Code CLI and Codex CLI are recommended reference options and initial test targets.** Recommendation is not a claim of completed VM validation. The interface contracts, bootstrap/Builder Skill drafts, native handoff, external standby and golden-image design apply to every selected implementation; a usable native agent interface is sufficient for first use. This remains a documentation release. There is no tested runtime bootstrap, installer, released image or demonstrated autonomous implementation yet. Existing Solo and hosted implementations retain their own sources, deployment status and compatibility evidence.
+Version **0.5**, dated **December 7, 2026**, allows any capable agent/runtime meeting the PIOS operating contract. **Claude Code CLI and Codex CLI are recommended reference options and initial test targets.** Recommendation is not a claim of completed VM validation. The interface contracts, bootstrap/Builder Skill drafts, native handoff, external standby and golden-image design apply to every selected implementation; a usable native agent interface is sufficient for first use. This remains a documentation release. There is no tested runtime bootstrap, installer, released image or demonstrated autonomous implementation yet. Existing Solo and hosted implementations retain their own sources, deployment status and compatibility evidence.
 
 ## Starting interfaces and setup
 
@@ -51,6 +51,7 @@ scenario, date, results and evidence; no Solo Liquid VM profile is validated yet
 Read the requirements and instruction drafts:
 
 - [Agent choice, recommended references and validation evidence](docs/agent-profile.md)
+- [Persistent positions, assignments and History context](docs/agent-identity-and-history.md)
 - [First interfaces and their Liquid contracts](docs/initial-interfaces.md)
 - [Bootstrap, native acceptance and external-agent standby](docs/bootstrap-and-handoff.md)
 - [Minimal golden-image profile and release evidence](docs/golden-image.md)

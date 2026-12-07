@@ -1,6 +1,6 @@
 # Configuration and capability records
 
-Status: documentation convention v0.1. The [instance example](../examples/instance.example.json)
+Status: documentation convention v0.2. The [instance example](../examples/instance.example.json)
 is descriptive, unconfigured and non-executable. No schema parser, installer or
 runtime accepts it yet. Null values mean unresolved choices, not defaults to
 invent. Setting a field does not create an authority grant.
@@ -45,3 +45,19 @@ No model service, budget, instance or provider is selected by publication. First
 boot can reuse prior valid choices; it need not ask again for every package when
 a recorded delegation already supplies them. It must never infer missing identity,
 spending, disclosure or ownership-transfer authority from technical access.
+
+## Position and execution references
+
+Follow the [Liquid continuity contract](../foundations/pios-solo-liquid/docs/agent-identity-and-history.md).
+Within each package, record position definition/ID and source authority separately
+from its accountable runtime/team assignment and actual harness/session/host.
+Runtime OS users and Core/instance IDs retain their existing meanings. Names and
+tags resolve to positions once those are adopted; no placeholder implies adoption.
+Keep current delegation, scoped writers, pending work/operation references and
+existing History sources with per-source coverage or explicit gaps. A current
+inventory is a set of bindings/references, not a new accumulated narrative.
+
+The example's null identities and adoption status are deliberate. It defines no
+schema API and grants nothing. A single reference Builder pilot is sufficient for
+selected handoff qualification; general identity infrastructure and migration of
+all existing agents are not prerequisites for ordinary workspace use.

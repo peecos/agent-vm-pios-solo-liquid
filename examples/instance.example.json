@@ -1,6 +1,6 @@
 {
   "document_kind": "non-executable instance configuration example",
-  "version": "0.1",
+  "version": "0.2",
   "status": "unconfigured; no runtime or image released",
   "profile": "combined",
   "planned_profiles": [
@@ -12,7 +12,7 @@
   "foundations": {
     "starter_public_adaptation": "0.1",
     "starter_source_version": "0.9",
-    "liquid_source_revision": "01da7f243f6a6419acdd331f7f77a4cb8331c615"
+    "liquid_source_revision": "9b09de4fea44539e1e9b18849014893665f440d8"
   },
   "host": {
     "owner_identity": null,
@@ -58,7 +58,20 @@
     ],
     "native_session_and_checkpoint": null,
     "update_policy": null,
-    "continuous_jobs": []
+    "continuous_jobs": [],
+    "agent_continuity": {
+      "position_reference": null,
+      "definition_authority": null,
+      "definition_status": "pending",
+      "accountable_assignment": null,
+      "execution_instances": [],
+      "adoption_status": "pending",
+      "history_references": [],
+      "source_coverage": "unknown",
+      "current_work_references": [],
+      "unknown_operations": [],
+      "owner_acknowledgement": "not inferred from publication"
+    }
   },
   "pios": {
     "enabled": true,
@@ -75,7 +88,20 @@
     "selected_native_capabilities": [],
     "update_policy": null,
     "independent_recovery": null,
-    "native_handoff_status": "not started"
+    "native_handoff_status": "not started",
+    "agent_continuity": {
+      "position_reference": null,
+      "definition_authority": null,
+      "definition_status": "pending",
+      "accountable_assignment": null,
+      "execution_instances": [],
+      "adoption_status": "pending",
+      "history_references": [],
+      "source_coverage": "unknown",
+      "current_work_references": [],
+      "unknown_operations": [],
+      "owner_acknowledgement": "not inferred from publication"
+    }
   },
   "connection": {
     "location": "local",

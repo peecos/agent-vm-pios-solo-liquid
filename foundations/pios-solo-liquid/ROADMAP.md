@@ -108,3 +108,25 @@ in 2c. Provider, model, spending and personal-data decisions belong to the
 implementation run; no provider account or image artifact is selected here.
 
 A milestone's implementation and conformance evidence must be recorded before it is marked complete. Publication alone is not evidence of an operating Liquid instance.
+
+## Agent position and History context revision — December 7, 2026
+
+Owner direction adds position continuity to step 2a and the selected 2b handoff:
+separate the enduring agent definition/ID from assignment and runtime; reuse
+existing Updates/History and source coverage; preserve pending work and actual
+execution attribution. Canonical definitions follow adopted PIOS System governance.
+The reference implementation's initial position IDs, bindings and adoption remain
+pending. A general registry or every PIOS role is not a bootstrap prerequisite.
+
+The 2b proof must reconcile one selected native position and its authoritative
+home, demonstrate a fresh occupant recovering current context from existing
+History and newer work (including explicit unknown coverage), and retain work IDs
+without duplicate mutation. Quiesce setup and establish exclusive responsibility
+before the native mutating proof; record acceptance before retiring setup access.
+Broader coordinated multi-machine proof belongs to milestone 4 when selected.
+Image 2c must separate owner-neutral definitions from adopted position identities.
+
+This changes the selected handoff acceptance detail, not the current runtime
+status. Milestone 0 is complete; 1 live website and 2 bootstrap remain current;
+3 growth and 4 continuity/economics remain planned. No roadmap progress: no live
+publication, native bootstrap or identity-adoption exit has passed in this revision.

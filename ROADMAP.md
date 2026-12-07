@@ -195,3 +195,24 @@ shared load and accepted-state recovery still belong to milestone 2.
 Milestones 0–1 remain complete, 2 current, and 3–5 planned. No milestone exit,
 sequencing or product scope changed. The next action is owner browser pairing,
 followed by selected CLI sign-in. User transfer remains a later operation.
+
+### Position continuity added to native handoff — December 7, 2026
+
+Owner selects persistent agent positions and existing Update/History context for
+this first reference. Milestone 2's handoff now explicitly preserves position,
+assignment, execution and work identities separately, consults current work beyond
+known History coverage, and distinguishes published from acknowledged updates.
+One selected native position is defined/bound/qualified during actual handoff;
+missing position IDs remain pending until deliberate adoption under PIOS System
+governance. Workspace identity remains separate; no global registry is required.
+
+Prepare the exact upstream Liquid foundation, bootstrap instructions and factual
+current continuity inventory on this VM. Installing those files does not establish
+agent identity, model execution, effective access, context loading or native
+acceptance. Multi-machine continuity belongs to milestone 4 when selected; image
+milestone 3 must exclude adopted owner position/assignment identities and History.
+
+Milestones 0–1 complete, 2 current, 3–5 planned. No roadmap progress: native
+acceptance and the named runtime blockers remain open. The existing browser and
+CLI first-use work continues; this owner-selected contract revision adds no general
+identity-adoption gate to unrelated workspace work.

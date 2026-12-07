@@ -148,6 +148,12 @@ owner transfer. Record the recipient's identity, intended data scope and recover
 responsibility before changing any account. Network access alone does not transfer
 PIOS information authority, model subscriptions, cloud ownership or billing.
 
+For position and context transfer, follow the [Liquid continuity contract](../foundations/pios-solo-liquid/docs/agent-identity-and-history.md).
+Identify which adopted agent relationships, definitions and work may transfer, or
+establish new positions for the recipient. Preserve historical authorship and
+original operation IDs; do not relabel the former owner's History as the new owner's.
+Network enrollment and a renamed workspace are not identity/context adoption.
+
 For a full transfer, prepare independent administrator recovery and reconcile
 native sessions, pending work and backups first. Quiesce affected writers under
 the handoff contract. Replace Tailscale enrollment with the recipient's own fresh

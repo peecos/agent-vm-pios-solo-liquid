@@ -18,7 +18,7 @@ runtime identities/state; it does not require a VM inside another VM.
 - [First development instance and executable recipe](docs/first-development-instance.md)
 - [Source authority, pins and deliberate adaptations](SOURCES.md)
 
-Master **0.1**, December 6, 2026. This is a complete blueprint and instruction
+Master **0.2**, December 7, 2026. This is a complete blueprint and instruction
 release. **A first development VM and recipe are being qualified; no accepted combined
 runtime or golden image is released yet.** Documentation and Skill checks do not establish runtime readiness.
 

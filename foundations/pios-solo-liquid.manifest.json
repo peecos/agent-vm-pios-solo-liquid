@@ -1,6 +1,6 @@
 {
   "source_repository": "https://github.com/peecos/pios-solo-liquid",
-  "source_revision": "01da7f243f6a6419acdd331f7f77a4cb8331c615",
+  "source_revision": "9b09de4fea44539e1e9b18849014893665f440d8",
   "snapshot_kind": "selected exact documentation and Skills; no runtime implementation",
   "files": [
     {
@@ -20,13 +20,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 6069,
-      "sha256": "4f7081c89f68f52c88a28dbd5c86ab0b805716bc72648a3b6fb36c5865396dbb"
+      "bytes": 6163,
+      "sha256": "07b7dcfd3cb8d4ba62b08b462b14855f8b24e7368c7ba738ec05e70040606040"
     },
     {
       "path": "ROADMAP.md",
-      "bytes": 8576,
-      "sha256": "dcb121705ee1a3b4b2ae35d1bd18a94032c9f139a88f5ef0e0389816267c54ac"
+      "bytes": 10015,
+      "sha256": "8bc0e12c80c7447f99af215adb238208911f4f2eedc348ec4b67828c222cc18b"
     },
     {
       "path": "TRADEMARKS.md",
@@ -35,13 +35,13 @@
     },
     {
       "path": "docs/agent-profile.md",
-      "bytes": 6147,
-      "sha256": "bcbb8605d161050756abc7ce094c2afd9e3d2d7029e17161d39690857b4be44e"
+      "bytes": 6667,
+      "sha256": "b2188ccfc7020ce6e54c4316c91cf2ff3697f4a85e4dbb216df4116eb194881e"
     },
     {
       "path": "docs/bootstrap-and-handoff.md",
-      "bytes": 8130,
-      "sha256": "dc22e66a6f5a38ce254115a0896c5f28fba0bec7372128e94f9c784a181fd11c"
+      "bytes": 9203,
+      "sha256": "5df34fc17bc09234eafb1cb0449a21d6bd4879e25d93bcd976a821bdcd9428de"
     },
     {
       "path": "docs/capability-record.md",
@@ -55,8 +55,8 @@
     },
     {
       "path": "docs/golden-image.md",
-      "bytes": 6846,
-      "sha256": "49d8496651fce8526d3b889f13f738d45dd664660f94fd9857774455d4a25bb6"
+      "bytes": 7451,
+      "sha256": "34caaac31cefaaa52b0e3a59eaad0586b3ae72bad92f05e771cf6bcd3bd258da"
     },
     {
       "path": "docs/initial-interfaces.md",
@@ -65,23 +65,28 @@
     },
     {
       "path": "index.html",
-      "bytes": 42077,
-      "sha256": "2e2151fc8a0b70245ddd6129802056ab8b31d8135d49843e6f1465eb3a07283a"
+      "bytes": 43976,
+      "sha256": "c0e626df826df1cbd38f616a474ffe9031445b2ec2e00c05b6722a9dbe370822"
     },
     {
       "path": "skills/pios-liquid-bootstrap/SKILL.md",
-      "bytes": 5083,
-      "sha256": "db9633ed734c6e6f80f23b0a94be55d2d9712be3d1f873daa4fbec04675294d9"
+      "bytes": 5757,
+      "sha256": "ca520b14b9d2e4995f73929cbfd007b6dbc4695f8034df1ddccc090afdd75f44"
     },
     {
       "path": "skills/pios-liquid-builder/SKILL.md",
-      "bytes": 4858,
-      "sha256": "301d15b15f816d9563aa776955cc18244b787eb64d43b5ca438ee2f798de0f27"
+      "bytes": 5689,
+      "sha256": "eb68cc78a67c2549dcf07cf18a11ed9c8f80bdc34487b8e5d6294a4dee956e87"
     },
     {
       "path": "AGENTS.md",
-      "bytes": 2849,
-      "sha256": "4112549fe0f76678795c650473e052330ddf5ee3c6e2ed9b0f45c6cb52f5ec93"
+      "bytes": 3174,
+      "sha256": "12229923063d8b917af01a66cd3aeb44941ccfd08e498fa1ac8a49c35efed13b"
+    },
+    {
+      "path": "docs/agent-identity-and-history.md",
+      "bytes": 8868,
+      "sha256": "5dde0fa459384dcf5a1bc2be8699ec31f331e1b54463eed6c48054abdfc10a3a"
     }
   ]
 }

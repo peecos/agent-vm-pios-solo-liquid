@@ -1,6 +1,6 @@
 # Combined bootstrap and native handoff
 
-Status: requirements v0.1. The [bootstrap Skill](../skills/agent-vm-pios-bootstrap/SKILL.md)
+Status: requirements v0.2. The [bootstrap Skill](../skills/agent-vm-pios-bootstrap/SKILL.md)
 is an instruction draft, not an installer or completed operating instance.
 
 ## Profile routing
@@ -94,3 +94,19 @@ reinitialization, dropped pending work or uncertain-effect replay. Keep setup
 incomplete until native acceptance passes; failure alone does not authorize
 external takeover. An owner-requested check permits that check, while repairs
 need applicable repair scope. Return support to standby after reconciliation.
+
+## Position and History continuity during transfer
+
+Use the [pinned Liquid contract](../foundations/pios-solo-liquid/docs/agent-identity-and-history.md).
+Handoff records reference the selected native position and its authoritative
+source/adoption state, accountable assignment, actual runtime/session/host and
+scope-specific writer. Preserve original work IDs and unknown effects. The external
+setup helper remains a distinct actor and stops routine work after acceptance.
+A multi-runtime native team has one accountable assignment and explicit scoped
+executors; it does not loosen the quiescence-before-proof ordering above.
+
+A fresh occupant reads existing Update/History context, its source coverage and
+current/newer work, then demonstrates a fresh request without duplicate execution.
+Unknown coverage or inaccessible context is a named gap. Published updates do not
+prove owner acknowledgement. Do not mint canonical agent IDs or a competing
+summary/registry because the reference's current definitions are still pending.

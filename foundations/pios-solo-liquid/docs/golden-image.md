@@ -114,3 +114,13 @@ starting environment. Its value is reduced setup effort and earlier useful
 outcomes. Measure those benefits against image maintenance and upgrade costs.
 The owner's information, capability commitments and delegated authority persist
 while the Builder adapts the installed realization through actual use.
+
+## Position identity and context hygiene
+
+Apply the [position and History contract](agent-identity-and-history.md). Ship
+neutral definitions/templates only; exclude adopted owner position IDs, assignment
+bindings, personal History and pending work. A new owner's first-run adoption is
+separate from image boot and Linux/instance identity creation. Recovery of the same
+instance preserves its adopted position/work IDs and context references. Owner
+transfer must explicitly select what may transfer; never relabel old attribution
+or inherit the former owner's agent relationship merely by copying the VM.

@@ -64,3 +64,13 @@ Two independent golden boots must have unique host/package identity, no shared
 owner authentication and no producer access. Run the [acceptance plan](acceptance.md)
 on the declared release. Exact agent/session-manager/desktop versions and all
 runtime/image outcomes remain unselected or unproved in this documentation release.
+
+## Agent position continuity
+
+Include neutral definitions and loading instructions from the pinned Liquid
+[continuity contract](../foundations/pios-solo-liquid/docs/agent-identity-and-history.md).
+Exclude adopted owner position IDs, assignments, personal History and pending
+operations from reusable images. Restore/move of the same accepted instance
+preserves those identities and work references; a fresh owner defines/adopts their
+own positions unless a governed transfer explicitly selects continuity. Host or
+Tailscale ownership changes do not transfer the former owner's agent relationship.
