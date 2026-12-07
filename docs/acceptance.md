@@ -52,3 +52,10 @@ actual consumer operations at the destination before retiring the source.
 Do not label a whole profile accepted while a required surface or behavioral
 outcome remains unknown. Publish only attributable synthetic/generic evidence;
 private owner records and credentials remain outside the public repository.
+
+## Optional shared email
+
+When selected, apply [shared email](shared-agentmail.md) for separate credential
+custody, workspace/native authority, attribution, conversation/operation continuity,
+actual send/Gmail acceptance and image/owner-transfer exclusions. No automatic
+responder or native mailbox grant follows from installation.

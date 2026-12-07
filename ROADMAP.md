@@ -216,3 +216,23 @@ Milestones 0–1 complete, 2 current, 3–5 planned. No roadmap progress: native
 acceptance and the named runtime blockers remain open. The existing browser and
 CLI first-use work continues; this owner-selected contract revision adds no general
 identity-adoption gate to unrelated workspace work.
+
+## Shared AgentMail selected — December 7, 2026
+
+The owner accepts the assessed optional shared-inbox model for this reference.
+Within milestone 2, implement one workspace mail connector with protected
+inbox-scoped custody, on-demand CLI access, agent attribution, stable conversation
+and operation references, normal reply threading and recoverable pending state.
+Use existing History/context and preserve the independent native PIOS boundary.
+Automatic replies, background agent execution and public mail webhooks remain
+unselected. No unrequested test or other mail is sent.
+
+Qualification covers private credential binding, read connectivity, synthetic
+delivery/recovery/refusal checks and one separate-agent review before activation.
+Real Gmail/send acceptance follows an explicitly requested message; capability
+installation is not proof of delivered mail or model runtime acceptance. Images
+exclude mail credentials, bindings, histories and pending outboxes.
+
+This is an owner-selected optional milestone-2 capability, not a default
+requirement for every combined instance. Milestones 0–1 remain complete, 2
+current and 3–5 planned; the other runtime exits remain unchanged.

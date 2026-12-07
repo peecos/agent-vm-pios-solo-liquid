@@ -136,3 +136,33 @@ do not silently carry over the former owner's agent relationship, context or acc
 
 Shared PIOS architecture retains authority. These requirements add no universal ID
 format, mandatory model, new Core API, autonomous scheduler or compatibility level.
+
+## Optional shared communication address
+
+Several positions may use one owner-selected email inbox, with one accountable
+communications assignment and explicit delivery/routing responsibility. A shared
+address does not merge positions or grant every runtime all mailbox/Core access.
+Separate owners or confidentiality boundaries may require separate inboxes.
+
+For a new topic, a human-readable position name and stable conversation reference
+in the subject distinguish conversations; neither replaces adopted agent/work
+identities. Replies preserve the subject and message/reference chain. A new runtime
+or replying position uses the existing conversation and identifies the current
+speaker in its signature and execution provenance. Names and subject tags are
+display/routing hints, not authentication or permission.
+
+Use existing History/context instead of accumulating per-contact agent summaries.
+Keep necessary transport state separately: provider message/thread references,
+caller/assignment, operation ID, exact authorized payload and pending outcome.
+Provider acceptance, delivery, owner acknowledgement and decisions are distinct.
+Do not replay an uncertain send because a provider deduplication window expired
+or a VM/agent was restored. Reconcile original effects first.
+
+Credentials belong to a selected connector with scoped operations; independently
+useful transport stays outside native PIOS unless explicitly part of its profile.
+Native intake and canonical adoption retain governed interfaces. The setup agent
+is not a permanent communications owner after native handoff. Images exclude keys,
+owner inbox binding, correspondence, pending sends and inherited assignments;
+same-owner recovery preserves identities, while new-owner transfer selects what
+may carry. Email remains optional and its live sending/automatic-reply authority
+is selected separately from installing a capability.

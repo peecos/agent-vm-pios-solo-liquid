@@ -110,3 +110,10 @@ current/newer work, then demonstrates a fresh request without duplicate executio
 Unknown coverage or inaccessible context is a named gap. Published updates do not
 prove owner acknowledgement. Do not mint canonical agent IDs or a competing
 summary/registry because the reference's current definitions are still pending.
+
+## Optional shared email
+
+When selected, apply [shared email](shared-agentmail.md) for separate credential
+custody, workspace/native authority, attribution, conversation/operation continuity,
+actual send/Gmail acceptance and image/owner-transfer exclusions. No automatic
+responder or native mailbox grant follows from installation.

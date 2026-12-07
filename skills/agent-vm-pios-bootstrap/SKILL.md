@@ -111,3 +111,7 @@ automatic takeover. For authorized recovery, establish one recovery writer,
 restore and verify the selected scope, repeat native acceptance, retire temporary
 helper access and record return to standby. Respect separately selected host
 maintenance and human administration policy throughout.
+
+For owner-selected shared email, use [the email contract](../../docs/shared-agentmail.md)
+and [the transport skill](../shared-agentmail/SKILL.md). Install as a bounded addon;
+preserve native phase/handoff and retire setup communications authority.

@@ -1,6 +1,6 @@
 {
   "source_repository": "https://github.com/peecos/pios-solo-liquid",
-  "source_revision": "d86f7b1eca43497444b4f01ce9e4fa99ea8f9f24",
+  "source_revision": "67b725ad070cb98666a25109a0e0d8921e5211d1",
   "snapshot_kind": "selected exact documentation and Skills; no runtime implementation",
   "files": [
     {
@@ -85,8 +85,8 @@
     },
     {
       "path": "docs/agent-identity-and-history.md",
-      "bytes": 8868,
-      "sha256": "5dde0fa459384dcf5a1bc2be8699ec31f331e1b54463eed6c48054abdfc10a3a"
+      "bytes": 10771,
+      "sha256": "8ee66533b5de690a3aaea2bbd7287d69498eedfb67e2e591f77d7d1400c87ef2"
     }
   ]
 }

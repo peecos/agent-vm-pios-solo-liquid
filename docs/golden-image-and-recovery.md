@@ -74,3 +74,10 @@ operations from reusable images. Restore/move of the same accepted instance
 preserves those identities and work references; a fresh owner defines/adopts their
 own positions unless a governed transfer explicitly selects continuity. Host or
 Tailscale ownership changes do not transfer the former owner's agent relationship.
+
+## Optional shared email
+
+When selected, apply [shared email](shared-agentmail.md) for separate credential
+custody, workspace/native authority, attribution, conversation/operation continuity,
+actual send/Gmail acceptance and image/owner-transfer exclusions. No automatic
+responder or native mailbox grant follows from installation.

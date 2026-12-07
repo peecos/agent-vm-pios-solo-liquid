@@ -61,3 +61,10 @@ The example's null identities and adoption status are deliberate. It defines no
 schema API and grants nothing. A single reference Builder pilot is sufficient for
 selected handoff qualification; general identity infrastructure and migration of
 all existing agents are not prerequisites for ordinary workspace use.
+
+## Optional shared email
+
+When selected, apply [shared email](shared-agentmail.md) for separate credential
+custody, workspace/native authority, attribution, conversation/operation continuity,
+actual send/Gmail acceptance and image/owner-transfer exclusions. No automatic
+responder or native mailbox grant follows from installation.

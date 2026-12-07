@@ -16,6 +16,7 @@ runtime identities/state; it does not require a VM inside another VM.
 - [Roadmap and actual evidence status](ROADMAP.md)
 - [Independent readiness audit and first implementation package](docs/implementation-readiness.md)
 - [First development instance and executable recipe](docs/first-development-instance.md)
+- [Optional shared agent email and CLI](docs/shared-agentmail.md)
 - [Source authority, pins and deliberate adaptations](SOURCES.md)
 
 Master **0.2**, December 7, 2026. This is a complete blueprint and instruction
