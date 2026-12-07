@@ -152,3 +152,19 @@ is prepared, but Tailscale enrollment, HTTPS and owner browser use remain
 unverified. This replaces model sign-in as the immediate milestone-2 action;
 no milestone exit or product scope changes. No roadmap progress: milestones 0–1
 remain complete, 2 current, and 3–5 planned.
+
+### Private browser preparation — December 7, 2026
+
+The owner renewed cloud authentication; IAP administration works again. The
+fresh guest now has Tailscale 1.106.4 and a bounded workspace browser-entry
+preparation. Independent review passed after per-start firewall restoration,
+protected receipt setup and explicit treatment of userspace protocol endpoints.
+Twelve isolated IPv4/IPv6 packet checks and twelve installed boundary checks
+passed. Native authentication/host separation and pending handoff are preserved.
+
+Cloud sign-in is no longer the named blocker. The next action is owner enrollment
+of this fresh node into the selected personal tailnet, followed by exact node
+policy/endpoint inventory and private Serve/Ovis qualification. No owner browser
+session is accepted yet. Milestones 0–1 remain complete, 2 current and 3–5 planned;
+no milestone exit or sequencing changed. The guarded preparation is in
+`deploy/ubuntu/prepare_private_browser.py`, with an isolated verifier beside it.

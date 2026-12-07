@@ -66,6 +66,59 @@ disable and remove only this fresh enrollment using the verified independent IAP
 channel; revoke its node registration and confirm no residual access. Preserve
 all prior runtime state and other machines' identities.
 
+## Optional browser-only guest boundary
+
+`deploy/ubuntu/prepare_private_browser.py` prepares an installed combined guest
+while Tailscale is still in `NeedsLogin`. It installs one dedicated nftables table:
+TCP 443 is the only incoming host service on `tailscale0`; new outbound peer
+connections and forwarding on that interface are denied. Other interfaces retain
+their existing rules, including IAP recovery. The script does not enroll a node,
+configure Serve, change Ovis tokens or initialize PIOS.
+
+The Tailscale daemon depends on this rule service and validates/reapplies the
+rules on every daemon start. Taildrop and Tailscale SSH are disabled by daemon
+settings; remote web administration remains disabled. Its LocalAPI runtime
+directory is root-only, so ordinary workspace/native processes cannot use local
+proxy APIs to bypass the outbound rule or change Serve. Host administrators retain
+full authority. These rules cover kernel-delivered host services; they do not
+filter Tailscale's own userspace peer protocol. Built-in identity-scoped diagnostic
+and DNS peer endpoints remain part of the selected Tailscale network. Do not claim
+that nftables alone denies them. Inspect the enrolled node's actual peer endpoints,
+capabilities and feature settings before enabling the Ovis route. Verify
+`RemoteConfig=false` and no Taildrive shares. Built-in authorized debug requests
+can expose the daemon's own environment: never put Ovis, native or provider secrets
+in `tailscaled` environment/configuration. Taildrop, remote
+SSH, file shares, forwarding and public Funnel are not enabled by this profile.
+The rule is a bounded browser-entry profile; a later need for
+peer SSH, sync or another service requires its own explicit scope/configuration.
+
+Run `verify_private_boundary.py` as administrator to check the packet rules in
+isolated disposable IPv4/IPv6 namespaces before preparation. It verifies baseline
+reachability, permitted HTTPS/response, rejected SSH and new outbound peer TCP,
+loopback continuity and scoped rule reload. Then run the preparation script and
+verify both non-admin identities cannot reach LocalAPI, existing browser scopes
+remain intact and independent IAP works. Do not replay preparation against an
+existing receipt or enrolled node; reconcile the actual state first.
+
+Fresh enrollment uses `--accept-dns=false --accept-routes=false --ssh=false`,
+with no subnet or exit-node advertisements. Confirm `RunWebClient=false` and
+`RemoteConfig=false` in the actual preferences before and after enrollment;
+`--webclient` is not an accepted `tailscale up` flag in the installed reference. Inspect the new node's own effective
+policy and identity after enrollment; an existing peer's map is not complete
+proof of its permissions. Retain the guest boundary even when the policy appears
+permissive. Qualify actual Serve/Ovis behavior before claiming owner browser access.
+
+A global firewall reload must be coordinated: stop `tailscaled` through IAP,
+perform the separately scoped firewall change, restart
+`combined-tailnet-boundary.service`, then start `tailscaled` and reverify the
+boundary and IAP. Do not flush or replace the whole firewall with the daemon
+running. This profile does not install an autonomous monitor for administrator
+firewall changes; administrators retain responsibility for that operation.
+
+Rollback or transfer first disables the affected browser route/enrollment using
+IAP. Removing the browser frontend alone does not remove node membership; do not
+remove the guest guard while assuming an enrolled node has no remaining access.
+
 ## Later access delegation or owner transfer
 
 Select which operation is intended: temporary access, a new operator, or complete
