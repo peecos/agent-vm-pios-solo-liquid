@@ -127,3 +127,14 @@ Chrome Remote Desktop 159.0.8154.7, XFCE 4.20.1, Syncthing 1.29.5 and Caddy 2.6.
 These are installed-component results; model use, desktop/mobile pairing,
 selected-folder sync, governed Core integration, native handoff and recovery
 of accepted owner information remain pending.
+
+## Optional shared email qualification — December 8, 2026
+
+The first reference has the [shared email addon](shared-agentmail.md) installed.
+Its on-demand CLI, protected dedicated credential, own-inbox read connectivity,
+workspace/native isolation and restart checks passed after independent review.
+The shared skill is discoverable under both CLI skill conventions. Fifteen
+synthetic tests passed; no actual model session, email delivery or Gmail rendering
+is claimed. Automatic replies are off and the native handoff checkpoint is
+unchanged. Inbox addresses, key identifiers, account/custody and live verification
+receipts remain in private instance records rather than this public recipe.

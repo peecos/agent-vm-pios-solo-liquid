@@ -236,3 +236,20 @@ exclude mail credentials, bindings, histories and pending outboxes.
 This is an owner-selected optional milestone-2 capability, not a default
 requirement for every combined instance. Milestones 0–1 remain complete, 2
 current and 3–5 planned; the other runtime exits remain unchanged.
+
+### Shared email connector installed — December 8, 2026
+
+The owner-selected shared inbox now has a dedicated workspace connector and
+on-demand CLI on the first reference. Inbox-scoped custody, provider read access,
+workspace/native secret refusal, native socket denial, common CLI skill discovery,
+private ledger integrity and service restart passed. Native phase and handoff
+remain unchanged. A separate agent passed the corrected integration; 15 synthetic
+tests include concurrency, ambiguous sends and restoration of an older draft.
+
+This adds the selected workspace email interface. Actual model use, specific
+message delivery/Gmail grouping and automatic replies are not established; no
+email was sent during setup. Provider acceptance, owner acknowledgement and
+canonical PIOS intake remain separate. Full milestone-2 runtime acceptance is
+still open; milestones 0–1 are complete and 3–5 planned. Next complete selected
+CLI authentication and native Builder/governed Core qualification. The first
+owner-requested email can separately qualify actual sending and Gmail behavior.
