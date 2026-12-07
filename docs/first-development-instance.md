@@ -92,6 +92,11 @@ enabled by this recipe. Publication is limited to the workspace's `Published`
 directory on loopback 8080. Its Caddy process runs in a minimal filesystem jail;
 links cannot reach host home directories or host process files.
 
+For optional direct private HTTPS access, follow the
+[Tailscale browser entry and later transfer procedure](private-browser-and-transfer.md).
+That procedure still requires fresh instance enrollment and actual qualification;
+a documented route is not an active browser address.
+
 ## Recovery and current limits
 
 Keep the three disks and private instance records. Reconcile partial installation

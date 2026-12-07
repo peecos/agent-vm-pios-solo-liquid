@@ -28,10 +28,11 @@ certification is supplied by this first documentation release.
 
 ## Next action
 
-Complete milestone-2 qualification on the fresh instance: authenticate the
-selected CLI in its two independent scopes, implement and qualify the governed
-Core connection, then prove native Builder responsibility, owner entry, bounded
-shared load and accepted-state recovery. The
+Establish owner browser entry to the fresh instance through the owner's selected
+personal Tailscale network first. Then authenticate the selected CLI in its two
+independent scopes, implement and qualify the governed Core connection, and prove
+native Builder responsibility, remaining workspace surfaces, bounded shared load
+and accepted-state recovery. The
 [first development instance](docs/first-development-instance.md) records what is
 already installed and tested. Keep the installer quiescent before native proof.
 
@@ -136,3 +137,18 @@ session, mobile pairing, configured remote sync, governed personal-information
 intake or native acceptance. The installer is left quiescent awaiting selected
 agent authentication and continued milestone-2 qualification. Milestone 2 stays
 current; no golden-image readiness or production key custody is claimed.
+
+## Owner browser entry selected — December 7, 2026
+
+The owner selects his personal Tailscale network for initial browser access and
+a later transfer to another user. The initial private browser route serves the
+workspace; native PIOS retains its independent hostname, authentication and
+responsibility. The [access and transfer procedure](docs/private-browser-and-transfer.md)
+keeps network enrollment, application credentials, native handoff and cloud
+ownership distinct. Later transfer is planned, not activated by this request.
+
+Current cloud administration requires renewed owner Google sign-in. Access setup
+is prepared, but Tailscale enrollment, HTTPS and owner browser use remain
+unverified. This replaces model sign-in as the immediate milestone-2 action;
+no milestone exit or product scope changes. No roadmap progress: milestones 0–1
+remain complete, 2 current, and 3–5 planned.
