@@ -17,6 +17,7 @@ runtime identities/state; it does not require a VM inside another VM.
 - [Independent readiness audit and first implementation package](docs/implementation-readiness.md)
 - [First development instance and executable recipe](docs/first-development-instance.md)
 - [Optional shared agent email and CLI](docs/shared-agentmail.md)
+- [Optional workspace media and Google-grounded search tools](deploy/model_tools/README.md)
 - [Optional workspace model tools](deploy/model_tools/README.md)
 - [Source authority, pins and deliberate adaptations](SOURCES.md)
 
