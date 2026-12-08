@@ -1,9 +1,9 @@
 {
   "repo": "agent-vm-pios-solo-liquid",
-  "name": "Agent VM + PIOS Solo Liquid",
+  "name": "Entourage in a Box",
   "technical_name": "Agent VM + PIOS Solo Liquid",
   "kind": "One optional host, two clear responsibilities",
-  "headline": "A workspace and PIOS.\nTogether, by choice.",
+  "headline": "Entourage\nin a Box",
   "lead": "Staff in a Box, alongside a native personal system.",
   "description": "Compose the complete independent agent workspace and PIOS Solo Liquid on one VM, with separate settings, authority and recovery.",
   "status": "Combined blueprint published",

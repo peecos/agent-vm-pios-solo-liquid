@@ -1,12 +1,12 @@
-# Agent VM + PIOS Solo Liquid
+# Agent VM + PIOS Solo Liquid — Entourage in a Box
 
 [Dedicated product website](https://peecos.github.io/agent-vm-pios-solo-liquid/) · [peecos umbrella](https://www.peecos.org/) · [Technical master](https://peecos.github.io/agent-vm-pios-solo-liquid/master.html)
 
 **A complete agent computer and PIOS Solo Liquid in one optional VM, with
 independent settings, authority and recovery.**
 
-This is the separate combined version under peecos. It includes the full Agent
-VM Starter workspace specification and a pinned Solo Liquid foundation. Each
+**Entourage in a Box** is the nickname for this combined product under peecos.
+It includes the full Agent VM Starter workspace specification and a pinned Solo Liquid foundation. Each
 package remains independently useful/deployable, and the same composition can
 use separate hosts. The default combined design uses one host OS with separated
 runtime identities/state; it does not require a VM inside another VM.
