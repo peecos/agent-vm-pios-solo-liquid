@@ -268,3 +268,13 @@ then apply a versioned guidance upgrade to the selected reference instance.
 The existing runtime development PR retains its independent acceptance boundary.
 Milestones 0–1 remain complete, 2 current in the development track, and 3–5 planned.
 Documentation publication and installed guidance do not pass runtime/image exits.
+
+## Additional workspace models and Google media/search — December 8, 2026
+
+The owner selects current existing Azure model alternatives and on-demand Google video, alternative image generation and Google-grounded search for the first reference. These are workspace tools within milestone2; they do not activate another agent, native Core access or automatic email replies. Verify provider-specific billing and protected credentials before live qualification; prepared tools remain distinct from accepted capabilities. Ownership handoff explicitly replaces the initial owner tailnet with the recipient’s own enrollment. Milestones0–1 remain complete,2 current,3–5 planned.
+
+### Selected workspace model tools qualified — December 8, 2026
+
+The first reference now has nine compatible deployed Azure text choices while retaining its existing default, key custody, assistant identity and native session. One bounded Azure Flare image request passed and its PNG was inspected. The optional Google video/image/grounded-search tools are installed with CLI guidance and pass offline/schema and synthetic response tests; they remain inactive pending provider-specific billing and scoped credential verification. A separate reviewer passed the corrected media output and synchronous response handling. Target acceptance corrected a non-secret config location without broadening the private system directory's permissions.
+
+This advances the owner-selected workspace-provider portion of milestone 2; it does not pass the complete combined-runtime exit. Local Core integration/native Builder handoff, remaining workspace surfaces and recovery qualification remain. The later recipient-tailnet transfer is documented and not performed. Stages 0–1 complete, 2 current, 3 golden image, 4 independent evolution and 5 growth/economics remain planned.
