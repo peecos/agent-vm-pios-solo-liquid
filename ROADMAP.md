@@ -89,3 +89,11 @@ then apply a versioned guidance upgrade to the selected reference instance.
 The existing runtime development PR retains its independent acceptance boundary.
 Milestones 0–1 remain complete, 2 current in the development track, and 3–5 planned.
 Documentation publication and installed guidance do not pass runtime/image exits.
+
+## Dedicated product site — December 8, 2026
+
+Owner-promoted publication milestone, current: a dedicated GitHub Pages product
+site under the peecos umbrella with canonical master/source authority preserved.
+Agent VM Starter uses the nickname Staff in a Box. Exit: reviewed static site,
+useful product/source/master links, mobile/no-JavaScript checks and verified live
+publication. Runtime acceptance, agent activation and image exits stay unchanged.
