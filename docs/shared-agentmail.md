@@ -23,7 +23,7 @@ credential is held by a dedicated nonlogin service through systemd credentials.
 Workspace agents share the workspace OS principal and therefore mailbox access;
 agent labels are attribution, not access-control boundaries.
 
-There is no model invocation, timer, automatic reply, public webhook, attachment
+The default transport has no model invocation, timer, automatic reply, public webhook, attachment
 execution or direct Core access. The service starts on socket demand and remains
 idle without requests. Plain text, escaped HTML and quoted reply history are
 supported; attachment transfer is not in this first profile. Owner-selected
@@ -101,3 +101,15 @@ send, invent outcome evidence or substitute a new operation. Ordinary workspace
 agents cannot release this recovery hold. This conservative rule also applies
 after ordinary service restarts; it trades automatic old-draft dispatch for
 explicit reconciliation, without affecting read access or fresh drafts.
+
+## Owner-selected automatic text replies
+
+The optional `deploy/agentmail/install_replies.py` profile adds a separate nonlogin execution principal and a systemd timer, explicitly selected by the owner. The installed Codex CLI supplies text replies for the existing adopted position/assignment. Its native conversations are keyed by authenticated sender and provider thread, separate from the browser conversation. No agent SDK or second named assistant is introduced.
+
+Provider-computed aligned DKIM or DMARC, exact correspondent restrictions, anti-loop headers, Agent Armor clear verdict when present, immutable operation IDs and original-thread reply semantics govern sending. The text runtime has a read-only Codex sandbox, disabled tools, a private home and no access to workspace/native home directories. The existing Azure key is supplied through a transient systemd credential, never a second durable key copy or OAuth login.
+
+Install requires private instance settings with the adopted position/assignment and actual owner instruction reference. Installation leaves automatic replies disabled. Run one selected synthetic CLI proof with `--probe`, inspect the native result and boundaries, then record the activation time, enable the policy, restart the connector and enable the timer. Do not manufacture incoming owner mail or send an unsolicited setup message. A real approved correspondent's next email supplies the first actual send/Gmail acceptance.
+
+One message per tick, 12 model attempts/hour and 50/day bound initial use. Unknown model/send outcomes retain their original work IDs and require operator reconciliation. The process-start cutoff deliberately holds mail arriving before connector restart, including recovery from an older backup. This conservative recovery limit is documented; restart is not proof of continuous delivery. Source guidance and private execution records distinguish configured, active, provider accepted, Gmail-visible and owner acknowledged.
+
+Stop/disable `pios-mail-replies.timer` and stop the reply service to pause automatic work; retain the broker for manual use and preserve both private ledgers. Rollback restores the checkpointed connector/policy only after stopping the reply runtime and reconciling pending operations. Golden images exclude both mail runtime homes, sessions, ledgers, correspondents, position bindings and credentials.
