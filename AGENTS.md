@@ -37,3 +37,10 @@ Read README.md, index.html, ROADMAP.md and SOURCES.md before changes.
   data activation follows merely from a recipe, Skill or repository publication.
 
 Apply demand-driven persistent-agent creation: roles and optional names do not create profiles or authority; adoption, enabled operation and observed runtime remain separate. Preserve flat peer access and existing assignment/writer scopes. No predefined named roster or general registry is required.
+
+## Product website
+
+site/ owns the dedicated product presentation. Root index.html remains the
+technical master source; the Pages artifact serves its exact bytes at master.html.
+Do not turn marketing copy or product-site metadata into runtime acceptance.
+Validate with site/build.py and site/check.py and preserve legacy master access.

@@ -1,5 +1,7 @@
 # Agent VM + PIOS Solo Liquid
 
+[Dedicated product website](https://peecos.github.io/agent-vm-pios-solo-liquid/) · [peecos umbrella](https://www.peecos.org/) · [Technical master](https://peecos.github.io/agent-vm-pios-solo-liquid/master.html)
+
 **A complete agent computer and PIOS Solo Liquid in one optional VM, with
 independent settings, authority and recovery.**
 
@@ -11,7 +13,7 @@ runtime identities/state; it does not require a VM inside another VM.
 
 ## Read the master
 
-- [Published master](https://peecos.github.io/agent-vm-pios-solo-liquid/)
+- [Published master](https://peecos.github.io/agent-vm-pios-solo-liquid/master.html)
 - [Standalone master source](index.html)
 - [Roadmap and actual evidence status](ROADMAP.md)
 - [Independent readiness audit and first implementation package](docs/implementation-readiness.md)
