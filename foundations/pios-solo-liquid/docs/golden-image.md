@@ -125,6 +125,14 @@ instance preserves its adopted position/work IDs and context references. Owner
 transfer must explicitly select what may transfer; never relabel old attribution
 or inherit the former owner's agent relationship merely by copying the VM.
 
-## Profile creation after first boot
+## Pal blueprints and first use
 
-Ship neutral responsibility patterns and optional profile templates. Do not mint persistent owner profiles/IDs, copy names/personas, adopt assignments or enable loops at image creation or unattended boot. Actual demand and an attributable owner mandate select the profiles to create/adopt; the selected reference format assigns its stable ID at deliberate profile creation. Keep same-owner recovery distinct from a different-owner transfer under the [identity contract](agent-identity-and-history.md).
+Ship redistributable neutral Pal/staff blueprints and Skills without individual
+IDs, private definitions/history, grants or runtime sessions. A reusable optional
+persona does not establish an individual. Demand selects the Pals and technical
+responsibilities actually needed; booting the image starts no roster or paid loop.
+A new Pal has its own identity/name. Same-Pal recovery or authorized transfer
+preserves identity, threads and permitted source references while destination
+relationships and effective access are established separately. Read the
+[identity contract](agent-identity-and-history.md); PAL.md does not by itself
+restore sessions, confer affiliation or make confidential context transferable.

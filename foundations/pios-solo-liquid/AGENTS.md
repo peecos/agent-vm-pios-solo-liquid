@@ -16,8 +16,6 @@ Read README.md, index.html and ROADMAP.md before changes.
   instances remain separate; reuse existing Update/History context without another
   accumulating summary. Pending adoption must not be represented as operational.
 
-Apply the December 8 PIOS persistent-agent semantics through the identity companion. Names/personas are optional; role recognition, profile creation/adoption, operation and observation remain distinct. Real demand governs expansion, with no fixed roster or extra registry prerequisite.
-
 ## Editing and publication
 
 - index.html is the single master authoring source. Keep it standalone, accessible, light-themed and usable without JavaScript or remote assets.
@@ -33,3 +31,20 @@ Apply the December 8 PIOS persistent-agent semantics through the identity compan
 Publish generic architecture, recipes, Skills, contracts and attributable evidence only. Exclude owner-specific records, internal hostnames, private operating instructions, credentials and raw discussion transcripts. A public blueprint does not activate services, create grants or authorize spending.
 
 Retain attribution to Valto Loikkanen and distinguish AI-assisted writing from measured implementation results.
+
+## Product website
+
+site/ owns the dedicated product presentation. Root index.html remains the
+technical master source; the Pages artifact serves its exact bytes at master.html.
+Do not turn marketing copy or product-site metadata into runtime acceptance.
+Validate with site/build.py and site/check.py and preserve legacy master access.
+
+## PAL integration
+
+Read docs/agent-identity-and-history.md where present, or the pinned foundation
+contracts in the combined product. Pals are optional enduring human-facing
+identities; technical execution need not be a Pal. Preserve one authoritative
+definition, explicit loading, stable threads and native bindings. Allow multiple
+scoped assignments per Pal while preserving actual work/writer ownership. Do not
+blindly rename legacy fields, recreate identities, activate a roster or infer
+Core access from PAL adoption. Extra capacity normally calls for more executions.

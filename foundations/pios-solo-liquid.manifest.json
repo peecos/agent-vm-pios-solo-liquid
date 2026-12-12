@@ -1,12 +1,22 @@
 {
   "source_repository": "https://github.com/peecos/pios-solo-liquid",
-  "source_revision": "6a072ac09a849ca35d192801ec9d3cebd77fb173",
-  "snapshot_kind": "exact selected public documentation and Skills; no runtime acceptance",
+  "source_revision": "c79372187c1d5da5bf3eca542b2ce50090c22d78",
+  "snapshot_kind": "exact public documentation, Skills, examples and selected document-rendering source; excludes product-site implementation and runtime acceptance",
   "files": [
     {
+      "path": ".gitignore",
+      "bytes": 112,
+      "sha256": "c192d05da17af825f845a11b07e33dab6bbbd66d89bea4109537976479edcc54"
+    },
+    {
+      "path": ".nojekyll",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
       "path": "AGENTS.md",
-      "bytes": 3461,
-      "sha256": "db9a8550ed600bcdb8af85630244ace2bc53aa5bf80ee679b5a3535eb6f6617a"
+      "bytes": 4087,
+      "sha256": "68d4d50873691447ed8b40b8edc82e360e2aac4276a3f60a89542ff9f3064838"
     },
     {
       "path": "LICENSE.md",
@@ -25,13 +35,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 6163,
-      "sha256": "c85372206395fce24573e3558db8562ec01d96d33bb01cc72e45444cc37a42ed"
+      "bytes": 6886,
+      "sha256": "589623fcd3d37cea614466550cfa05cc269fbd6e8f6eecba1f457996dacce310"
     },
     {
       "path": "ROADMAP.md",
-      "bytes": 10869,
-      "sha256": "c12b0d01d9289cbfc1011355d5cf9e6a34fd93c6844dbcbe03713501e9c93741"
+      "bytes": 12653,
+      "sha256": "9d594fee84b9771f1bcfbeaa225df0bcf9e6f0967af0299b6a0374e993f5f6e0"
     },
     {
       "path": "TRADEMARKS.md",
@@ -40,18 +50,18 @@
     },
     {
       "path": "docs/agent-identity-and-history.md",
-      "bytes": 17553,
-      "sha256": "39f4193e1893f9eeb62604d7a6ee3561868e20e9a548ef1ca6f9b54dcd2d08c5"
+      "bytes": 17016,
+      "sha256": "bae03f8e65ed5a18999c504c8d5d69902593a6850ec9b2596e0408bacb49f796"
     },
     {
       "path": "docs/agent-profile.md",
-      "bytes": 6989,
-      "sha256": "c8b563ffaf9d718ee35c51b954267916d587a79eb401af11b92867c1b88b2dce"
+      "bytes": 7087,
+      "sha256": "ec783b76893e6f19c87c181f413050dee68961b5faf1be266d97b1e38d8de83c"
     },
     {
       "path": "docs/bootstrap-and-handoff.md",
-      "bytes": 9697,
-      "sha256": "f52246fc74eb8ef379d350d7f530a5d4996165309fd1c581a252e1156ca84b25"
+      "bytes": 9807,
+      "sha256": "0521a56132e9807a5297f9e9d811240869ad93d2fd485f50f15bf03030cefdab"
     },
     {
       "path": "docs/capability-record.md",
@@ -65,28 +75,28 @@
     },
     {
       "path": "docs/golden-image.md",
-      "bytes": 7992,
-      "sha256": "5eea7331cf0269980f10f6963a6edb0deb4c3f3bc37b684e8d885d126c2ddd41"
+      "bytes": 8196,
+      "sha256": "f8910beabab9d662bb4e41f14160945983b1096243fdfb511bfc1c61ea09be77"
     },
     {
       "path": "docs/initial-interfaces.md",
-      "bytes": 8381,
-      "sha256": "148103714302570688f4f13df438eff016f3758516fa8beec0334e430b1027e9"
+      "bytes": 8986,
+      "sha256": "7c9a83567e03f6842f7db6ac5179e478dc5cd878b1235302da95cb8cc323b819"
     },
     {
       "path": "index.html",
-      "bytes": 45323,
-      "sha256": "bda5871797d4d60545a8ce80c29eb2f911c894bc21ef5006f3fa289d3ec88959"
+      "bytes": 44532,
+      "sha256": "1ee10bbfdc884f751616302311f1c5462c510c1e427d010655612ebbf40c9ef2"
     },
     {
       "path": "skills/pios-liquid-bootstrap/SKILL.md",
-      "bytes": 6662,
-      "sha256": "4330d6b6bd736f07a4535f9f9ade086a4290c138f51528d54cdd8bbe4759c9fc"
+      "bytes": 6548,
+      "sha256": "04f23a83029beb595a0e4059d8059f0542d96c655a6f4c5a55db2a697608c85e"
     },
     {
       "path": "skills/pios-liquid-builder/SKILL.md",
-      "bytes": 6594,
-      "sha256": "9351bd9aa75b8e6f095de07ee1c0cd49b46914e797496ab6f4b0c7c7efe41ab5"
+      "bytes": 6480,
+      "sha256": "303451fecee483a197954d5e584316f8cf2f9c0874f1340faf87e9d83cb0b687"
     }
   ]
 }

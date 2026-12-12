@@ -300,3 +300,31 @@ Independent policy review confirmed that the owner-selected activation and verif
 The paid-only 1K image proof succeeded on the verified Prifina project/key, establishing operational readiness without a billing change or UI prerequisite. The two other owner-selected capability proofs then passed: Google search returned real search-result evidence and URL citations, and video produced a decoded H264 1280×720 three-second stream. Google is enabled for on-demand use by the existing workspace CLI assistant. Native credential/mail boundaries passed and the isolated automatic email runtime remains text-only. The plan label and credit balance are not inferred from successful requests.
 
 Both owner-selected communication/provider exits have advanced inside milestone 2: email timer active with real CLI proof (first actual owner mail/Gmail acceptance still pending), and all three Google capabilities live-qualified. The full roadmap remains 0–1 complete, 2 current, 3 golden image, 4 independent evolution and 5 growth/economics remaining. Next combined-runtime action is governed local Core qualification and native Builder handoff. No owner decision blocks the selected email/Google activation.
+
+## Dedicated product site — December 8, 2026
+
+Owner-promoted publication milestone, complete: a dedicated GitHub Pages product
+site under the peecos umbrella with canonical master/source authority preserved.
+Agent VM Starter uses the nickname Staff in a Box. Exit: reviewed static site,
+useful product/source/master links, mobile/no-JavaScript checks and verified live
+publication. Runtime acceptance, agent activation and image exits stay unchanged.
+
+The dedicated product site passed live desktop/mobile browser checks and exact
+landing, asset, license and canonical-master readback on December 8, 2026.
+All 95 existing master fragments and 24 landing anchors passed the combined
+six-site browser check; the independent audit's three findings were corrected.
+The GitHub organization catalog and repository website links provide discovery.
+The peecos.org Products directory is merged in its source; the existing Lovable
+Publish changes step and live umbrella verification remain open. This dedicated
+site completion does not close a roadmap exit that requires peecos.org publication.
+
+## PAL alignment — December 12, 2026
+
+Owner-selected source and continuity milestone: consume the portable Pal model,
+explicit definition loading, persistent threads and concurrent scoped assignments.
+Update generic masters/Skills and reusable blueprints, preserve legacy identities
+through a versioned mapping, and refresh downstream pins deliberately. The combined
+reference may qualify an additive mapping of its existing assistant; this does not
+activate another Pal or native Core/Builder authority. Existing runtime/image exits
+remain unchanged. Source publication and actual runtime qualification are recorded
+separately. No fixed roster or new general-purpose PAL service is required.

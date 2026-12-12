@@ -46,21 +46,16 @@ boot can reuse prior valid choices; it need not ask again for every package when
 a recorded delegation already supplies them. It must never infer missing identity,
 spending, disclosure or ownership-transfer authority from technical access.
 
-## Position and execution references
+## Portable identity and conversation bindings
 
-Follow the [Liquid continuity contract](../foundations/pios-solo-liquid/docs/agent-identity-and-history.md).
-Within each package, record position definition/ID and source authority separately
-from its accountable runtime/team assignment and actual harness/session/host.
-Runtime OS users and Core/instance IDs retain their existing meanings. Names and
-tags resolve to positions once those are adopted; no placeholder implies adoption.
-Keep current delegation, scoped writers, pending work/operation references and
-existing History sources with per-source coverage or explicit gaps. A current
-inventory is a set of bindings/references, not a new accumulated narrative.
-
-The example's null identities and adoption status are deliberate. It defines no
-schema API and grants nothing. A single reference Builder pilot is sufficient for
-selected handoff qualification; general identity infrastructure and migration of
-all existing agents are not prerequisites for ordinary workspace use.
+A selected Pal records identity/name and the authoritative PAL.md or equivalent
+source/revision. Keep definition, relationship scope, persistent thread, applicable
+assignments and actual native sessions separate. Several scoped assignments can
+represent one Pal without one global coordinator. General, when selected, has
+one authoritative default per relationship scope. Preserve native field names
+and IDs; an explicit legacy compatibility view retains the complete source record.
+These references can use existing records without a new registry. Definition
+loading and metadata grant neither workspace nor native Core authority.
 
 ## Optional shared email
 

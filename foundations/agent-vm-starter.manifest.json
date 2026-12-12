@@ -1,12 +1,12 @@
 {
   "source_repository": "https://github.com/peecos/agent-vm-starter",
-  "source_revision": "ef84adfb38cf554e04b8b9bb433b31cc141ed66e",
-  "snapshot_kind": "complete public documentation, Skills and document-rendering source; no runtime implementation",
+  "source_revision": "7545e3d321c6afd2262c9689db6850635074071e",
+  "snapshot_kind": "exact public documentation, Skills, examples and selected document-rendering source; excludes product-site implementation and runtime acceptance",
   "files": [
     {
       "path": ".gitignore",
-      "bytes": 20,
-      "sha256": "e99f6ee4eb88882ea6589ecb717e10a41401763241b246b6821bc091cfe2227e"
+      "bytes": 63,
+      "sha256": "96c920b4ce6cad585f2732a2bb00e96177e38d7c38f08d9e5a23e5778e0dc76c"
     },
     {
       "path": ".nojekyll",
@@ -15,8 +15,8 @@
     },
     {
       "path": "AGENTS.md",
-      "bytes": 1442,
-      "sha256": "6fe3ca95ee16aa7ae7ed861452fc1a2ccdc3dddb72c29f4cd571f9e6e893615e"
+      "bytes": 2558,
+      "sha256": "27ea4ace67f1604e0b70cb9a7c736eb52f612e79b5a77d7f9a6ddfef7bfe0350"
     },
     {
       "path": "LICENSE.md",
@@ -35,23 +35,23 @@
     },
     {
       "path": "README.md",
-      "bytes": 1946,
-      "sha256": "6f7bbcc7822601498805aff4adfa39f4b9d0099c9918d90e4b34af1b951c26cd"
+      "bytes": 2596,
+      "sha256": "a466937f78e31079845dcb3aef8f941ed07fba21d74ac8490e00ceb3108f4973"
     },
     {
       "path": "ROADMAP.md",
-      "bytes": 1365,
-      "sha256": "ad9c7baa49c4eff3245c0775365b6fb31c22996c17c52b0220d889946d4cc14b"
+      "bytes": 4086,
+      "sha256": "c9565fed50cb87c7ad103a6090ba92448834f8256ecc1615f806764ed9fe725a"
     },
     {
       "path": "SOURCES.md",
-      "bytes": 1937,
-      "sha256": "197f155d44083c17bc5a6fea4f86c39473e78d5ab50fd28cc542062cf1601423"
+      "bytes": 3142,
+      "sha256": "d947bd91b9b6a1f13aa0a36a95792b7fa2a6333ac1b38a2e86154d35b42bebc5"
     },
     {
       "path": "SPECIFICATION.md",
-      "bytes": 18047,
-      "sha256": "5177ce59baab49f278cc6f398d1fb8856cab9be3765628a01ceb01916f0dbf80"
+      "bytes": 19406,
+      "sha256": "b729d5fb71f28e33cf7d98263dd63f9bc31befa46c1f6b20827f1b5fb5eb6c61"
     },
     {
       "path": "TRADEMARKS.md",
@@ -60,23 +60,43 @@
     },
     {
       "path": "docs/FIRST-USE.template.md",
-      "bytes": 1198,
-      "sha256": "07b262f0f69219c0fe67b73135eea17527cadc1cd6e3d21f1acfa5a39f83ba6c"
+      "bytes": 1606,
+      "sha256": "e0f00474626e435db9ffd96ee226f6f6ff1325e3608487555090e3bc4dbc562e"
     },
     {
       "path": "docs/acceptance.md",
-      "bytes": 2022,
-      "sha256": "741c8575bdecdf00e592d5113ccf33557b703e4f7628ee621fbb69c4d2989379"
+      "bytes": 4324,
+      "sha256": "df61baf6cad12da273128576077c8b7592a295b8fcfad366db533e23669467a2"
     },
     {
       "path": "docs/agent-identity-and-history.md",
-      "bytes": 6640,
-      "sha256": "ddf89a487229c35c95d2259fa9229296865496564477a44f8bb54db48dd017b1"
+      "bytes": 8069,
+      "sha256": "30866c6866ed7fafdf21c5f5bd1ebced92d7d122297d1501a43dfa0b4ce85702"
+    },
+    {
+      "path": "docs/pal-integration.md",
+      "bytes": 4861,
+      "sha256": "e528d8de666f33588eca0a25f59421dee9397dc3a113a816ec02f8504dfcc1d9"
+    },
+    {
+      "path": "docs/shared-email-inbox.md",
+      "bytes": 12231,
+      "sha256": "42672dde89843ffc095559d266e9f8206dd3e317cde6fca196c8d4b6e40215d8"
+    },
+    {
+      "path": "examples/pal-blueprints/research-collaborator/PAL.md",
+      "bytes": 1129,
+      "sha256": "cf6431a82d1dfc01ef29aad7a5ff8a8b780b7df974cc7dacbf33f15cf2d935b2"
+    },
+    {
+      "path": "examples/staff-blueprint.md",
+      "bytes": 1087,
+      "sha256": "2313027b8062d1df196a74379838059b7ca53e214cb4941314b95744dfe313ad"
     },
     {
       "path": "index.html",
-      "bytes": 21770,
-      "sha256": "602e9b5f60fdfec97d132ae1eb35c19661265cfe0fd59aab8fbeffa8e9c18e9f"
+      "bytes": 23200,
+      "sha256": "e646e84e22060b6dc5e410e9cb0ff32b89f63b4a58722b0a84678aab6b37a861"
     },
     {
       "path": "requirements-build.txt",
@@ -95,8 +115,8 @@
     },
     {
       "path": "skills/agent-vm-bootstrap/SKILL.md",
-      "bytes": 3461,
-      "sha256": "ed5afe02e4d8b80e326f20bcb4da08b71236520aabe7faa10f3aa0d2ea91305f"
+      "bytes": 4620,
+      "sha256": "ec327592789793f4cbe442deb1bdb6766f56310d099ecb2cc4f5e45bca1797ea"
     }
   ]
 }

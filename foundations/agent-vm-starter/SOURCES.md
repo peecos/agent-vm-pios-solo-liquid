@@ -26,3 +26,17 @@ PIOS operation remains under the selected PIOS implementation's authority.
 General improvements belong here, then in explicit downstream source refreshes.
 The retained private v0.9 document keeps its private provenance and instance notes;
 it points to this public master rather than becoming another public fork.
+
+## Shared email — December 8, 2026
+
+Public master 0.3 adds the owner-requested shared-inbox logic as an optional
+workspace contract. It generalizes the existing communication/handoff principles
+without publishing private mailbox, correspondent or credential bindings. The
+[contract](docs/shared-email-inbox.md) cites the inspected official AgentMail SDK
+revision and Gmail documentation. The provider-neutral meanings govern this
+profile; SDK shape and client threading still require implementation qualification.
+Downstream compositions retain their recorded pins until a deliberate source refresh.
+
+## PAL alignment — December 12, 2026
+
+Master 0.4 consumes [PAL at ab251934fc96354c316f8277132412cebd03ae5a](https://github.com/peecos/pios/blob/ab251934fc96354c316f8277132412cebd03ae5a/docs/pal-v0.1.md). PAL is independent of PIOS/EIOS and supplies portable human-facing identity semantics; existing PIOS contracts retain their separate authority. The earlier December 8 profile remains a legacy compatibility format. Definitions, thread and assignment references preserve original identities through an explicit versioned mapping. This source revision adds no new deployment or runtime acceptance.

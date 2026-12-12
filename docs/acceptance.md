@@ -63,3 +63,12 @@ responder or native mailbox grant follows from installation.
 ## Demand-driven identity acceptance
 
 Verify selected responsibilities, optional presentation, persistent profile, accountable assignment and runtime observation remain distinct. For the first selected native profile, verify source authority, attributable adoption, effective binding, fresh-occupant context from existing History/newer work, and unchanged original work IDs under the handoff's one-writer ordering. Confirm no roster or paid loops are instantiated from neutral templates. Golden clones exclude owner profiles; same-owner restore preserves them. This adds focused evidence to the existing first-use scope, not a universal registry or requirement to adopt every role.
+
+## Selected PAL integration
+
+Qualify the changed integration using the pinned workspace guide: authoritative
+definition loading, legacy value preservation, scoped thread/native bindings and
+concurrent assignments without competing writers or lost source metadata. Reuse
+existing operational evidence whose assumptions remain valid. Definition presence
+is not proof of recovery or native Builder handoff. Public examples and generated
+views grant no new access or runtime authority.

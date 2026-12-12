@@ -30,3 +30,14 @@ fields with invented commands or another owner's configuration.
 The handover identifies the native PIOS operator and confirms installer standby.
 The owner can request a bounded check or recovery later. Describe the actual
 manual/automated behavior and tested clients, not an unsupported always-on promise.
+
+## Selected Pal and conversation continuity
+
+If a Pal is selected, record its authoritative definition and explicit loading,
+relationship-scoped thread, actual native bindings and applicable assignments.
+Preserve existing identity and conversation values through the declared legacy
+mapping where needed. Check one useful continued request after reading the
+definition and confirm that no native session, assignment or operation was reset.
+A new thread record for an existing conversation is an explicit current binding,
+not evidence that the PAL identifier existed historically. The workspace can
+remain useful while native Core/Builder acceptance is still pending.

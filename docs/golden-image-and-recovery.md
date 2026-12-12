@@ -84,4 +84,4 @@ responder or native mailbox grant follows from installation.
 
 ## Persistent profiles and owner transfer
 
-Images contain neutral responsibility templates and Skills, not adopted owner profiles, names/personas, assignments, History or runtime bindings. Actual need and an attributable mandate govern deliberate profile creation/adoption after setup. Same-owner recovery preserves identities and pending operations; different-owner transfer explicitly selects what can carry and establishes that owner's relationships. Source upgrade alone does not activate agents.
+Images may contain redistributable Pal/staff blueprints and Skills without individual IDs. Exclude actual individual identities, private definitions/personas, assignments, History, credentials and runtime bindings. Actual need and an attributable mandate govern deliberate profile creation/adoption after setup. Same-owner recovery preserves identities and pending operations; different-owner transfer explicitly selects what can carry and establishes that owner's relationships. Source upgrade alone does not activate agents.

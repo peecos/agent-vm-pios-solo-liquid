@@ -1,0 +1,103 @@
+{
+  "repo": "agent-vm-pios-solo-liquid",
+  "name": "Entourage in a Box",
+  "technical_name": "Agent VM + PIOS Solo Liquid",
+  "kind": "Staff in a Box combined with PIOS",
+  "headline": "Entourage\nin a Box",
+  "lead": "Your Pals, connected to your personal intelligence.",
+  "description": "Combine Staff in a Box with PIOS. This reference brings the complete Agent VM workspace and PIOS Solo Liquid together with separate authority and recovery.",
+  "status": "Combined blueprint published",
+  "status_detail": "The combined reference runtime is in development. Full native acceptance and a golden image remain separate milestones.",
+  "primary_label": "Read the combined master",
+  "primary_url": "master.html",
+  "secondary_label": "View source",
+  "secondary_url": "https://github.com/peecos/agent-vm-pios-solo-liquid",
+  "purpose": "Share a host. Keep clear ownership.",
+  "purpose_body": "A single VM can be a convenient starting point. The workspace and PIOS retain their own purpose, configuration and boundaries, so either can evolve or move independently when needed.",
+  "diagram_title": "One host. Separate packages.",
+  "diagram": [
+    [
+      "01",
+      "Staff in a Box",
+      "Pals, skills, collaboration and technical execution."
+    ],
+    [
+      "02",
+      "Governed connection",
+      "Explicit interfaces, identity and scope."
+    ],
+    [
+      "03",
+      "PIOS Solo Liquid",
+      "Native Builder, Core and selected PIOS capabilities."
+    ]
+  ],
+  "diagram_note": "The composition uses one host OS; nested virtualization is not required by this profile.",
+  "features": [
+    [
+      "The full workspace",
+      "Retain the terminal, desktop, Herdr/Ovis, browser tooling, wiki and selected sync capabilities."
+    ],
+    [
+      "Native PIOS responsibility",
+      "Keep Core and selected PIOS-native processing, retrieval and operational services with PIOS."
+    ],
+    [
+      "Independent settings",
+      "Separate accounts, model routes, configuration, state and recovery responsibilities."
+    ],
+    [
+      "A deliberate handoff",
+      "Quiesce setup work before native mutation; verify acceptance before retiring setup access."
+    ],
+    [
+      "Portable relationships and work",
+      "Keep Pal identity, continuing threads and permitted context while machines or affiliations change."
+    ],
+    [
+      "Source ownership stays clear",
+      "Consume pinned Agent VM Starter and Solo Liquid sources without creating competing masters."
+    ]
+  ],
+  "steps": [
+    [
+      "Choose the combined profile",
+      "Read the placement and authority boundaries for the two packages."
+    ],
+    [
+      "Select the operating settings",
+      "Document separate workspace and native interfaces, identities and recovery."
+    ],
+    [
+      "Prove the combined experience",
+      "Complete useful work, native handoff, reconnect and recovery before runtime acceptance."
+    ]
+  ],
+  "resources": [
+    [
+      "Deployment profiles",
+      "docs/deployment-profiles.md"
+    ],
+    [
+      "Handoff and continuity",
+      "docs/bootstrap-and-handoff.md"
+    ],
+    [
+      "Acceptance and roadmap",
+      "ROADMAP.md"
+    ]
+  ],
+  "faqs": [
+    [
+      "Does this run a VM inside another VM?",
+      "The reference composition places both packages on one host OS with logical and effective separation. It does not require nested virtualization."
+    ],
+    [
+      "Can the workspace and PIOS run separately later?",
+      "Yes, independent settings and governed interfaces are part of the composition. A move still requires explicit transfer, recovery and acceptance."
+    ]
+  ],
+  "site_url": "https://peecos.github.io/agent-vm-pios-solo-liquid/",
+  "source_url": "https://github.com/peecos/agent-vm-pios-solo-liquid",
+  "master": "index.html"
+}

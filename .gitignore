@@ -14,3 +14,6 @@ instance.local.*
 private/
 node_modules/
 .DS_Store
+
+# Generated product-site artifact
+/_site/
