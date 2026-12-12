@@ -141,4 +141,4 @@ claiming a profile is ready for other owners.
 
 ## Demand-driven profile selection
 
-Recognize the responsibilities needed for first use; deliberately create/adopt only the selected native profile and accountable assignment. Apply the [identity contract](agent-identity-and-history.md), preserving original execution attribution. A named roster, all PIOS role definitions or a profile service is not a bootstrap prerequisite. Definition, configured availability and observed runtime remain separate; setup does not pre-activate later agents.
+Recognize the responsibilities needed for first use; select the native technical execution and its scoped assignment. Establish a Pal only when a continuing human-facing relationship is wanted. One Pal may represent multiple independent assignments. Apply the [identity contract](agent-identity-and-history.md), preserving original execution attribution. A named roster, all PIOS role definitions or a profile service is not a bootstrap prerequisite. Definition, configured availability and observed runtime remain separate; setup does not pre-activate later agents.

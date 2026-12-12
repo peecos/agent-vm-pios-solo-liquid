@@ -1,0 +1,10 @@
+.DS_Store
+node_modules/
+*.log
+.env
+.env.*
+private/
+evidence-private/
+
+# Generated product-site artifact
+/_site/

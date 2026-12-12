@@ -144,3 +144,31 @@ owner-neutral. Shared-host composition consumes this source through a pin.
 Publication/Skill alignment changes no runtime acceptance exit. Milestone 0 is
 complete; 1 website publication and 2 bootstrap remain current as recorded above;
 3 growth and 4 continuity/economics remain planned.
+
+## Dedicated product site — December 8, 2026
+
+Owner-promoted publication milestone, complete: a dedicated GitHub Pages product
+site under the peecos umbrella with canonical master/source authority preserved.
+Agent VM Starter uses the nickname Staff in a Box. Exit: reviewed static site,
+useful product/source/master links, mobile/no-JavaScript checks and verified live
+publication. Runtime acceptance, agent activation and image exits stay unchanged.
+
+The dedicated product site passed live desktop/mobile browser checks and exact
+landing, asset, license and canonical-master readback on December 8, 2026.
+All 95 existing master fragments and 24 landing anchors passed the combined
+six-site browser check; the independent audit's three findings were corrected.
+The GitHub organization catalog and repository website links provide discovery.
+The peecos.org Products directory is merged in its source; the existing Lovable
+Publish changes step and live umbrella verification remain open. This dedicated
+site completion does not close a roadmap exit that requires peecos.org publication.
+
+## PAL alignment — December 12, 2026
+
+Owner-selected source and continuity milestone: consume the portable Pal model,
+explicit definition loading, persistent threads and concurrent scoped assignments.
+Update generic masters/Skills and reusable blueprints, preserve legacy identities
+through a versioned mapping, and refresh downstream pins deliberately. The combined
+reference may qualify an additive mapping of its existing assistant; this does not
+activate another Pal or native Core/Builder authority. Existing runtime/image exits
+remain unchanged. Source publication and actual runtime qualification are recorded
+separately. No fixed roster or new general-purpose PAL service is required.

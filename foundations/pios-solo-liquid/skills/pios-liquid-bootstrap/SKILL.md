@@ -5,7 +5,7 @@ description: Establish an owner-authorized PIOS Solo Liquid instance from a fres
 
 # Bootstrap PIOS Solo Liquid and stand down
 
-Status: instruction draft v0.4. No runtime profile, image or successful VM
+Status: instruction draft v0.5. No runtime profile, image or successful VM
 bootstrap is certified by this Skill's presence.
 
 Read the [master](../../index.html#bootstrap),
@@ -19,28 +19,26 @@ Builder inside the PIOS VM. Claude Code CLI and Codex CLI are recommended
 reference options and initial test targets. Claim “tested with” only for recorded
 versions, scenarios and results; this Skill does not certify a runtime.
 
-Read the [position and History contract](../../docs/agent-identity-and-history.md)
-on entry, resume or handoff. Resolve position/adoption status separately from the
-current assignment and actual runtime/session/host. Reuse existing Updates/History,
-follow source coverage into newer current work, and keep acknowledgement and unknown
-outcomes explicit. Preserve original operation IDs and scoped writer responsibility.
-A role candidate or blank template needs no ID. Deliberate persistent-profile
-creation establishes its stable ID; adoption, assignment, enabling and observed
-runtime remain separate. Do not promote a session ID or create a parallel
-registry/accumulating summary to fill a gap.
-
+Read the [Pal and History contract](../../docs/agent-identity-and-history.md)
+on entry, resume or handoff. Resolve a selected Pal's authoritative definition
+and relationship scope, persistent thread, applicable assignments and actual
+runtime/session/host. Technical Builder execution need not be a separate Pal.
+Reuse existing History with source coverage and newer work; preserve operations,
+unknown outcomes and scoped writers. Explicitly load the selected PAL.md or its
+declared export source; the filename supplies no automatic loading or authority.
 
 ## Select identities through actual demand
 
-Use the identity companion's creation/adoption contract. Prefer existing Skills,
-tools and bounded execution when sufficient. Create a persistent profile only for
-a justified enduring relationship, distinct mandate/perspective, independence or
-capacity; enable only its adopted, verified assignment. Names and personalities
-are optional, peers remain directly accessible and role labels do not confer rank.
-Do not import a personal roster, create one identity per role or start a model loop
-from a template. Golden images exclude adopted profiles, bindings and owner History.
-Routine authorized work does not wait for a comprehensive registry. Native handoff
-still qualifies the selected Builder and preserves setup quiescence and one writer.
+Use existing Pals, Skills, tools and bounded execution when suitable. Create a
+Pal for a distinct enduring relationship, responsibility or perspective; more
+throughput normally needs more technical agents. A Pal requires identity/name,
+not a comprehensive profile or a running process. Keep persona optional and
+roles descriptive. Multiple concurrent assignments are permitted; each work
+scope retains its mandate and accountable writer. Preserve legacy IDs through
+the versioned mapping rather than recreating an individual. Golden images may
+carry blueprints without individual IDs or private history. No fixed roster,
+general registry or model loop is required. Native handoff still establishes
+exclusive proof responsibility before mutation and keeps setup quiescent.
 
 ## Select the task and authority
 

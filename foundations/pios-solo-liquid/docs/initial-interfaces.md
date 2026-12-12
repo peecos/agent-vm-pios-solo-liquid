@@ -102,3 +102,13 @@ still apply to any claimed compatibility level.
 ## Explain agent state without inventing a roster
 
 Through the selected native interface, the owner can ask which responsibilities/capabilities are available, who is accountable, and which profiles are recognized, adopted or enabled versus actually observed working. Answers use existing records and expose unknowns; a separate profile UI or registry is optional. Creating a named agent is a demand-driven decision under the [identity contract](agent-identity-and-history.md), distinct from starting a task or changing interface/model.
+
+## Pal continuity across interfaces
+
+Where an interface represents a Pal, resolve its authoritative definition and
+relationship-scoped thread before use. Preserve native conversation identifiers
+as namespaced bindings; changing model, interface or host does not create a new
+Pal or continuing thread. General is an optional scoped default, not an exclusive
+route for work. Keep actual executor attribution and simultaneous assignment
+scopes explicit. PAL.md is explicitly loaded context, not proof of an installed
+adapter or access to Core. Follow the [identity contract](agent-identity-and-history.md).

@@ -6,8 +6,26 @@ Read README.md, SPECIFICATION.md, ROADMAP.md and SOURCES.md before changes.
 - Preserve the complete default surface stack. This is useful without PIOS; a remote PIOS connection is optional and scoped.
 - Shared PIOS architecture retains upstream authority. Its persistent-profile format is optional; role recognition, identity adoption, enabled operation and observed runtime are separate.
 - Use docs/agent-identity-and-history.md for profile creation, handoff, images and transfer. Actual needs govern creation; no fixed named roster or registry is required.
+- For selected email, read docs/shared-email-inbox.md. Preserve current recipients, attributable speakers, reply chains and original uncertain-send operations; publication grants no live mail authority.
 - Any capable agent is eligible. Claude Code CLI and Codex CLI are recommendations, not unmeasured compatibility claims.
 - Keep private instance/owner data, internal hostnames, credentials, personal names/personas and raw transcripts out of the public repository. Attribution to the author is public.
 - Preserve pending work, source authority, native sessions and actual writer responsibility. Reuse existing History rather than another accumulating agent summary.
 - Validate affected links, generated-page equality and Skills. Review one coherent publication milestone. Documentation is not runtime/image acceptance.
 - Pin downstream copies from a committed revision; update their manifests rather than editing the copies as competing masters.
+
+## Product website
+
+site/ owns the dedicated product presentation. Root index.html remains the
+technical master source; the Pages artifact serves its exact bytes at master.html.
+Do not turn marketing copy or product-site metadata into runtime acceptance.
+Validate with site/build.py and site/check.py and preserve legacy master access.
+
+## PAL integration
+
+Read docs/agent-identity-and-history.md where present, or the pinned foundation
+contracts in the combined product. Pals are optional enduring human-facing
+identities; technical execution need not be a Pal. Preserve one authoritative
+definition, explicit loading, stable threads and native bindings. Allow multiple
+scoped assignments per Pal while preserving actual work/writer ownership. Do not
+blindly rename legacy fields, recreate identities, activate a roster or infer
+Core access from PAL adoption. Extra capacity normally calls for more executions.

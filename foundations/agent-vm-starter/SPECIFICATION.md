@@ -1,6 +1,6 @@
 # Agent VM Starter
 
-Version 0.2 · December 8, 2026 · Standalone public workspace specification.
+Version 0.4 · December 12, 2026 · Standalone public workspace specification.
 
 This is the canonical public master for the independently useful Agent VM. It
 preserves the complete generic workspace contract adapted from the owner-provided
@@ -10,6 +10,13 @@ See [source authority and provenance](SOURCES.md). This documentation release
 does not certify a runtime, installer or golden image.
 
 ## 1. Independently useful agent computer
+
+**Staff in a Box** composes Pals or reusable Pal definitions, skills,
+collaboration arrangements and execution capabilities. This Agent VM Starter
+is its complete VM reference implementation. Pals may also be engaged or hosted
+elsewhere. **Entourage in a Box** combines Staff with PIOS; the selected combined
+repository realizes that composition using PIOS Solo Liquid. PAL is independent
+of the VM, PIOS, EIOS, provider and runtime.
 
 Provide a private owner-controlled computer for development, research, documents
 and selected automations. The owner can connect, complete a real task, find the
@@ -168,11 +175,18 @@ recovery and owner acceptance. Git-owned sources may retain Git authority.
 
 ### Persistent agents and demand-driven creation
 
-Use [persistent-agent and continuity guidance](docs/agent-identity-and-history.md).
-Separate reusable responsibilities, optional named presentation, persistent identity,
-accountable assignment and actual execution. Recognize needs first; create/adopt
-and enable only the profiles justified by actual use and an attributable mandate.
-Keep the small first-use workspace useful without a named roster or PIOS adoption.
+Use [Pal identity and continuity](docs/agent-identity-and-history.md) and the
+[small integration guide](docs/pal-integration.md). Pals sustain human relationships;
+technical agents provide execution. A minimal Pal has an identity and name, with
+optional purpose/persona/detail. Technical services need not be Pals. Keep one
+authoritative PAL.md or equivalent definition and explicitly load it.
+
+One Pal may have multiple persistent threads and concurrent scoped assignments.
+Keep native session/transport IDs and actual execution attribution separate.
+General is an optional relationship-scoped default conversation, not a mandatory
+coordinator. Additional capacity need not create another Pal. Recognize needs
+first; use the [staff blueprint](examples/staff-blueprint.md) as a reusable example,
+not a roster. Existing assignments, grants and writer scopes still govern actions.
 
 PIOS is optional and may be external. A selected connection records the destination
 owner/Core, contract, scoped actor/grants and recovery; it does not provision or
@@ -203,12 +217,16 @@ need explicit recipient binding, expiry and replay protection.
 
 ## 8. Optional integrations
 
-Optional email onboarding has an assigned owner/address, scoped inbox credential,
-account confirmation, protected device pairing and revocation/recovery procedure.
-Email/domain authentication alone is not human identity or shell authorization.
-Bound attachments, retries and loops; preserve message identity and deliberate
-recipient choice. Normal access must work without email. No email provider is
-mandatory or activated by this document.
+Optional email follows the [shared-inbox contract](docs/shared-email-inbox.md).
+Prefer one owner-environment inbox with explicit agent attribution and accountable
+routing. New conversations use an agent label and unique conversation reference;
+replies preserve the subject/header chain, including during agent handoff. Keep
+agent, assignment, execution, work, conversation and send-operation identities
+separate. Use scoped connector custody, selected recipients and durable uncertain-
+send recovery; inbound email is not action authority. Confirm the intended account
+and owner through a protected setup route, with device pairing and revocation/
+recovery where applicable. Normal workspace access remains useful without email;
+no provider, responder or mailbox is activated by this specification.
 
 Optional voice reuses an existing separately selected voice agent and adds a
 bounded connector to the chosen session runtime. Preserve its speech stack,
@@ -248,7 +266,8 @@ A release needs an exact inventory, source/build recipe, platform scope, checksu
 provenance and real boot/first-use/recovery evidence. This blueprint supplies none
 of those runtime results yet.
 
-Exclude adopted owner profiles, names/personas, assignments and History as well as
+Reusable Pal/staff blueprints and licensed Skills may be included without individual IDs.
+Exclude actual Pal identities, private definitions/personas, assignments and History as well as
 owner projects, prior transcripts, authentication, browser/remote-desktop
 sessions, enrolled devices/tokens, private keys and producer access. Regenerate
 clone-sensitive machine and instance identities; prove uniqueness in two boots.
