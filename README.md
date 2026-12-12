@@ -5,7 +5,10 @@
 **A complete agent computer and PIOS Solo Liquid in one optional VM, with
 independent settings, authority and recovery.**
 
-**Entourage in a Box** is the nickname for this combined product under peecos.
+**Entourage in a Box** combines Staff in a Box with PIOS. This repository is
+its Agent VM + PIOS Solo Liquid reference implementation. Staff brings Pals,
+skills, collaboration and execution; the workspace VM is one concrete hosting
+choice. PAL identity is independent of hosting and does not grant PIOS access.
 It includes the full Agent VM Starter workspace specification and a pinned Solo Liquid foundation. Each
 package remains independently useful/deployable, and the same composition can
 use separate hosts. The default combined design uses one host OS with separated
@@ -18,8 +21,9 @@ runtime identities/state; it does not require a VM inside another VM.
 - [Roadmap and actual evidence status](ROADMAP.md)
 - [Independent readiness audit and first implementation package](docs/implementation-readiness.md)
 - [Source authority, pins and deliberate adaptations](SOURCES.md)
+- [Pal definitions and thread integration](foundations/agent-vm-starter/docs/pal-integration.md)
 
-Master **0.3**, December 8, 2026. This is a complete blueprint and instruction
+Master **0.4**, December 12, 2026. This is a complete blueprint and instruction
 release. **No accepted combined runtime or golden image is released yet.**
 Executable development work remains in the separate draft runtime track. Documentation and Skill checks do not establish runtime readiness.
 
@@ -89,6 +93,6 @@ included. Future implementation code declares its license separately.
 
 [Agent VM Starter](https://github.com/peecos/agent-vm-starter) is the standalone
 workspace master, useful with PIOS absent or external. This repository pins its
-complete source alongside Solo Liquid. Persistent profiles emerge from real needs;
-names, responsibilities, assignments and runtimes remain separate. Installing a
+complete source alongside Solo Liquid. Pals emerge from useful enduring relationships; their portable definitions,
+persistent threads, concurrent scoped assignments and technical executions remain separate. Installing a
 template does not create or enable a named roster.

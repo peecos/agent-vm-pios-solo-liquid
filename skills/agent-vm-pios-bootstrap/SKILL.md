@@ -19,15 +19,21 @@ provides native PIOS responsibilities. This composition changes its dedicated
 physical placement to the declared PIOS environment on a combined host; it does
 not relax its authority, continuity or handoff requirements.
 
-## Select profiles from demand
+## Select Pals and execution from demand
 
-Read the [identity/History contract](../../foundations/pios-solo-liquid/docs/agent-identity-and-history.md).
-Use existing capabilities and bounded workers when sufficient. Create/adopt only
-profiles justified by a continuing relationship, distinct mandate/perspective,
-independence or capacity; enable a selected verified accountable assignment.
-Names/personality are optional presentation. Reuse existing History/newer work,
-preserve actual execution attribution and keep workspace/native authority separate.
-No fixed roster, mass ID generation or model loops are bootstrap defaults.
+Read the [identity/History contract](../../foundations/pios-solo-liquid/docs/agent-identity-and-history.md)
+and [workspace integration guide](../../foundations/agent-vm-starter/docs/pal-integration.md).
+Use existing Pals, Skills and technical capacity when sufficient. Create a Pal
+for a useful continuing relationship or independent perspective, with identity,
+name and one authoritative definition. Explicitly load PAL.md or its source/export;
+filename discovery is not assumed. Technical native roles need not be Pals.
+
+Keep persistent threads, concurrent scoped assignments and actual native execution
+separate. General is an optional scoped default, not a compulsory coordinator.
+Preserve legacy identities and operations through a versioned mapping; do not
+overwrite another assignment or infer grants from shared identity. Reuse existing
+History/newer work. Blueprints carry no individual IDs; no fixed roster or paid
+loop is a boot default. Workspace and native authority remain separate.
 
 ## Establish the actual scope
 

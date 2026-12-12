@@ -36,11 +36,19 @@ Read README.md, index.html, ROADMAP.md and SOURCES.md before changes.
 - No deployment, paid invocation, grants, automatic host maintenance or owner
   data activation follows merely from a recipe, Skill or repository publication.
 
-Apply demand-driven persistent-agent creation: roles and optional names do not create profiles or authority; adoption, enabled operation and observed runtime remain separate. Preserve flat peer access and existing assignment/writer scopes. No predefined named roster or general registry is required.
-
 ## Product website
 
 site/ owns the dedicated product presentation. Root index.html remains the
 technical master source; the Pages artifact serves its exact bytes at master.html.
 Do not turn marketing copy or product-site metadata into runtime acceptance.
 Validate with site/build.py and site/check.py and preserve legacy master access.
+
+## PAL integration
+
+Read docs/agent-identity-and-history.md where present, or the pinned foundation
+contracts in the combined product. Pals are optional enduring human-facing
+identities; technical execution need not be a Pal. Preserve one authoritative
+definition, explicit loading, stable threads and native bindings. Allow multiple
+scoped assignments per Pal while preserving actual work/writer ownership. Do not
+blindly rename legacy fields, recreate identities, activate a roster or infer
+Core access from PAL adoption. Extra capacity normally calls for more executions.

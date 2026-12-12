@@ -111,4 +111,4 @@ recommended or an initial test target, as appropriate.
 
 ## Persistent identity is a separate profile
 
-This file qualifies a runtime choice. The [identity contract](agent-identity-and-history.md) governs persistent individuals, reusable roles, adoption and demand-driven activation. A chosen CLI/model is neither an adopted agent identity nor a mandate to instantiate a roster.
+This file qualifies technical execution. The [PAL identity contract](agent-identity-and-history.md) describes the optional persistent human-facing collaborator, its authoritative definition, threads and concurrent assignments. A chosen CLI/model is not a Pal, and installing it does not instantiate a roster. Technical services can operate without individual Pal profiles.
