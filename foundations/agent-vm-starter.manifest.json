@@ -1,6 +1,6 @@
 {
   "source_repository": "https://github.com/peecos/agent-vm-starter",
-  "source_revision": "7545e3d321c6afd2262c9689db6850635074071e",
+  "source_revision": "e14b114a57e109b55f494514f36971306f2b8e81",
   "snapshot_kind": "exact public documentation, Skills, examples and selected document-rendering source; excludes product-site implementation and runtime acceptance",
   "files": [
     {
