@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "azure": {
+    "endpoint": "https://YOUR-RESOURCE.openai.azure.com",
+    "key_file": "/srv/agent/home/.config/codex-azure/api-key",
+    "image_models": [
+      "gpt-image-2.5-flare",
+      "gpt-image-2.5-sunburst"
+    ]
+  },
+  "google": {
+    "enabled": false,
+    "key_file": "/srv/agent/home/.config/google-model-tools/api-key",
+    "binary": "/opt/pios-workspace-model-tools/gemini-api-0.6.0",
+    "version": "0.6.0",
+    "activation_requirement": "Verify selected Gemini billing/credits and protected project-scoped credential before activation",
+    "search_model": "gemini-4-hydrogen",
+    "image_model": "gemini-nano-banana-2.1",
+    "video_model": "gemini-omni-1.2-flash"
+  }
+}

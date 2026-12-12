@@ -1,10 +1,17 @@
-# Agent VM Starter
+# Agent VM Starter — Staff in a Box
 
-A complete owner-controlled computer for AI agent work, useful independently and
-optionally connected to an external PIOS through governed interfaces.
+[Dedicated product website](https://peecos.github.io/agent-vm-starter/) · [peecos umbrella](https://www.peecos.org/) · [Technical master](https://peecos.github.io/agent-vm-starter/master.html)
 
-- [Public master](SPECIFICATION.md) and [readable publication](https://peecos.github.io/agent-vm-starter/)
-- [Persistent agents, roles and History](docs/agent-identity-and-history.md)
+Staff in a Box brings together Pals, skills, collaboration and execution capacity.
+Agent VM Starter is its complete owner-controlled VM reference implementation,
+useful independently and optionally connected to external PIOS. A Pal is a
+continuing human-facing identity; technical agents represent it across sessions
+and machines. PAL does not require a VM, PIOS or a fixed roster.
+
+- [Public master](SPECIFICATION.md) and [readable publication](https://peecos.github.io/agent-vm-starter/master.html)
+- [Pals, technical agents and History](docs/agent-identity-and-history.md)
+- [Portable definition and thread integration](docs/pal-integration.md) · [Staff blueprint](examples/staff-blueprint.md)
+- [Shared email inbox and agent attribution](docs/shared-email-inbox.md)
 - [First-use worksheet](docs/FIRST-USE.template.md)
 - [Standalone acceptance](docs/acceptance.md) and [roadmap](ROADMAP.md)
 - [Bootstrap and bounded support Skill](skills/agent-vm-bootstrap/SKILL.md)

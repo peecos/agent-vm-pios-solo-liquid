@@ -2,10 +2,10 @@
   "repo": "agent-vm-pios-solo-liquid",
   "name": "Entourage in a Box",
   "technical_name": "Agent VM + PIOS Solo Liquid",
-  "kind": "One optional host, two clear responsibilities",
+  "kind": "Staff in a Box combined with PIOS",
   "headline": "Entourage\nin a Box",
-  "lead": "Staff in a Box, alongside a native personal system.",
-  "description": "Compose the complete independent agent workspace and PIOS Solo Liquid on one VM, with separate settings, authority and recovery.",
+  "lead": "Your Pals, connected to your personal intelligence.",
+  "description": "Combine Staff in a Box with PIOS. This reference brings the complete Agent VM workspace and PIOS Solo Liquid together with separate authority and recovery.",
   "status": "Combined blueprint published",
   "status_detail": "The combined reference runtime is in development. Full native acceptance and a golden image remain separate milestones.",
   "primary_label": "Read the combined master",
@@ -18,8 +18,8 @@
   "diagram": [
     [
       "01",
-      "Agent workspace",
-      "Independent assistants, tools and working files."
+      "Staff in a Box",
+      "Pals, skills, collaboration and technical execution."
     ],
     [
       "02",
@@ -51,8 +51,8 @@
       "Quiesce setup work before native mutation; verify acceptance before retiring setup access."
     ],
     [
-      "Move without losing context",
-      "Preserve stable identities, pending work and source provenance during recovery or separation."
+      "Portable relationships and work",
+      "Keep Pal identity, continuing threads and permitted context while machines or affiliations change."
     ],
     [
       "Source ownership stays clear",

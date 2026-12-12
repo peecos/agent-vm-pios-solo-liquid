@@ -9,6 +9,6 @@ Share generic learning and recipes; keep owner state, credentials and private
 instance evidence outside public source. Names and endorsement are separate
 from the content license; see TRADEMARKS.md. This repository distributes no
 third-party agent, desktop or container binaries. Check their actual installation
-and redistribution terms when producing an image. Future implementation code
-must declare its own license; peecos's public implementation convention is
-Apache-2.0. No implementation code or built image is claimed here.
+and redistribution terms when producing an image. Implementation scripts under deploy/ use Apache-2.0, declared in
+deploy/LICENSE. Their first development-instance qualification does not establish
+a transferable accepted runtime or a built golden image.

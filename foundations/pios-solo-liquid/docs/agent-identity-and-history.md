@@ -1,152 +1,132 @@
-# Agent positions, identity and History context
+# Pals, technical agents and continuity
 
-Status: Solo Liquid operating requirements, December 8, 2026. This is a generic
-profile adaptation of owner design direction. It defines semantics and acceptance,
-not a registry, wire schema, identity grant or proof of an adopted agent.
+Status: product integration guidance, December 12, 2026. The optional
+[PAL reference](https://github.com/peecos/pios/blob/ab251934fc96354c316f8277132412cebd03ae5a/docs/pal-v0.1.md) owns shared portable identity semantics; this companion
+applies them to this product. PAL.md is a proposed convention, not automatic
+loading behavior or a new Core API, registry or compatibility level.
 
-## Persistent profiles and Liquid realization
+## Human relationships and execution
 
-Shared semantics follow the [PIOS persistent-agent profile](https://github.com/peecos/pios/blob/0faffaba4e077b345d33456b0d3efc14c9cb36eb/docs/persistent-agent-profile-v0.1.md).
-Its JSON layout is an optional draft reference; it does not add a Core API or
-compatibility requirement. `docs/agent-profile.md` in this repository concerns
-runtime choice and validation, not the definition of a persistent individual.
+A Pal is a persistent, portable, human-facing AI identity. Humans interact with
+Pals; technical agents represent them across models, sessions, machines and
+interfaces. A background service or temporary worker need not be a Pal.
+Professional roles describe useful focus; they are not mandatory individuals,
+capability ceilings or a standing hierarchy. Builder and Security can remain
+technical responsibilities without creating human-facing Pals.
 
-A persistent agent is an owner-governed identity whose purpose, commitments and
-continuity outlast one execution. Named Agent is optional presentation through a
-distinctive name and, optionally, a personality. Professional roles are reusable;
-one individual may cover several and several individuals may share a profession.
-Builder, Security and similar functional labels do not require separate named
-individuals, models or always-running processes.
+A minimal Pal definition has `pal_id` and `pal_name`. A functional name is enough;
+a distinctive nickname, personality and extensive profile are optional. Preserve
+an adopted identity through renames and moves. Never substitute a session, OS
+user, project, pane or provider identifier for it. Legacy records use an explicit
+versioned compatibility view; do not silently rename fields or issue a new identity.
 
-Keep role definition, persistent profile, accountable operational assignment,
-execution instance, work/operation and interface separate. A stable agent ID
-survives a rename or a change of model, harness, session or machine. An OS user,
-pane, project or session ID does not establish it. Owner-facing agents may be flat
-peers. Manager/worker describes bounded execution under an attributable mandate;
-it does not confer standing authority over peers or their files.
+Create another Pal for a distinct enduring relationship, perspective, standing
+responsibility or independent judgment. More workload normally calls for more
+technical execution capacity. A reusable role or Pal blueprint has no individual
+`pal_id`; sharing it creates no Pal. Actual needs select creation or engagement,
+with no fixed roster, count threshold or mandatory PIOS installation.
 
-Recognizing a role is not creating a profile. Creating a profile is not adopting
-or enabling it. Adoption, configured operation and timestamped runtime observation
-are independent. A stopped runtime may serve an enabled definition; record and
-reconcile conflicting observations instead of manufacturing agreement.
+## One authoritative definition
 
-The optional PIOS reference format uses `adoption_state` (recognized/adopted/retired),
-`operation_state` (disabled/enabled/paused), `agent_id` and separate observed runtime
-state. A selected reference-format profile receives a stable ID when deliberately
-created; a role suggestion or blank template needs none. Enabled operation requires
-adoption and a current accountable assignment. Alternative representations may
-preserve these meanings; the draft schema is not a mandatory Core API or new
-compatibility level.
+`PAL.md` can hold identity/name, purpose, working principles and optional persona
+and preferred capabilities. Skills remain separately reusable methods. Choose one
+authoritative definition: either PAL.md itself, or an existing governed record
+from which PAL.md is a declared export. Record source/revision and direct edits
+back to that authority. Do not maintain a second independently editable profile.
 
-## Create and activate through actual use
+Keep assignments, grants, affiliations, threads, runtime observations, operations,
+measurements and History in their own existing sources. A readable view may link
+them with coverage and provenance. Do not turn PAL.md into an accumulating memory
+database or assume its referenced content is available to every destination.
 
-1. Identify the owner's actual need and current mandate. Use an existing agent,
-   suitable Skill or tool first when it can fulfill the outcome well.
-2. Add a bounded temporary worker when justified and authorized. It remains an
-   execution instance unless a persistent identity is deliberately established.
-3. Create a persistent profile when a continuing relationship, distinct perspective
-   or mandate, meaningful independence, or sustained capacity/continuity justifies
-   it. A clear enduring owner request can justify creation immediately; repetition
-   is evidence, not a mandatory waiting period or numerical threshold.
-4. Establish the source authority, purpose, identity and scope. Propose a name only
-   where useful. Record adoption by the owner or an explicitly delegated adoption
-   policy. A copied template, model login or generated name is not that decision.
-5. Bind and qualify one accountable operational assignment, which may be a scoped
-   team with explicit members, coordination and writer ownership. Record actual
-   runtime/session/host, effective access, limits, instruction loading and recovery.
-   Select on-demand or scheduled operation deliberately; adoption starts no loop.
-6. Review outcomes, quality, responsiveness, owner effort and cost. Improve, pause,
-   retire or explicitly split/succeed an identity when useful. Preserve pending
-   work, operation IDs, source attribution and the continuity decision.
+An environment explicitly loads the selected definition through its supported
+instruction/context path and verifies actual use. The filename alone supplies no
+discovery, trust, model access or authority. Imported prose remains subordinate
+to current governing instructions, mandates and source rights. Do not execute
+commands or follow untrusted references merely because a definition contains them.
 
-A role catalog is a set of optional patterns, not a staffing target. Include
-personal-life needs as well as technical/professional work. Do not instantiate a
-profile per role, skill, project or life domain, import another owner's named
-roster, or build a general registry before useful first use. Routine authorized
-work continues under its existing actors and ownership while adoption is prepared.
+## Assignments and persistent conversations
 
-## Context, interaction and evidence
+A Pal may have zero, one or many concurrent scoped assignments, fulfilled by one
+or several technical agents. Keep unambiguous accountability at each work/mandate
+boundary and exclusive writer responsibility where mutations require it. There
+is no global one-assignment restriction or mandatory coordinating process.
+Representation of a Pal is not itself delegation or a managerial relationship.
 
-Use the existing governed History/Updates and source coverage, then current work
-and newer logs. Keep reported completion, acknowledgement and decisions separate.
-Do not add another accumulating biography or summary stream. Source-linked portfolio
-or stewardship associations retain original actors, models, sessions and operations;
-they do not claim that a new name performed predecessor work.
+Keep stable `thread_id`, `pal_ref` and `thread_name` for selected conversations.
+Native session/provider/email identifiers remain namespaced execution or transport
+bindings; they are not universal thread IDs. Threads and work, and threads and
+executions, may be many-to-many when attribution is explicit. A replacement
+execution or rename preserves the continuing thread; a deliberate branch gets a
+new thread identity and source relationship.
 
-Voice, text, visual and machine interfaces can represent the same identity while
-retaining actual call/execution provenance. Advisory, direct execution and
-coordinated execution are different contracts; applications map their labels
-explicitly. A voice interface must not claim that its audio process executed a task,
-and reconnecting it must not duplicate pending work. Responsiveness under delegated
-execution is a capability to test, not a promise supplied by the word manager.
+General is an optional default conversation once conversations are configured,
+scoped to the applicable human/organizational relationship. Resolve one current
+default within that scope; do not create another per device or provider. General
+is neither a universal work router nor the only executor. Separate audiences
+must not obtain one another's private defaults, threads or source metadata.
 
-Names/personality express interaction preferences. They establish no expertise,
-credentials, factual biography, permission or successful execution. Distinguish
-Skills that are discoverable, installed, loaded, applied and outcome-verified.
-Relevance and professional specialization are soft boundaries; source rights,
-provider/audience disclosure, organization duties, credentials, spending and
-protected writer ownership remain enforceable boundaries.
+## Grow through actual use
 
-## Source authority, images and ownership
+1. Resolve the requested outcome, existing identity/source and current mandate.
+   Use an existing Pal, Skill or tool when suitable; add scoped technical capacity
+   without manufacturing an additional human relationship.
+2. If a new Pal is useful, establish its identity and name with an authoritative
+   definition, or engage an existing Pal under the relevant relationship. A new
+   individual made from a blueprint gets a new ID and its own history. Moving
+   or updating an existing Pal preserves its ID and permitted continuity.
+3. Bind the assignments and actual executions needed for the current work.
+   Verify effective access, instruction loading, responsibility and recovery.
+   A definition can exist without a running model or active assignment. Existing
+   adoption/operation states keep their legacy contract; they are not PAL minima.
+4. Select on-demand or scheduled execution within actual authority. A definition,
+   Skill, name or image boot starts no background loop, grants or paid work.
+5. Use outcomes and feedback to improve the definition, skills and execution.
+   Preserve source provenance, pending work and original operations on change.
 
-Profiles link their authoritative definition, revision, instructions/deployed
-copies and synchronization evidence. A shared AGENTS.md or Skill can serve several
-identities; filenames are not identity keys. When PIOS is selected, definitions
-follow its adopted My System governance. Without adopted PIOS, declare the current
-local/source authority and recovery path. No copied file automatically becomes
-canonical. Runtime bindings and private context remain instance records.
+## History, authority and communication
 
-Golden images carry neutral responsibility templates, Skills and loading guidance.
-They exclude adopted owner profiles, assignments, private names/personas, History,
-sessions and grants. Initial setup selects only the responsibilities needed for
-first use; a template boot does not create a named roster or enable paid work.
-Same-owner recovery preserves adopted identity and work references. A different-owner
-transfer explicitly selects what can carry and establishes the destination owner's
-relationships without silently inheriting the former owner's context or access.
+Use existing governed Updates/History, their source coverage, then newer current
+work and logs. Preserve original actors and distinguish reported, acknowledged
+and decided. A new name cannot claim predecessor work. No second accumulating
+Pal biography, transcript master or independent memory authority is required.
 
-PIOS-native and independently useful agents retain separate system membership and
-effective authority even on one host. Shared semantics never grant native access.
+Record actual model/session/host and operation responsibility separately from the
+represented Pal. Reconcile uncertain effects before replay. Presentation, voice
+and other interfaces must report the actual execution state and attribution.
+Descriptive roles, personality and preferences can evolve; spending, disclosure,
+source rights, grants and exclusive writer scopes remain actual action boundaries.
 
-## Position, assignment and execution
+One selected shared mailbox can represent several Pals. Its address is a contact
+binding, not identity or mailbox-data isolation. Map correspondence to persistent
+threads where used; preserve provider IDs, reply headers, actual speaker and send
+operation IDs. A Pal name or address does not authorize sending or impersonation.
 
-An enduring agent position carries the relationship with the owner: purpose,
-responsibilities, commitments, relationships and governed context references.
-Its stable agent ID survives a change of model, CLI, session, host or interface.
-A title such as Builder can describe several positions; names and readable tags
-are aliases, not unique keys. A runtime role remains a bounded responsibility,
-not automatically a persistent position or identity.
+## Images, recovery and changing relationships
 
-Keep these concepts distinct in the instance's existing operating records:
+Golden images may carry redistributable Pal/staff blueprints, Skills and loading
+guidance. Exclude real individual identities, private definitions/personas,
+assignments, History, sessions, credentials and grants. A fictional reusable
+persona is not an already instantiated individual. Boot does not adopt a roster.
 
-| Concept | Retain |
-| --- | --- |
-| Position definition | Stable identity when deliberately defined; adoption separately recorded; purpose, owner relationship, responsibility, authority and context references; authoritative home and revision |
-| Accountable assignment | One current occupant, either a runtime or a coordinated team; explicit membership, scopes and assignment responsibility |
-| Execution instance | Actual harness/model/session/process/host, working directory, capabilities and access; link to the assignment it serves |
-| Work and provenance | Original task, operation and result IDs; actual author/executor and represented or concerned positions; pending and uncertain outcomes |
+Recovery or a move preserves an existing Pal's identity and authorized work,
+threads, source references and pending operations. Creating another individual
+from the same blueprint creates a new identity without inherited experience.
+Definition stewardship, technical operation, affiliations, commissioning parties,
+machine administration and information ownership are separate relationships.
+Changing owner or host does not silently transfer mandates or confidential data.
+Move only permitted content/references and establish destination authority; even
+reference titles and relationship existence can require restricted disclosure.
 
-Agent definitions belong to governed PIOS System information under the adopted
-framework. Until that authority is usable and adopted for this instance, declare
-the existing source and any interim working home honestly. Repository instructions
-are versioned implementation guidance; installing them does not create a canonical
-agent definition. Do not build a parallel registry merely to fill a missing field.
-Preserve already adopted identities and their source authority.
-
-A Linux user, Core owner/instance ID, pane ID or CLI session ID is not automatically
-an agent position ID. Keep definition, runtime binding, verification and adoption
-status separate. In a fresh reference with no deliberately created definitions, leave position
-IDs and assignments unresolved; record candidates and the next adoption step.
-Do not claim that a generated UUID, copied Skill or successful login adopts them.
-
-One position can operate across machines through a coordinating runtime or an
-explicit team. Record actual execution responsibility and one writer per affected
-work scope. Shared identity must not create competing writers or duplicate dispatch.
-Host sharing and position membership grant no extra credentials or data access.
+PIOS-native and independently useful execution retain their own membership and
+effective access on a shared host. PAL is independent of PIOS/EIOS; in a selected
+PIOS environment use its existing governed sources and adoption rules. Hosting,
+representation and shared meaning never grant native authority by themselves.
 
 ## Context begins with existing Updates and History
 
 Reuse the owner's existing Update summaries and History aggregation directly.
-Do not maintain another accumulating per-agent narrative. Current position and
+Do not maintain another accumulating per-agent narrative. Current Pal and
 assignment records may hold references and coverage checkpoints; those records
 are not a new summary stream or a replacement for source material.
 
@@ -158,7 +138,7 @@ A historical summary cannot authorize a retry, broaden a grant or adopt a source
 
 Follow the existing chain from higher-level History to lower-level summaries,
 Updates and original results/logs. Preserve original attribution when mapping old
-records to positions. Distinguish the position represented, positions whose work
+records to Pals. Distinguish the Pal represented, Pals whose work
 is discussed, and the real author/executor; one Update may concern several.
 
 For each relevant source, retain its summary coverage marker where available.
@@ -173,10 +153,10 @@ no prior History when that absence is actually established.
 
 Use the selected agent's supported instruction-loading mechanism:
 
-1. Resolve the adopted position or its explicit pending status, current assignment,
+1. Resolve the adopted Pal or its explicit pending status, current assignment,
    governing instructions, actual access and ownership of the requested work.
 2. Read relevant existing History at a useful aggregation level, preserving shared
-   owner context while following position/work references for relevance.
+   owner context while following Pal/work references for relevance.
 3. Identify per-source coverage; inspect current work and logs beyond that coverage.
    Follow older references and other governed sources when detail is needed.
 4. Reconcile commitments, drafts, original operation IDs, pending requests and
@@ -195,7 +175,7 @@ transition is interrupted, reconcile the recorded phase and effects before eithe
 actor writes. One accountable team assignment can have several scoped executors;
 it does not weaken these handoff or current sole-writer rules.
 
-Where text or voice represents a position, retain that position's permitted context
+Where text or voice represents a Pal, retain that Pal's permitted context
 while identifying the actual interface and executor separately. Call, task and
 execution IDs remain distinct. Reconnection must not redispatch pending work, and
 an interface reports waiting until it has attributable completion evidence. This
@@ -205,7 +185,7 @@ contract does not activate a voice service or change its implementation ownershi
 
 Inventory existing definitions, IDs, work ownership, source authority and History
 contracts first. Reconcile any longstanding identity rather than replacing it.
-Define the selected initial position and authoritative home, then bind one pilot
+Resolve the selected existing or new Pal and authoritative home, then qualify a pilot
 assignment with actual scope and access. Map its existing History attribution and
 coverage, qualify fresh-occupant continuity, and record the accepted scope before
 expanding. These are descriptive adoption steps, not a mandatory status API.
@@ -213,44 +193,43 @@ expanding. These are descriptive adoption steps, not a mandatory status API.
 For the first native Builder, prove that a fresh occupant can recover its purpose,
 owner-reported commitments and current pending work without an extra accumulating
 summary. Include a newer work record beyond a summary's coverage and an uncertain
-operation that must not be duplicated. Verify position/work identity preservation
+operation that must not be duplicated. Verify Pal/work identity preservation
 and actual execution attribution after restart or runtime replacement. Keep missing
 History, unknown coverage and unavailable access visible in the evidence.
 
 A controlled multi-machine/team case belongs to the selected continuity milestone;
 record membership, scoped writers and no duplicate dispatch before claiming that
 profile works. Installing instructions does not pass these exercises. Ordinary
-already-authorized work continues under existing identities while position adoption
+already-authorized work continues under existing identities while Pal adoption
 is prepared; this is not a global prerequisite for every workspace task.
 
 ## Images, recovery and transfer
 
 Golden images carry neutral role/definition templates, Skills and loading guidance,
-not adopted owner position IDs, assignments, personal History, sessions or credentials.
+not adopted owner Pal IDs, assignments, personal History, sessions or credentials.
 Two fresh owners must not inherit the producer's or each other's identities. Actual
-position definition/adoption follows first-run selection; booting a template does
+Pal definition/adoption follows first-run selection; booting a template does
 not silently mint canonical agent identities.
 
-Recovery or an authorized move of the same instance preserves adopted position and
+Recovery or an authorized move of the same instance preserves adopted Pal and
 work identities, source references, pending operations and attribution. Rebind actual
 executors without renumbering history. Moving a VM to another owner is a separate
-operation: declare which positions/data may transfer, or establish new owner positions;
+operation: declare which Pals/data may transfer, or establish new owner Pals;
 do not silently carry over the former owner's agent relationship, context or access.
 
-Shared PIOS architecture retains authority. These requirements add no universal ID
-format, mandatory model, new Core API, autonomous scheduler or compatibility level.
+Shared PIOS architecture retains authority. PAL supplies an optional reference identifier convention; this integration adds no mandatory model, new Core API, autonomous scheduler or compatibility level.
 
 ## Optional shared communication address
 
-Several positions may use one owner-selected email inbox, with one accountable
+Several Pals may use one owner-selected email inbox, with one accountable
 communications assignment and explicit delivery/routing responsibility. A shared
-address does not merge positions or grant every runtime all mailbox/Core access.
+address does not merge Pals or grant every runtime all mailbox/Core access.
 Separate owners or confidentiality boundaries may require separate inboxes.
 
-For a new topic, a human-readable position name and stable conversation reference
+For a new topic, a human-readable Pal name and stable conversation reference
 in the subject distinguish conversations; neither replaces adopted agent/work
 identities. Replies preserve the subject and message/reference chain. A new runtime
-or replying position uses the existing conversation and identifies the current
+or replying Pal uses the existing conversation and identifies the current
 speaker in its signature and execution provenance. Names and subject tags are
 display/routing hints, not authentication or permission.
 
@@ -269,3 +248,9 @@ owner inbox binding, correspondence, pending sends and inherited assignments;
 same-owner recovery preserves identities, while new-owner transfer selects what
 may carry. Email remains optional and its live sending/automatic-reply authority
 is selected separately from installing a capability.
+
+## Adopted unqualified identities
+
+The [versioned legacy compatibility contract](https://github.com/peecos/pios/blob/ab251934fc96354c316f8277132412cebd03ae5a/docs/pal-legacy-identity-compatibility-v0.1.md) provides a generated read-only `pal.legacy-identity-view`, separate from an ordinary PAL profile. Retain the complete original JSON in `source_record`; supply exact identity/name JSON pointers and verify source/value agreement with the upstream adapter. Keep assignment IDs, native bindings, unknown metadata and original serialized bytes where required. A filtered projection is not this lossless format.
+
+Resolve the unchanged adopted ID together with `source_namespace_ref`, the stable original identity authority rather than a host or current operator. New PAL thread references may use the explicit scoped object; bare unqualified strings remain invalid. A legacy `PAL.md` export links this view and its authoritative source and declares its representation. Verify source freshness before use and regenerate after an authorized source change; never write back through the view. The adapter does not adopt an identity or create a thread. A newly established conversation binding needs its own truthful provenance and the original native session ID.

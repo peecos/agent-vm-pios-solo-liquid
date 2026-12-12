@@ -1,6 +1,6 @@
 # Configuration and capability records
 
-Status: documentation convention v0.1. The [instance example](../examples/instance.example.json)
+Status: documentation convention v0.2. The [instance example](../examples/instance.example.json)
 is descriptive, unconfigured and non-executable. No schema parser, installer or
 runtime accepts it yet. Null values mean unresolved choices, not defaults to
 invent. Setting a field does not create an authority grant.
@@ -45,3 +45,21 @@ No model service, budget, instance or provider is selected by publication. First
 boot can reuse prior valid choices; it need not ask again for every package when
 a recorded delegation already supplies them. It must never infer missing identity,
 spending, disclosure or ownership-transfer authority from technical access.
+
+## Portable identity and conversation bindings
+
+A selected Pal records identity/name and the authoritative PAL.md or equivalent
+source/revision. Keep definition, relationship scope, persistent thread, applicable
+assignments and actual native sessions separate. Several scoped assignments can
+represent one Pal without one global coordinator. General, when selected, has
+one authoritative default per relationship scope. Preserve native field names
+and IDs; an explicit legacy compatibility view retains the complete source record.
+These references can use existing records without a new registry. Definition
+loading and metadata grant neither workspace nor native Core authority.
+
+## Optional shared email
+
+When selected, apply [shared email](shared-agentmail.md) for separate credential
+custody, workspace/native authority, attribution, conversation/operation continuity,
+actual send/Gmail acceptance and image/owner-transfer exclusions. No automatic
+responder or native mailbox grant follows from installation.

@@ -65,6 +65,23 @@ owner authentication and no producer access. Run the [acceptance plan](acceptanc
 on the declared release. Exact agent/session-manager/desktop versions and all
 runtime/image outcomes remain unselected or unproved in this documentation release.
 
+## Agent position continuity
+
+Include neutral definitions and loading instructions from the pinned Liquid
+[continuity contract](../foundations/pios-solo-liquid/docs/agent-identity-and-history.md).
+Exclude adopted owner position IDs, assignments, personal History and pending
+operations from reusable images. Restore/move of the same accepted instance
+preserves those identities and work references; a fresh owner defines/adopts their
+own positions unless a governed transfer explicitly selects continuity. Host or
+Tailscale ownership changes do not transfer the former owner's agent relationship.
+
+## Optional shared email
+
+When selected, apply [shared email](shared-agentmail.md) for separate credential
+custody, workspace/native authority, attribution, conversation/operation continuity,
+actual send/Gmail acceptance and image/owner-transfer exclusions. No automatic
+responder or native mailbox grant follows from installation.
+
 ## Persistent profiles and owner transfer
 
-Images contain neutral responsibility templates and Skills, not adopted owner profiles, names/personas, assignments, History or runtime bindings. Actual need and an attributable mandate govern deliberate profile creation/adoption after setup. Same-owner recovery preserves identities and pending operations; different-owner transfer explicitly selects what can carry and establishes that owner's relationships. Source upgrade alone does not activate agents.
+Images may contain redistributable Pal/staff blueprints and Skills without individual IDs. Exclude actual individual identities, private definitions/personas, assignments, History, credentials and runtime bindings. Actual need and an attributable mandate govern deliberate profile creation/adoption after setup. Same-owner recovery preserves identities and pending operations; different-owner transfer explicitly selects what can carry and establishes that owner's relationships. Source upgrade alone does not activate agents.

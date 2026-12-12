@@ -1,8 +1,11 @@
 # Implementation readiness and first build
 Date: December 6, 2026. Scope: roadmap milestone 2.
 
-**Ready to start engineering: yes. Ready to provision from this repository: no.
-Ready for another owner: no.** A test instance can be provisioned once its
+**Historical readiness baseline, followed by first-instance engineering.**
+A fresh development VM has since been created using the
+[first-instance recipe](first-development-instance.md). Full runtime and
+transferable owner readiness remain pending. At the original audit: ready to
+start engineering, no runnable recipe, not ready for another owner. A test instance can be provisioned once its
 executable recipe, dependencies, access boundaries and actual authorization are
 ready; passing the entire runtime milestone is not a prerequisite for that test.
 

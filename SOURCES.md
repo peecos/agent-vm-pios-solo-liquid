@@ -5,8 +5,8 @@ assistance. Its first master is version 0.1, December 6, 2026.
 
 | Foundation | Adopted basis | Local material / authority |
 | --- | --- | --- |
-| Agent VM Starter | Standalone public master 0.2; source commit `ef84adfb38cf554e04b8b9bb433b31cc141ed66e` | [Exact pinned workspace source](foundations/agent-vm-starter/SPECIFICATION.md) and [manifest](foundations/agent-vm-starter.manifest.json). [Upstream](https://github.com/peecos/agent-vm-starter) owns general workspace requirements. |
-| PIOS Solo Liquid | Master 0.6; source commit `6a072ac09a849ca35d192801ec9d3cebd77fb173` | [Exact pinned documents and Skills](foundations/pios-solo-liquid/README.md), with [file hashes](foundations/pios-solo-liquid.manifest.json). [Upstream](https://github.com/peecos/pios-solo-liquid) retains authority over that standalone profile. |
+| Agent VM Starter | Standalone public master 0.4; source commit `e14b114a57e109b55f494514f36971306f2b8e81` | [Exact pinned workspace source](foundations/agent-vm-starter/SPECIFICATION.md) and [manifest](foundations/agent-vm-starter.manifest.json). [Upstream](https://github.com/peecos/agent-vm-starter) owns general workspace requirements. |
+| PIOS Solo Liquid | Master 0.7; source commit `c79372187c1d5da5bf3eca542b2ce50090c22d78` | [Exact pinned documents and Skills](foundations/pios-solo-liquid/README.md), with [file hashes](foundations/pios-solo-liquid.manifest.json). [Upstream](https://github.com/peecos/pios-solo-liquid) retains authority over that standalone profile. |
 | Shared PIOS framework | Reviewed framework commit `0faffaba4e077b345d33456b0d3efc14c9cb36eb` | [Official master](https://github.com/peecos/pios/blob/0faffaba4e077b345d33456b0d3efc14c9cb36eb/index.html) and [hosting/boundary companion](https://github.com/peecos/pios/blob/0faffaba4e077b345d33456b0d3efc14c9cb36eb/docs/hosting-core-boundaries-and-portability-principles-v0.1.md). Shared contracts are not redefined here. |
 | Liquid Software | Reviewed source commit `c6f6f8f3f13c1a4e743e8ebfe226587d5e72cd5d` | [Principles](https://valto.github.io/liquid/) and [versioned source](https://github.com/valto/liquid/tree/c6f6f8f3f13c1a4e743e8ebfe226587d5e72cd5d). Information continuity, adaptive interfaces, capability economics and documentation as foundations guide realization. |
 
@@ -61,3 +61,7 @@ a navigation pointer. Refresh both upstreams deliberately and retain their own
 masters/roadmaps. A source pin is documentation provenance, not runtime adoption.
 The PIOS persistent-profile schema remains a draft optional representation.
 No private named roster, owner History or profile assignment is embedded here.
+
+## PAL composition — December 12, 2026
+
+Master 0.4 consumes [PAL at ab251934fc96354c316f8277132412cebd03ae5a](https://github.com/peecos/pios/blob/ab251934fc96354c316f8277132412cebd03ae5a/docs/pal-v0.1.md) through the refreshed Staff and Liquid foundations. PAL is independent of hosting and intelligence ecosystems. This VM composition retains native/workspace authority and records actual compatibility separately from source alignment. Foundation hashes below identify the exact committed package; installing definitions does not adopt a roster or migrate an instance.
