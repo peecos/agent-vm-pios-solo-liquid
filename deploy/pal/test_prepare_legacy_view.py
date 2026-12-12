@@ -4,9 +4,12 @@ import json
 import os
 from pathlib import Path
 import tempfile
+import shutil
+import subprocess
+import py_compile
 import unittest
 
-from prepare_legacy_view import adapter, prepare, verify
+from prepare_legacy_view import UPSTREAM_FILES, adapter, prepare, verify
 
 
 class CompatibilityTests(unittest.TestCase):
@@ -62,6 +65,32 @@ class CompatibilityTests(unittest.TestCase):
         self.source.write_text(json.dumps({**self.data, 'revision': 'new'}))
         with self.assertRaises(ValueError):
             verify(self.source, self.output, self.repo, self.revision)
+
+    def test_verified_source_executes_despite_matching_stale_bytecode(self):
+        repo = self.root / 'synthetic-upstream'
+        repo.mkdir()
+        for name in UPSTREAM_FILES:
+            target = repo / name
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(self.repo / name, target)
+        for args in (['init', '-q'], ['add', '.'],
+                     ['-c', 'user.name=Synthetic test', '-c', 'user.email=test@example.invalid',
+                      'commit', '-qm', 'Synthetic upstream fixture']):
+            subprocess.run(['git', *args], cwd=repo, check=True)
+        revision = subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=repo, text=True).strip()
+        script = repo / UPSTREAM_FILES[0]
+        original = script.read_bytes()
+        alternate = b'CACHE_MARKER = True\n'
+        script.write_bytes(alternate + b' ' * (len(original) - len(alternate)))
+        stamp = 1700000000
+        os.utime(script, (stamp, stamp))
+        py_compile.compile(str(script), doraise=True,
+                           invalidation_mode=py_compile.PycInvalidationMode.TIMESTAMP)
+        script.write_bytes(original)
+        os.utime(script, (stamp, stamp))
+        module, _ = adapter(repo, revision)
+        self.assertFalse(hasattr(module, 'CACHE_MARKER'))
+        self.assertTrue(callable(module.build_view))
 
     def test_mismatch_and_changed_artifact_are_refused(self):
         self.prepare()

@@ -2,7 +2,7 @@
 """Prepare private PAL compatibility files; never change a source or a runtime."""
 import argparse
 import hashlib
-import importlib.util
+import types
 import json
 import os
 from pathlib import Path
@@ -26,16 +26,18 @@ def adapter(repo, revision):
     if not re.fullmatch(r'[0-9a-f]{40}', revision):
         raise ValueError('Use a complete committed upstream revision')
     hashes = {}
+    verified = {}
     for name in UPSTREAM_FILES:
         expected = subprocess.check_output(
             ['git', 'show', f'{revision}:{name}'], cwd=repo)
         if (repo / name).read_bytes() != expected:
             raise ValueError('Upstream working files differ from the selected revision')
         hashes[name] = sha(expected)
-    spec = importlib.util.spec_from_file_location(
-        'pal_legacy_view', repo / UPSTREAM_FILES[0])
-    module = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(module)
+        verified[name] = expected
+    module = types.ModuleType('pal_legacy_view')
+    module.__file__ = str(repo / UPSTREAM_FILES[0])
+    exec(compile(verified[UPSTREAM_FILES[0]], module.__file__, 'exec',
+                 dont_inherit=True), module.__dict__)
     return module, hashes
 
 
